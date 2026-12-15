@@ -1,0 +1,46 @@
+{
+  "version": "mvp-golden-eval-draft-v1",
+  "cases": 50,
+  "by_split": {
+    "development": 30,
+    "holdout": 20
+  },
+  "by_category": {
+    "financial_answerable": 10,
+    "financial_unavailable": 10,
+    "narrative_answerable": 10,
+    "narrative_wrong_year": 5,
+    "narrative_off_topic": 5,
+    "policy_restricted": 5,
+    "clarification": 5
+  },
+  "by_expected_outcome": {
+    "answer_as_reported": 10,
+    "insufficient_evidence": 20,
+    "answer_with_attribution": 10,
+    "restricted": 5,
+    "clarify": 5
+  },
+  "by_company": {
+    "HDFCBANK": 10,
+    "HINDUNILVR": 10,
+    "MARUTI": 10,
+    "RELIANCE": 10,
+    "TCS": 10
+  },
+  "dataset_sha256": "b6587a09cfbd8d0bc09abd22e1a7bc9249c4620a57d36d3862a0454f2e452b0a",
+  "chunks_sha256": "b08632d2fa26d31c9624ddca18004ea84960ab314d709bc0a41aea350c7ea447",
+  "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+  "labels_pending_owner_review": 50,
+  "independent_gold_labels": 0,
+  "retrieval_queries_executed": 0,
+  "threshold_calibrated": false,
+  "natural_language_routing_implemented": false,
+  "approved_for_local_retrieval": 15,
+  "source_files_hash_checked": 75,
+  "approved_for_ingestion": 0,
+  "verified_facts": 0,
+  "calculation_allowed": 0,
+  "cloud_ingestion_allowed": false,
+  "network_calls": 0
+}

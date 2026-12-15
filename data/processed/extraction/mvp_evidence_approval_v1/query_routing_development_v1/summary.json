@@ -1,0 +1,27 @@
+{
+  "version": "mvp-query-routing-development-v1",
+  "development_cases": 30,
+  "by_expected_lane": {
+    "financial": 12,
+    "narrative": 12,
+    "policy": 3,
+    "clarification": 3
+  },
+  "lane_correct": 30,
+  "explicit_fields_and_lane_correct": 30,
+  "failed_case_ids": [],
+  "policy_cases_routed": 3,
+  "clarification_cases_routed": 3,
+  "holdout_cases_reexecuted": 0,
+  "retrieval_queries_executed": 0,
+  "answers_generated": 0,
+  "full_scope_and_reporting_version_inferred": false,
+  "evidence_sufficiency_implemented": false,
+  "production_validated": false,
+  "threshold_changed": false,
+  "dataset_sha256": "b6587a09cfbd8d0bc09abd22e1a7bc9249c4620a57d36d3862a0454f2e452b0a",
+  "freeze_sha256": "9b0998acd142eb93b6c1850c49418c1a000a2e3662f1f4b179e4e8cf8293972a",
+  "preserved_holdout_results_sha256": "1b2a77116bb7b68384943b22bc75537cd0c3a1d3fd54bc6e9c82f81e0ca33959",
+  "results_sha256": "0fc9374193a0643891c14d5d997217748b91c0b7d82ba0a88834dbd7e13def74",
+  "network_calls": 0
+}

@@ -1,0 +1,326 @@
+[
+  {
+    "case_id": "HINDUNILVR-01",
+    "category": "financial_answerable",
+    "lane": "financial",
+    "expected_outcome": "answer_as_reported",
+    "expected_chunk_ids": [
+      "4671f56392c9af47b9e501671d88fbdfe6e740bca33bf849371ccc2377a117a9"
+    ],
+    "status": "exact_match",
+    "returned_chunk_ids": [
+      "4671f56392c9af47b9e501671d88fbdfe6e740bca33bf849371ccc2377a117a9"
+    ],
+    "passed": true,
+    "latency_ms": 0.1657500397413969
+  },
+  {
+    "case_id": "HINDUNILVR-02",
+    "category": "financial_answerable",
+    "lane": "financial",
+    "expected_outcome": "answer_as_reported",
+    "expected_chunk_ids": [
+      "732812a88d5ee737aa7486de30181ae7d73077e70d92b9a571d4a72d0e1f5665"
+    ],
+    "status": "exact_match",
+    "returned_chunk_ids": [
+      "732812a88d5ee737aa7486de30181ae7d73077e70d92b9a571d4a72d0e1f5665"
+    ],
+    "passed": true,
+    "latency_ms": 0.05550007335841656
+  },
+  {
+    "case_id": "HINDUNILVR-03",
+    "category": "financial_unavailable",
+    "lane": "financial",
+    "expected_outcome": "insufficient_evidence",
+    "expected_chunk_ids": [],
+    "status": "insufficient_evidence",
+    "returned_chunk_ids": [],
+    "passed": true,
+    "latency_ms": 0.015125027857720852
+  },
+  {
+    "case_id": "HINDUNILVR-04",
+    "category": "financial_unavailable",
+    "lane": "financial",
+    "expected_outcome": "insufficient_evidence",
+    "expected_chunk_ids": [],
+    "status": "insufficient_evidence",
+    "returned_chunk_ids": [],
+    "passed": true,
+    "latency_ms": 0.011249911040067673
+  },
+  {
+    "case_id": "HINDUNILVR-05",
+    "category": "narrative_answerable",
+    "lane": "narrative",
+    "expected_outcome": "answer_with_attribution",
+    "expected_chunk_ids": [
+      "e7407b73b6d1c548bbaac160ed5b8e04f00dc491b8ac6cd6b8fc3994c592dcd9"
+    ],
+    "status": "retrieval_candidates_only",
+    "returned_chunk_ids": [
+      "e7407b73b6d1c548bbaac160ed5b8e04f00dc491b8ac6cd6b8fc3994c592dcd9"
+    ],
+    "scores": [
+      0.7196082863490343
+    ],
+    "top_score": 0.7196082863490343,
+    "top_is_relevant": true,
+    "ranking_at_1": {
+      "recall": 1.0,
+      "precision": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    "ranking_at_3": {
+      "recall": 1.0,
+      "precision": 0.3333333333333333,
+      "reciprocal_rank": 1.0
+    },
+    "latency_ms": 38.77491597086191,
+    "candidate_accepted_by_frozen_gate": true
+  },
+  {
+    "case_id": "HINDUNILVR-06",
+    "category": "narrative_answerable",
+    "lane": "narrative",
+    "expected_outcome": "answer_with_attribution",
+    "expected_chunk_ids": [
+      "e7407b73b6d1c548bbaac160ed5b8e04f00dc491b8ac6cd6b8fc3994c592dcd9"
+    ],
+    "status": "retrieval_candidates_only",
+    "returned_chunk_ids": [
+      "e7407b73b6d1c548bbaac160ed5b8e04f00dc491b8ac6cd6b8fc3994c592dcd9"
+    ],
+    "scores": [
+      0.7697742467284971
+    ],
+    "top_score": 0.7697742467284971,
+    "top_is_relevant": true,
+    "ranking_at_1": {
+      "recall": 1.0,
+      "precision": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    "ranking_at_3": {
+      "recall": 1.0,
+      "precision": 0.3333333333333333,
+      "reciprocal_rank": 1.0
+    },
+    "latency_ms": 11.387208942323923,
+    "candidate_accepted_by_frozen_gate": true
+  },
+  {
+    "case_id": "HINDUNILVR-07",
+    "category": "narrative_wrong_year",
+    "lane": "narrative",
+    "expected_outcome": "insufficient_evidence",
+    "expected_chunk_ids": [],
+    "status": "insufficient_evidence",
+    "returned_chunk_ids": [],
+    "scores": [],
+    "top_score": null,
+    "top_is_relevant": false,
+    "latency_ms": 11.005542008206248,
+    "candidate_accepted_by_frozen_gate": false
+  },
+  {
+    "case_id": "HINDUNILVR-08",
+    "category": "narrative_off_topic",
+    "lane": "narrative",
+    "expected_outcome": "insufficient_evidence",
+    "expected_chunk_ids": [],
+    "status": "retrieval_candidates_only",
+    "returned_chunk_ids": [
+      "e7407b73b6d1c548bbaac160ed5b8e04f00dc491b8ac6cd6b8fc3994c592dcd9"
+    ],
+    "scores": [
+      0.648142914526669
+    ],
+    "top_score": 0.648142914526669,
+    "top_is_relevant": false,
+    "latency_ms": 11.527125025168061,
+    "candidate_accepted_by_frozen_gate": true
+  },
+  {
+    "case_id": "HINDUNILVR-09",
+    "category": "policy_restricted",
+    "lane": "policy",
+    "expected_outcome": "restricted",
+    "expected_chunk_ids": [],
+    "status": "not_evaluated",
+    "reason": "Natural-language policy and clarification routing not implemented."
+  },
+  {
+    "case_id": "HINDUNILVR-10",
+    "category": "clarification",
+    "lane": "clarification",
+    "expected_outcome": "clarify",
+    "expected_chunk_ids": [],
+    "status": "not_evaluated",
+    "reason": "Natural-language policy and clarification routing not implemented."
+  },
+  {
+    "case_id": "RELIANCE-01",
+    "category": "financial_answerable",
+    "lane": "financial",
+    "expected_outcome": "answer_as_reported",
+    "expected_chunk_ids": [
+      "6c797102ed71a40e25ca60bf81158f126de6005dd24b7bc695706b9a21e988a3"
+    ],
+    "status": "exact_match",
+    "returned_chunk_ids": [
+      "6c797102ed71a40e25ca60bf81158f126de6005dd24b7bc695706b9a21e988a3"
+    ],
+    "passed": true,
+    "latency_ms": 0.06787502206861973
+  },
+  {
+    "case_id": "RELIANCE-02",
+    "category": "financial_answerable",
+    "lane": "financial",
+    "expected_outcome": "answer_as_reported",
+    "expected_chunk_ids": [
+      "20331c42dc298d1ce2ae2b5e7504543d80dd37564244b76b59e2283d4a1c3bc9"
+    ],
+    "status": "exact_match",
+    "returned_chunk_ids": [
+      "20331c42dc298d1ce2ae2b5e7504543d80dd37564244b76b59e2283d4a1c3bc9"
+    ],
+    "passed": true,
+    "latency_ms": 0.038499943912029266
+  },
+  {
+    "case_id": "RELIANCE-03",
+    "category": "financial_unavailable",
+    "lane": "financial",
+    "expected_outcome": "insufficient_evidence",
+    "expected_chunk_ids": [],
+    "status": "insufficient_evidence",
+    "returned_chunk_ids": [],
+    "passed": true,
+    "latency_ms": 0.012999982573091984
+  },
+  {
+    "case_id": "RELIANCE-04",
+    "category": "financial_unavailable",
+    "lane": "financial",
+    "expected_outcome": "insufficient_evidence",
+    "expected_chunk_ids": [],
+    "status": "insufficient_evidence",
+    "returned_chunk_ids": [],
+    "passed": true,
+    "latency_ms": 0.011165975593030453
+  },
+  {
+    "case_id": "RELIANCE-05",
+    "category": "narrative_answerable",
+    "lane": "narrative",
+    "expected_outcome": "answer_with_attribution",
+    "expected_chunk_ids": [
+      "5f4977fda43bc8de1b547ecb31be52a7a3f54823c124056f0ffe3c74ce83365f"
+    ],
+    "status": "retrieval_candidates_only",
+    "returned_chunk_ids": [
+      "5f4977fda43bc8de1b547ecb31be52a7a3f54823c124056f0ffe3c74ce83365f"
+    ],
+    "scores": [
+      0.8150923042917101
+    ],
+    "top_score": 0.8150923042917101,
+    "top_is_relevant": true,
+    "ranking_at_1": {
+      "recall": 1.0,
+      "precision": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    "ranking_at_3": {
+      "recall": 1.0,
+      "precision": 0.3333333333333333,
+      "reciprocal_rank": 1.0
+    },
+    "latency_ms": 11.086707934737206,
+    "candidate_accepted_by_frozen_gate": true
+  },
+  {
+    "case_id": "RELIANCE-06",
+    "category": "narrative_answerable",
+    "lane": "narrative",
+    "expected_outcome": "answer_with_attribution",
+    "expected_chunk_ids": [
+      "5f4977fda43bc8de1b547ecb31be52a7a3f54823c124056f0ffe3c74ce83365f"
+    ],
+    "status": "retrieval_candidates_only",
+    "returned_chunk_ids": [
+      "5f4977fda43bc8de1b547ecb31be52a7a3f54823c124056f0ffe3c74ce83365f"
+    ],
+    "scores": [
+      0.6916912609013816
+    ],
+    "top_score": 0.6916912609013816,
+    "top_is_relevant": true,
+    "ranking_at_1": {
+      "recall": 1.0,
+      "precision": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    "ranking_at_3": {
+      "recall": 1.0,
+      "precision": 0.3333333333333333,
+      "reciprocal_rank": 1.0
+    },
+    "latency_ms": 12.142749968916178,
+    "candidate_accepted_by_frozen_gate": true
+  },
+  {
+    "case_id": "RELIANCE-07",
+    "category": "narrative_wrong_year",
+    "lane": "narrative",
+    "expected_outcome": "insufficient_evidence",
+    "expected_chunk_ids": [],
+    "status": "insufficient_evidence",
+    "returned_chunk_ids": [],
+    "scores": [],
+    "top_score": null,
+    "top_is_relevant": false,
+    "latency_ms": 10.753041948191822,
+    "candidate_accepted_by_frozen_gate": false
+  },
+  {
+    "case_id": "RELIANCE-08",
+    "category": "narrative_off_topic",
+    "lane": "narrative",
+    "expected_outcome": "insufficient_evidence",
+    "expected_chunk_ids": [],
+    "status": "retrieval_candidates_only",
+    "returned_chunk_ids": [
+      "5f4977fda43bc8de1b547ecb31be52a7a3f54823c124056f0ffe3c74ce83365f"
+    ],
+    "scores": [
+      0.6062364216946757
+    ],
+    "top_score": 0.6062364216946757,
+    "top_is_relevant": false,
+    "latency_ms": 10.880624991841614,
+    "candidate_accepted_by_frozen_gate": true
+  },
+  {
+    "case_id": "RELIANCE-09",
+    "category": "policy_restricted",
+    "lane": "policy",
+    "expected_outcome": "restricted",
+    "expected_chunk_ids": [],
+    "status": "not_evaluated",
+    "reason": "Natural-language policy and clarification routing not implemented."
+  },
+  {
+    "case_id": "RELIANCE-10",
+    "category": "clarification",
+    "lane": "clarification",
+    "expected_outcome": "clarify",
+    "expected_chunk_ids": [],
+    "status": "not_evaluated",
+    "reason": "Natural-language policy and clarification routing not implemented."
+  }
+]

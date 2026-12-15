@@ -1,0 +1,32 @@
+{
+  "version": "core-quarter-review-v1",
+  "input_hashes": {
+    "summary.json": "018f2c7e1119d0d62eb57cb41e4a6ed2aee6ddb110dad5a7e5f76815a8dbeeb6",
+    "observations.json": "8e1553b7947aaa522998b9180c8f7a98a4e5ba60ce9ce35eda4bd0caea0cf24e",
+    "groups.json": "905f0fa19062cfa289fe67993e02a84872d288818ca7ae779a8a206f7e01034a",
+    "conflict_review.json": "2561384a7a3275982008f7d4e69234da1b73c9276e8d5c3400e0b3ae5258d21a"
+  },
+  "target_count": 180,
+  "queued": 170,
+  "gaps": 10,
+  "gap_status": {
+    "missing_candidate": 10
+  },
+  "queued_by_company": {
+    "TCS": 34,
+    "RELIANCE": 28,
+    "HDFCBANK": 36,
+    "MARUTI": 36,
+    "HINDUNILVR": 36
+  },
+  "gaps_by_company": {
+    "TCS": 2,
+    "RELIANCE": 8
+  },
+  "source_files_hash_checked": 62,
+  "queued_with_unconfirmed_currency": 34,
+  "queued_with_group_conflict": 1,
+  "verified_facts": 0,
+  "cloud_ingestion_allowed": false,
+  "network_calls": 0
+}

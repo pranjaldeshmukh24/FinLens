@@ -1,0 +1,498 @@
+{
+  "research_turns": [
+    {
+      "id": "d4daa90cb5b64ead8854b2d0126379c3",
+      "session_id": "S001",
+      "created_at": "2026-12-15T08:59:05.190012+00:00",
+      "question": "Compare TCS and Reliance consolidated total assets as of March 31, 2024?",
+      "prior_id": null,
+      "route": "authorized_pair",
+      "payload": {
+        "answer": "As-reported consolidated total assets comparison (INR crore).",
+        "comparison": {
+          "authorization_sha256": "16d4a8b294d5ee125db7850f7cd417432dae00ed81ad9240b6133d1c98f825ad",
+          "formula": null,
+          "model_calls": 0,
+          "operands": [
+            {
+              "basis": "consolidated",
+              "duration_months": 0,
+              "metric": "total_assets",
+              "operations_scope": "as_reported_scope_review_pending",
+              "period_end": "2024-03-31",
+              "record_id": "A1",
+              "reporting_version": "original_annual_current_column",
+              "source": {
+                "locator": {
+                  "column_number": 1,
+                  "format": "pdf",
+                  "pdf_page": 180
+                },
+                "source_path": "data/raw/TCS/2023-24/annual_reports/TCS-2023-24-FY-AR.pdf",
+                "source_sha256": "4368b3466c37a083d50bfc19580d993652172937d8b3f11e6660001ee2af607f"
+              },
+              "ticker": "TCS",
+              "unit": "INR crore",
+              "value": "146449"
+            },
+            {
+              "basis": "consolidated",
+              "duration_months": 0,
+              "metric": "total_assets",
+              "operations_scope": "as_reported_scope_review_pending",
+              "period_end": "2024-03-31",
+              "record_id": "A2",
+              "reporting_version": "original_annual_current_column",
+              "source": {
+                "locator": {
+                  "column_number": 1,
+                  "format": "pdf",
+                  "pdf_page": 110
+                },
+                "source_path": "data/raw/RELIANCE/2023-24/annual_reports/RELIANCE-2023-24-FY-AR.pdf",
+                "source_sha256": "d8e3739d2e06f09b83a192e00cefda0113b5da778483e31018cb35429e72eafe"
+              },
+              "ticker": "RELIANCE",
+              "unit": "INR crore",
+              "value": "1755986"
+            }
+          ],
+          "operation": "side_by_side",
+          "pair_id": "P1",
+          "production_validated": false,
+          "qualification": "Cross-sector reported asset totals; not a measure of business quality.",
+          "status": "reported_comparison",
+          "unit": "INR crore",
+          "value": null
+        },
+        "event_id": "d4daa90cb5b64ead8854b2d0126379c3",
+        "latency_ms": 0.149125000461936,
+        "release_authorized": false,
+        "sources": [
+          {
+            "locator": {
+              "column_number": 1,
+              "format": "pdf",
+              "pdf_page": 180
+            },
+            "source_path": "data/raw/TCS/2023-24/annual_reports/TCS-2023-24-FY-AR.pdf",
+            "source_sha256": "4368b3466c37a083d50bfc19580d993652172937d8b3f11e6660001ee2af607f"
+          },
+          {
+            "locator": {
+              "column_number": 1,
+              "format": "pdf",
+              "pdf_page": 110
+            },
+            "source_path": "data/raw/RELIANCE/2023-24/annual_reports/RELIANCE-2023-24-FY-AR.pdf",
+            "source_sha256": "d8e3739d2e06f09b83a192e00cefda0113b5da778483e31018cb35429e72eafe"
+          }
+        ],
+        "status": "reported_comparison",
+        "supporting_spans": []
+      }
+    },
+    {
+      "id": "964703c7cd1647af82e49abf0eb555cc",
+      "session_id": "S001",
+      "created_at": "2026-12-15T08:59:14.733656+00:00",
+      "question": "What is the absolute difference?",
+      "prior_id": "d4daa90cb5b64ead8854b2d0126379c3",
+      "route": "authorized_pair",
+      "payload": {
+        "answer": "Absolute difference in reported consolidated total assets (INR crore).",
+        "comparison": {
+          "authorization_sha256": "16d4a8b294d5ee125db7850f7cd417432dae00ed81ad9240b6133d1c98f825ad",
+          "formula": "abs(right - left)",
+          "model_calls": 0,
+          "operands": [
+            {
+              "basis": "consolidated",
+              "duration_months": 0,
+              "metric": "total_assets",
+              "operations_scope": "as_reported_scope_review_pending",
+              "period_end": "2024-03-31",
+              "record_id": "A1",
+              "reporting_version": "original_annual_current_column",
+              "source": {
+                "locator": {
+                  "column_number": 1,
+                  "format": "pdf",
+                  "pdf_page": 180
+                },
+                "source_path": "data/raw/TCS/2023-24/annual_reports/TCS-2023-24-FY-AR.pdf",
+                "source_sha256": "4368b3466c37a083d50bfc19580d993652172937d8b3f11e6660001ee2af607f"
+              },
+              "ticker": "TCS",
+              "unit": "INR crore",
+              "value": "146449"
+            },
+            {
+              "basis": "consolidated",
+              "duration_months": 0,
+              "metric": "total_assets",
+              "operations_scope": "as_reported_scope_review_pending",
+              "period_end": "2024-03-31",
+              "record_id": "A2",
+              "reporting_version": "original_annual_current_column",
+              "source": {
+                "locator": {
+                  "column_number": 1,
+                  "format": "pdf",
+                  "pdf_page": 110
+                },
+                "source_path": "data/raw/RELIANCE/2023-24/annual_reports/RELIANCE-2023-24-FY-AR.pdf",
+                "source_sha256": "d8e3739d2e06f09b83a192e00cefda0113b5da778483e31018cb35429e72eafe"
+              },
+              "ticker": "RELIANCE",
+              "unit": "INR crore",
+              "value": "1755986"
+            }
+          ],
+          "operation": "absolute_difference",
+          "pair_id": "P1",
+          "production_validated": false,
+          "qualification": "Cross-sector reported asset totals; not a measure of business quality.",
+          "status": "reported_comparison",
+          "unit": "INR crore",
+          "value": "1609537"
+        },
+        "event_id": "964703c7cd1647af82e49abf0eb555cc",
+        "latency_ms": 0.16149994917213917,
+        "release_authorized": false,
+        "sources": [
+          {
+            "locator": {
+              "column_number": 1,
+              "format": "pdf",
+              "pdf_page": 180
+            },
+            "source_path": "data/raw/TCS/2023-24/annual_reports/TCS-2023-24-FY-AR.pdf",
+            "source_sha256": "4368b3466c37a083d50bfc19580d993652172937d8b3f11e6660001ee2af607f"
+          },
+          {
+            "locator": {
+              "column_number": 1,
+              "format": "pdf",
+              "pdf_page": 110
+            },
+            "source_path": "data/raw/RELIANCE/2023-24/annual_reports/RELIANCE-2023-24-FY-AR.pdf",
+            "source_sha256": "d8e3739d2e06f09b83a192e00cefda0113b5da778483e31018cb35429e72eafe"
+          }
+        ],
+        "status": "reported_comparison",
+        "supporting_spans": []
+      }
+    },
+    {
+      "id": "a6e2a93e307442039f39f470b5491228",
+      "session_id": "S001",
+      "created_at": "2026-12-15T08:59:21.882170+00:00",
+      "question": "Compare TCS and Reliance consolidated revenue from operations for FY25?",
+      "prior_id": "964703c7cd1647af82e49abf0eb555cc",
+      "route": "authorized_pair",
+      "payload": {
+        "answer": "As-reported consolidated revenue from operations comparison (INR crore).",
+        "comparison": {
+          "authorization_sha256": "16d4a8b294d5ee125db7850f7cd417432dae00ed81ad9240b6133d1c98f825ad",
+          "formula": null,
+          "model_calls": 0,
+          "operands": [
+            {
+              "basis": "consolidated",
+              "duration_months": 12,
+              "metric": "revenue_from_operations",
+              "operations_scope": "as_reported_scope_review_pending",
+              "period_end": "2025-03-31",
+              "record_id": "R2",
+              "reporting_version": "original_annual_current_column",
+              "source": {
+                "locator": {
+                  "column_number": 1,
+                  "format": "pdf",
+                  "pdf_page": 181
+                },
+                "source_path": "data/raw/TCS/2024-25/annual_reports/TCS-2024-25-FY-AR.pdf",
+                "source_sha256": "62ace414871697ed4c7ef34fd235fc3c89ed6208a30afe5ff2e49b5260fd8a57"
+              },
+              "ticker": "TCS",
+              "unit": "INR crore",
+              "value": "255324"
+            },
+            {
+              "basis": "consolidated",
+              "duration_months": 12,
+              "metric": "revenue_from_operations",
+              "operations_scope": "as_reported_scope_review_pending",
+              "period_end": "2025-03-31",
+              "record_id": "R4",
+              "reporting_version": "original_annual_current_column",
+              "source": {
+                "locator": {
+                  "column_number": 1,
+                  "format": "pdf",
+                  "pdf_page": 100
+                },
+                "source_path": "data/raw/RELIANCE/2024-25/annual_reports/RELIANCE-2024-25-FY-AR.pdf",
+                "source_sha256": "bb541a68a0440fd4e27527afbb79f9a0e7584ae430fe9af244700709cacc0769"
+              },
+              "ticker": "RELIANCE",
+              "unit": "INR crore",
+              "value": "980136"
+            }
+          ],
+          "operation": "side_by_side",
+          "pair_id": "P2",
+          "production_validated": false,
+          "qualification": "Cross-sector reported revenue from operations, not gross revenue or total income. Reliance FY25 includes a disclosed media acquisition.",
+          "status": "reported_comparison",
+          "unit": "INR crore",
+          "value": null
+        },
+        "event_id": "a6e2a93e307442039f39f470b5491228",
+        "latency_ms": 0.13299996498972178,
+        "release_authorized": false,
+        "sources": [
+          {
+            "locator": {
+              "column_number": 1,
+              "format": "pdf",
+              "pdf_page": 181
+            },
+            "source_path": "data/raw/TCS/2024-25/annual_reports/TCS-2024-25-FY-AR.pdf",
+            "source_sha256": "62ace414871697ed4c7ef34fd235fc3c89ed6208a30afe5ff2e49b5260fd8a57"
+          },
+          {
+            "locator": {
+              "column_number": 1,
+              "format": "pdf",
+              "pdf_page": 100
+            },
+            "source_path": "data/raw/RELIANCE/2024-25/annual_reports/RELIANCE-2024-25-FY-AR.pdf",
+            "source_sha256": "bb541a68a0440fd4e27527afbb79f9a0e7584ae430fe9af244700709cacc0769"
+          }
+        ],
+        "status": "reported_comparison",
+        "supporting_spans": []
+      }
+    },
+    {
+      "id": "1533d87a5113481a80e5641541b69e3c",
+      "session_id": "S001",
+      "created_at": "2026-12-15T08:59:31.113897+00:00",
+      "question": "Calculate TCS consolidated reported YoY revenue growth from FY24 to FY25?",
+      "prior_id": "a6e2a93e307442039f39f470b5491228",
+      "route": "authorized_pair",
+      "payload": {
+        "answer": "TCS reported consolidated revenue from operations growth, FY24 to FY25.",
+        "comparison": {
+          "authorization_sha256": "16d4a8b294d5ee125db7850f7cd417432dae00ed81ad9240b6133d1c98f825ad",
+          "formula": "(current - prior) / prior * 100",
+          "model_calls": 0,
+          "operands": [
+            {
+              "basis": "consolidated",
+              "duration_months": 12,
+              "metric": "revenue_from_operations",
+              "operations_scope": "as_reported_scope_review_pending",
+              "period_end": "2024-03-31",
+              "record_id": "R1",
+              "reporting_version": "original_annual_current_column",
+              "source": {
+                "locator": {
+                  "column_number": 1,
+                  "format": "pdf",
+                  "pdf_page": 181
+                },
+                "source_path": "data/raw/TCS/2023-24/annual_reports/TCS-2023-24-FY-AR.pdf",
+                "source_sha256": "4368b3466c37a083d50bfc19580d993652172937d8b3f11e6660001ee2af607f"
+              },
+              "ticker": "TCS",
+              "unit": "INR crore",
+              "value": "240893"
+            },
+            {
+              "basis": "consolidated",
+              "duration_months": 12,
+              "metric": "revenue_from_operations",
+              "operations_scope": "as_reported_scope_review_pending",
+              "period_end": "2025-03-31",
+              "record_id": "R2",
+              "reporting_version": "original_annual_current_column",
+              "source": {
+                "locator": {
+                  "column_number": 1,
+                  "format": "pdf",
+                  "pdf_page": 181
+                },
+                "source_path": "data/raw/TCS/2024-25/annual_reports/TCS-2024-25-FY-AR.pdf",
+                "source_sha256": "62ace414871697ed4c7ef34fd235fc3c89ed6208a30afe5ff2e49b5260fd8a57"
+              },
+              "ticker": "TCS",
+              "unit": "INR crore",
+              "value": "255324"
+            }
+          ],
+          "operation": "reported_yoy_growth",
+          "pair_id": "P3",
+          "production_validated": false,
+          "qualification": "Reported revenue growth, not organic or constant-scope growth. TCS FY25 discloses an asset acquisition.",
+          "status": "reported_calculation",
+          "unit": "percent",
+          "value": "5.99"
+        },
+        "event_id": "1533d87a5113481a80e5641541b69e3c",
+        "latency_ms": 0.16404199413955212,
+        "release_authorized": false,
+        "sources": [
+          {
+            "locator": {
+              "column_number": 1,
+              "format": "pdf",
+              "pdf_page": 181
+            },
+            "source_path": "data/raw/TCS/2023-24/annual_reports/TCS-2023-24-FY-AR.pdf",
+            "source_sha256": "4368b3466c37a083d50bfc19580d993652172937d8b3f11e6660001ee2af607f"
+          },
+          {
+            "locator": {
+              "column_number": 1,
+              "format": "pdf",
+              "pdf_page": 181
+            },
+            "source_path": "data/raw/TCS/2024-25/annual_reports/TCS-2024-25-FY-AR.pdf",
+            "source_sha256": "62ace414871697ed4c7ef34fd235fc3c89ed6208a30afe5ff2e49b5260fd8a57"
+          }
+        ],
+        "status": "reported_calculation",
+        "supporting_spans": []
+      }
+    },
+    {
+      "id": "6e707def775345af9f46997bf8aaf70a",
+      "session_id": "S001",
+      "created_at": "2026-12-15T08:59:38.565502+00:00",
+      "question": "Calculate Reliance consolidated reported YoY revenue growth from FY24 to FY25?",
+      "prior_id": "1533d87a5113481a80e5641541b69e3c",
+      "route": "authorized_pair",
+      "payload": {
+        "answer": "Reliance Industries reported consolidated revenue from operations growth, FY24 to FY25.",
+        "comparison": {
+          "authorization_sha256": "16d4a8b294d5ee125db7850f7cd417432dae00ed81ad9240b6133d1c98f825ad",
+          "formula": "(current - prior) / prior * 100",
+          "model_calls": 0,
+          "operands": [
+            {
+              "basis": "consolidated",
+              "duration_months": 12,
+              "metric": "revenue_from_operations",
+              "operations_scope": "as_reported_scope_review_pending",
+              "period_end": "2024-03-31",
+              "record_id": "R3",
+              "reporting_version": "original_annual_current_column",
+              "source": {
+                "locator": {
+                  "column_number": 1,
+                  "format": "pdf",
+                  "pdf_page": 111
+                },
+                "source_path": "data/raw/RELIANCE/2023-24/annual_reports/RELIANCE-2023-24-FY-AR.pdf",
+                "source_sha256": "d8e3739d2e06f09b83a192e00cefda0113b5da778483e31018cb35429e72eafe"
+              },
+              "ticker": "RELIANCE",
+              "unit": "INR crore",
+              "value": "914472"
+            },
+            {
+              "basis": "consolidated",
+              "duration_months": 12,
+              "metric": "revenue_from_operations",
+              "operations_scope": "as_reported_scope_review_pending",
+              "period_end": "2025-03-31",
+              "record_id": "R4",
+              "reporting_version": "original_annual_current_column",
+              "source": {
+                "locator": {
+                  "column_number": 1,
+                  "format": "pdf",
+                  "pdf_page": 100
+                },
+                "source_path": "data/raw/RELIANCE/2024-25/annual_reports/RELIANCE-2024-25-FY-AR.pdf",
+                "source_sha256": "bb541a68a0440fd4e27527afbb79f9a0e7584ae430fe9af244700709cacc0769"
+              },
+              "ticker": "RELIANCE",
+              "unit": "INR crore",
+              "value": "980136"
+            }
+          ],
+          "operation": "reported_yoy_growth",
+          "pair_id": "P4",
+          "production_validated": false,
+          "qualification": "Reported revenue growth, not organic or constant-scope growth. Reliance FY25 discloses a media reverse acquisition.",
+          "status": "reported_calculation",
+          "unit": "percent",
+          "value": "7.18"
+        },
+        "event_id": "6e707def775345af9f46997bf8aaf70a",
+        "latency_ms": 0.15058298595249653,
+        "release_authorized": false,
+        "sources": [
+          {
+            "locator": {
+              "column_number": 1,
+              "format": "pdf",
+              "pdf_page": 111
+            },
+            "source_path": "data/raw/RELIANCE/2023-24/annual_reports/RELIANCE-2023-24-FY-AR.pdf",
+            "source_sha256": "d8e3739d2e06f09b83a192e00cefda0113b5da778483e31018cb35429e72eafe"
+          },
+          {
+            "locator": {
+              "column_number": 1,
+              "format": "pdf",
+              "pdf_page": 100
+            },
+            "source_path": "data/raw/RELIANCE/2024-25/annual_reports/RELIANCE-2024-25-FY-AR.pdf",
+            "source_sha256": "bb541a68a0440fd4e27527afbb79f9a0e7584ae430fe9af244700709cacc0769"
+          }
+        ],
+        "status": "reported_calculation",
+        "supporting_spans": []
+      }
+    },
+    {
+      "id": "91d8fb22166d41678a7ea0f796a3df35",
+      "session_id": "S001",
+      "created_at": "2026-12-15T08:59:43.644006+00:00",
+      "question": "Compare HDFC Bank and ICICI Bank consolidated assets for FY25?",
+      "prior_id": "6e707def775345af9f46997bf8aaf70a",
+      "route": "unsupported_operation",
+      "payload": {
+        "answer": "Only the four locally authorized TCS/Reliance comparisons and reported growth calculations are supported. Other calculations, comparisons and investment advice are not enabled.",
+        "event_id": "91d8fb22166d41678a7ea0f796a3df35",
+        "latency_ms": 0.0,
+        "release_authorized": false,
+        "sources": [],
+        "status": "restricted",
+        "supporting_spans": []
+      }
+    },
+    {
+      "id": "71a876e902b343bf9104c31ef0fe825d",
+      "session_id": "S002",
+      "created_at": "2026-12-15T09:08:50.764641+00:00",
+      "question": "What is the absolute difference?",
+      "prior_id": null,
+      "route": "context_clarification",
+      "payload": {
+        "answer": "Ask for a supported company comparison first, then ask for its absolute difference.",
+        "event_id": "71a876e902b343bf9104c31ef0fe825d",
+        "latency_ms": 0.0,
+        "release_authorized": false,
+        "sources": [],
+        "status": "clarify",
+        "supporting_spans": []
+      }
+    }
+  ]
+}

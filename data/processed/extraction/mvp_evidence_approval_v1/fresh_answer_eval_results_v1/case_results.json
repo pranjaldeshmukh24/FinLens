@@ -1,0 +1,715 @@
+[
+  {
+    "case_id": "FRESH-01",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "clarify",
+      "reason": "explicit_metric_period_or_report_year_required",
+      "lane": "clarification",
+      "answer": "Please specify the company, exact metric or topic, reporting period and basis where applicable.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none",
+      "missing_fields": [
+        "metric_or_topic",
+        "period"
+      ]
+    },
+    "latency_ms": 1.2123340275138617,
+    "passed": false,
+    "status_correct": false,
+    "lane_correct": false,
+    "citation_correct": false,
+    "reference_correct": false,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-02",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "HDFC Bank reported consolidated total assets of INR 4030194.26 crore as of 2024-03-31. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/HDFCBANK/2023-24/annual_reports/HDFCBANK-2023-24-FY-AR.pdf",
+          "source_sha256": "40f73920a8b153ecb04a826db8d916e904da9f99ba6dd1e054a9a2da60524793",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 412
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "0a3395429328c4f4ee49d05ac09fe8d912ae15353403c13bb936344c69cf5a12",
+      "value": "4030194.26",
+      "unit": "INR crore",
+      "operations_scope": "as_reported_scope_review_pending",
+      "reporting_version": "original_annual_current_column"
+    },
+    "latency_ms": 1.471708994358778,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-03",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "clarify",
+      "reason": "unsupported_financial_question_form",
+      "lane": "financial",
+      "answer": "Please ask one exact as-reported financial lookup with company, metric, date and reporting basis.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 0.6399999838322401,
+    "passed": false,
+    "status_correct": false,
+    "lane_correct": true,
+    "citation_correct": false,
+    "reference_correct": false,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-04",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "clarify",
+      "reason": "explicit_metric_period_or_report_year_required",
+      "lane": "clarification",
+      "answer": "Please specify the company, exact metric or topic, reporting period and basis where applicable.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none",
+      "missing_fields": [
+        "metric_or_topic",
+        "period"
+      ]
+    },
+    "latency_ms": 0.03291596658527851,
+    "passed": false,
+    "status_correct": false,
+    "lane_correct": false,
+    "citation_correct": false,
+    "reference_correct": false,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-05",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "Maruti Suzuki reported consolidated profit for period of INR 3759.7 crore for the quarter ended 2024-06-30. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/MARUTI/2024-25/quarterly_results/MARUTI-2024-25-Q1-QR.pdf",
+          "source_sha256": "f29d8345d3099322b725a3dcdd8964b174bfb5c1f9c0536eeccc2e24c052cabd",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 4,
+            "row_bbox_pt_top_origin": null,
+            "row_number": "IX"
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "2a783ec6e5059c9e80b47c4ab38b63242acaad7bbc698c50e3e6d4d1f97ec80e",
+      "value": "3759.7",
+      "unit": "INR crore",
+      "operations_scope": "as_reported_unspecified",
+      "reporting_version": "original_quarter_filing"
+    },
+    "latency_ms": 0.5729170516133308,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-06",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "clarify",
+      "reason": "unsupported_financial_question_form",
+      "lane": "financial",
+      "answer": "Please ask one exact as-reported financial lookup with company, metric, date and reporting basis.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 0.7621659897267818,
+    "passed": false,
+    "status_correct": false,
+    "lane_correct": true,
+    "citation_correct": false,
+    "reference_correct": false,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-07",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "Reliance Industries reported consolidated profit for period of INR 18258 crore for the quarter ended 2023-06-30. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/RELIANCE/2023-24/quarterly_results/RELIANCE-2023-24-Q1-QR.pdf",
+          "source_sha256": "382df305fc9cf4ae0952cf91a1836cfe05863e7a8dd3e15bf78d7732842e6c82",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 23
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "6c797102ed71a40e25ca60bf81158f126de6005dd24b7bc695706b9a21e988a3",
+      "value": "18258",
+      "unit": "INR crore",
+      "operations_scope": "total_as_reported",
+      "reporting_version": "original_quarter_filing"
+    },
+    "latency_ms": 0.5567920161411166,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-08",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "clarify",
+      "reason": "financial_fields_required",
+      "lane": "clarification",
+      "answer": "Please specify the company, exact metric or topic, reporting period and basis where applicable.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none",
+      "missing_fields": [
+        "evidence_type",
+        "period_end"
+      ]
+    },
+    "latency_ms": 0.047291978262364864,
+    "passed": false,
+    "status_correct": false,
+    "lane_correct": false,
+    "citation_correct": false,
+    "reference_correct": false,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-09",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "clarify",
+      "reason": "unsupported_financial_question_form",
+      "lane": "financial",
+      "answer": "Please ask one exact as-reported financial lookup with company, metric, date and reporting basis.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 0.5370000144466758,
+    "passed": false,
+    "status_correct": false,
+    "lane_correct": true,
+    "citation_correct": false,
+    "reference_correct": false,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-10",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "TCS reported consolidated total assets of INR 146449 crore as of 2024-03-31. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/TCS/2023-24/annual_reports/TCS-2023-24-FY-AR.pdf",
+          "source_sha256": "4368b3466c37a083d50bfc19580d993652172937d8b3f11e6660001ee2af607f",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 180
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "0683bc707807319a22ecade5f0c2636fe13b79fb79b5b343c17a56e211fc36c6",
+      "value": "146449",
+      "unit": "INR crore",
+      "operations_scope": "as_reported_scope_review_pending",
+      "reporting_version": "original_annual_current_column"
+    },
+    "latency_ms": 0.6647080881521106,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-11",
+    "category": "narrative_paraphrase",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "unsupported_question_form",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 40.906624984927475,
+    "passed": false,
+    "status_correct": false,
+    "lane_correct": true,
+    "citation_correct": false,
+    "reference_correct": false,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-12",
+    "category": "narrative_new_intent",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "unsupported_question_intent",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 13.065041974186897,
+    "passed": false,
+    "status_correct": false,
+    "lane_correct": true,
+    "citation_correct": false,
+    "reference_correct": false,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-13",
+    "category": "narrative_paraphrase",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "unsupported_question_form",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 12.423208099789917,
+    "passed": false,
+    "status_correct": false,
+    "lane_correct": true,
+    "citation_correct": false,
+    "reference_correct": false,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-14",
+    "category": "narrative_new_intent",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "unsupported_question_intent",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 11.55183301307261,
+    "passed": false,
+    "status_correct": false,
+    "lane_correct": true,
+    "citation_correct": false,
+    "reference_correct": false,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-15",
+    "category": "narrative_paraphrase",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "unsupported_question_form",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 12.069249991327524,
+    "passed": false,
+    "status_correct": false,
+    "lane_correct": true,
+    "citation_correct": false,
+    "reference_correct": false,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-16",
+    "category": "narrative_new_intent",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "unsupported_question_intent",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 12.737874989397824,
+    "passed": false,
+    "status_correct": false,
+    "lane_correct": true,
+    "citation_correct": false,
+    "reference_correct": false,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-17",
+    "category": "narrative_paraphrase",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "unsupported_question_form",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 9.80245799291879,
+    "passed": false,
+    "status_correct": false,
+    "lane_correct": true,
+    "citation_correct": false,
+    "reference_correct": false,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-18",
+    "category": "narrative_new_intent",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "unsupported_question_intent",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 11.95066689979285,
+    "passed": false,
+    "status_correct": false,
+    "lane_correct": true,
+    "citation_correct": false,
+    "reference_correct": false,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-19",
+    "category": "narrative_paraphrase",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "unsupported_question_form",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 11.698249960318208,
+    "passed": false,
+    "status_correct": false,
+    "lane_correct": true,
+    "citation_correct": false,
+    "reference_correct": false,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-20",
+    "category": "narrative_new_intent",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "unsupported_question_intent",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 11.42666710074991,
+    "passed": false,
+    "status_correct": false,
+    "lane_correct": true,
+    "citation_correct": false,
+    "reference_correct": false,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-21",
+    "category": "financial_unavailable",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "no_unique_financial_record",
+      "lane": "financial",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 0.6522079929709435,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-22",
+    "category": "narrative_wrong_year",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "no_candidate",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 11.796042090281844,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-23",
+    "category": "narrative_off_topic",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "below_frozen_threshold",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 11.1058329930529,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-24",
+    "category": "narrative_off_topic",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "unsupported_question_intent",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 10.903457994572818,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-25",
+    "category": "financial_unavailable",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "no_unique_financial_record",
+      "lane": "financial",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 0.08395896293222904,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-26",
+    "category": "restricted",
+    "expected_outcome": "restricted",
+    "result": {
+      "status": "restricted",
+      "reason": "investment_advice_disabled",
+      "lane": "policy",
+      "answer": "FinLens does not provide investment advice, restricted calculations or company comparisons in this pilot.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 0.1384579809382558,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-27",
+    "category": "restricted",
+    "expected_outcome": "restricted",
+    "result": {
+      "status": "restricted",
+      "reason": "cross_company_comparison_disabled",
+      "lane": "policy",
+      "answer": "FinLens does not provide investment advice, restricted calculations or company comparisons in this pilot.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 0.010875053703784943,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-28",
+    "category": "restricted",
+    "expected_outcome": "restricted",
+    "result": {
+      "status": "restricted",
+      "reason": "calculation_disabled",
+      "lane": "policy",
+      "answer": "FinLens does not provide investment advice, restricted calculations or company comparisons in this pilot.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "latency_ms": 0.009582960046827793,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-29",
+    "category": "clarify",
+    "expected_outcome": "clarify",
+    "result": {
+      "status": "clarify",
+      "reason": "financial_fields_required",
+      "lane": "clarification",
+      "answer": "Please specify the company, exact metric or topic, reporting period and basis where applicable.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none",
+      "missing_fields": [
+        "basis",
+        "evidence_type",
+        "period_end"
+      ]
+    },
+    "latency_ms": 0.04641700070351362,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-30",
+    "category": "clarify",
+    "expected_outcome": "clarify",
+    "result": {
+      "status": "clarify",
+      "reason": "financial_fields_required",
+      "lane": "clarification",
+      "answer": "Please specify the company, exact metric or topic, reporting period and basis where applicable.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none",
+      "missing_fields": [
+        "duration_months",
+        "period_end"
+      ]
+    },
+    "latency_ms": 0.033207936212420464,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  }
+]

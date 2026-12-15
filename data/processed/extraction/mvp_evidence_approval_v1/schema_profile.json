@@ -1,0 +1,242 @@
+{
+  "quarterly": {
+    "evidence_id": {
+      "str": 147
+    },
+    "evidence_type": {
+      "str": 147
+    },
+    "ticker": {
+      "str": 147
+    },
+    "slot_id": {
+      "str": 147
+    },
+    "source_path": {
+      "str": 147
+    },
+    "source_sha256": {
+      "str": 147
+    },
+    "basis": {
+      "str": 147
+    },
+    "review_status": {
+      "str": 147
+    },
+    "hold_reasons": {
+      "list": 147
+    },
+    "approved_for_local_retrieval": {
+      "bool": 147
+    },
+    "approved_for_ingestion": {
+      "bool": 147
+    },
+    "calculation_allowed": {
+      "bool": 147
+    },
+    "cross_period_calculation_allowed": {
+      "bool": 147
+    },
+    "cross_company_comparison_allowed": {
+      "bool": 147
+    },
+    "cloud_ingestion_allowed": {
+      "bool": 147
+    },
+    "independent_human_review": {
+      "bool": 147
+    },
+    "source_record": {
+      "dict": 147
+    },
+    "metric": {
+      "str": 147
+    },
+    "literal_metric": {
+      "str": 147
+    },
+    "period_end": {
+      "str": 147
+    },
+    "duration_months": {
+      "int": 147
+    },
+    "period_kind": {
+      "str": 147
+    },
+    "value": {
+      "str": 147
+    },
+    "unit": {
+      "str": 147
+    },
+    "operations_scope": {
+      "str": 147
+    },
+    "reporting_version": {
+      "str": 147
+    },
+    "locator": {
+      "dict": 147
+    },
+    "allowed_mode": {
+      "str": 147
+    }
+  },
+  "annual": {
+    "evidence_id": {
+      "str": 93
+    },
+    "evidence_type": {
+      "str": 93
+    },
+    "ticker": {
+      "str": 93
+    },
+    "slot_id": {
+      "str": 93
+    },
+    "source_path": {
+      "str": 93
+    },
+    "source_sha256": {
+      "str": 93
+    },
+    "basis": {
+      "str": 93
+    },
+    "review_status": {
+      "str": 93
+    },
+    "hold_reasons": {
+      "list": 93
+    },
+    "approved_for_local_retrieval": {
+      "bool": 93
+    },
+    "approved_for_ingestion": {
+      "bool": 93
+    },
+    "calculation_allowed": {
+      "bool": 93
+    },
+    "cross_period_calculation_allowed": {
+      "bool": 93
+    },
+    "cross_company_comparison_allowed": {
+      "bool": 93
+    },
+    "cloud_ingestion_allowed": {
+      "bool": 93
+    },
+    "independent_human_review": {
+      "bool": 93
+    },
+    "source_record": {
+      "dict": 93
+    },
+    "metric": {
+      "str": 93
+    },
+    "literal_metric": {
+      "str": 93
+    },
+    "period_end": {
+      "str": 93
+    },
+    "duration_months": {
+      "int": 93
+    },
+    "period_kind": {
+      "str": 93
+    },
+    "value": {
+      "str": 93
+    },
+    "unit": {
+      "str": 93
+    },
+    "operations_scope": {
+      "str": 93
+    },
+    "reporting_version": {
+      "str": 93
+    },
+    "locator": {
+      "dict": 93
+    },
+    "allowed_mode": {
+      "str": 93
+    }
+  },
+  "narrative": {
+    "evidence_id": {
+      "str": 11
+    },
+    "evidence_type": {
+      "str": 11
+    },
+    "ticker": {
+      "str": 11
+    },
+    "slot_id": {
+      "str": 11
+    },
+    "source_path": {
+      "str": 11
+    },
+    "source_sha256": {
+      "str": 11
+    },
+    "basis": {
+      "str": 11
+    },
+    "review_status": {
+      "str": 11
+    },
+    "hold_reasons": {
+      "list": 11
+    },
+    "approved_for_local_retrieval": {
+      "bool": 11
+    },
+    "approved_for_ingestion": {
+      "bool": 11
+    },
+    "calculation_allowed": {
+      "bool": 11
+    },
+    "cross_period_calculation_allowed": {
+      "bool": 11
+    },
+    "cross_company_comparison_allowed": {
+      "bool": 11
+    },
+    "cloud_ingestion_allowed": {
+      "bool": 11
+    },
+    "independent_human_review": {
+      "bool": 11
+    },
+    "source_record": {
+      "dict": 11
+    },
+    "financial_year": {
+      "str": 11
+    },
+    "topic": {
+      "str": 11
+    },
+    "category": {
+      "str": 11
+    },
+    "locator": {
+      "dict": 11
+    },
+    "allowed_mode": {
+      "str": 11
+    }
+  }
+}

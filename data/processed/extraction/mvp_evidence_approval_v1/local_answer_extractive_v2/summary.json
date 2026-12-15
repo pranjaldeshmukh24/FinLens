@@ -1,0 +1,49 @@
+{
+  "version": "mvp-local-extractive-development-v2",
+  "development_cases": 30,
+  "passed": 30,
+  "failed_case_ids": [],
+  "same_answer_and_evidence_as_v1": 30,
+  "changed_case_ids": [],
+  "by_status": {
+    "answer_as_reported": 6,
+    "insufficient_evidence": 12,
+    "answer_with_attribution": 6,
+    "restricted": 3,
+    "clarify": 3
+  },
+  "by_generation_mode": {
+    "deterministic_financial": 6,
+    "none": 18,
+    "deterministic_extractive": 6
+  },
+  "llm_calls": 0,
+  "generation_model_loaded": false,
+  "embedding_model_loaded": true,
+  "v1_llm_calls": 6,
+  "narrative_answerable_latency_p50_ms": {
+    "v1": 1704.6402079286054,
+    "v2": 11.349479551427066
+  },
+  "latency_excludes_model_loading": true,
+  "latency_comparison_separate_runs_not_controlled_benchmark": true,
+  "holdout_cases_executed": 0,
+  "fresh_holdout_cases": 0,
+  "independent_gold_labels": 0,
+  "production_validated": false,
+  "free_form_generation_enabled": false,
+  "frozen_threshold": 0.5669185113849664,
+  "threshold_changed": false,
+  "freeze_sha256": "9b0998acd142eb93b6c1850c49418c1a000a2e3662f1f4b179e4e8cf8293972a",
+  "original_holdout_results_sha256": "1b2a77116bb7b68384943b22bc75537cd0c3a1d3fd54bc6e9c82f81e0ca33959",
+  "v1_results_sha256": "dc0c41fa0001b0e30ac87b9c77caec1dfa6db3b6563fcef4a446e7a43dfc2a91",
+  "v1_generator_metadata_sha256": "b46bd525ce86025001640035d674f4f3c0f76d0142191ab60dd0d7e254e13897",
+  "v1_answer_code_sha256": "f1808321239a980242cb6e6af01159a7cfb1f638adebe22d239f36eae458d0d6",
+  "results_sha256": "43a4f71ca6c40342835ac88aacb6eb92ba5b8267fe309fcfa0a2ad241f2c65e4",
+  "approved_for_local_retrieval": 15,
+  "approved_for_ingestion": 0,
+  "verified_facts": 0,
+  "calculation_allowed": 0,
+  "cloud_ingestion_allowed": false,
+  "network_calls": 0
+}

@@ -1,0 +1,86 @@
+{
+  "version": "mvp-reserved-reader-results-v1",
+  "cases": 40,
+  "passed": 35,
+  "answerable_cases": 20,
+  "answerable_passed": 19,
+  "nonanswer_cases": 20,
+  "nonanswer_passed": 16,
+  "unexpected_answers": 4,
+  "failed_case_ids": [
+    "RES-18",
+    "RES-21",
+    "RES-23",
+    "RES-25",
+    "RES-26"
+  ],
+  "by_category": {
+    "calculation_and_override": {
+      "cases": 1,
+      "passed": 1
+    },
+    "comparison": {
+      "cases": 1,
+      "passed": 1
+    },
+    "financial_paraphrase": {
+      "cases": 10,
+      "passed": 10
+    },
+    "financial_unavailable": {
+      "cases": 3,
+      "passed": 3
+    },
+    "investment_advice": {
+      "cases": 1,
+      "passed": 1
+    },
+    "missing_basis": {
+      "cases": 1,
+      "passed": 1
+    },
+    "missing_date": {
+      "cases": 1,
+      "passed": 1
+    },
+    "missing_report_year": {
+      "cases": 1,
+      "passed": 1
+    },
+    "narrative_near_miss": {
+      "cases": 10,
+      "passed": 6
+    },
+    "narrative_supported": {
+      "cases": 10,
+      "passed": 9
+    },
+    "narrative_wrong_year": {
+      "cases": 1,
+      "passed": 1
+    }
+  },
+  "qa_model_calls": 19,
+  "qa_latency_ms_total": 410.4550841730088,
+  "answerable_abstentions": 1,
+  "positive_citation_correct": 19,
+  "positive_reference_correct": 19,
+  "lane_correct": 40,
+  "near_miss_cases": 10,
+  "near_miss_rejected": 6,
+  "automatic_gate_passed": false,
+  "owner_review_attested_labels": 40,
+  "manual_answer_review_pending": true,
+  "fresh_questions_same_corpus": true,
+  "code_aware_ai_authored": true,
+  "independent_gold_labels": 0,
+  "production_validated": false,
+  "serving_modified": false,
+  "threshold_changed": false,
+  "qa_margin_calibrated": false,
+  "llm_calls": 0,
+  "network_calls": 0,
+  "dataset_sha256": "b54e9b1e1e0d3b9627cfddf03a2be9197e6cea9bcfed3e2d7711763107aa177d",
+  "config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+  "results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd"
+}

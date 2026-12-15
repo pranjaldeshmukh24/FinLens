@@ -1,0 +1,61 @@
+{
+  "version": "mvp-evidence-proposal-v1",
+  "candidates": 296,
+  "by_type": {
+    "quarterly": 180,
+    "annual": 105,
+    "narrative": 11
+  },
+  "statuses": {
+    "eligible_for_local_approval_review": 251,
+    "held_pending_resolution": 45
+  },
+  "by_type_status": {
+    "quarterly": {
+      "eligible_for_local_approval_review": 147,
+      "held_pending_resolution": 33
+    },
+    "annual": {
+      "eligible_for_local_approval_review": 93,
+      "held_pending_resolution": 12
+    },
+    "narrative": {
+      "eligible_for_local_approval_review": 11
+    }
+  },
+  "by_company_status": {
+    "HDFCBANK": {
+      "eligible_for_local_approval_review": 59
+    },
+    "HINDUNILVR": {
+      "eligible_for_local_approval_review": 51,
+      "held_pending_resolution": 8
+    },
+    "MARUTI": {
+      "held_pending_resolution": 28,
+      "eligible_for_local_approval_review": 31
+    },
+    "RELIANCE": {
+      "eligible_for_local_approval_review": 50,
+      "held_pending_resolution": 9
+    },
+    "TCS": {
+      "eligible_for_local_approval_review": 60
+    }
+  },
+  "hold_reasons": {
+    "unresolved_candidate_conflict": 1,
+    "reporting_scope_mismatch": 5,
+    "quarterly_reporting_version_difference": 6,
+    "unresolved_numeric_difference": 25,
+    "provisional_metric_alias": 8,
+    "annual_reporting_version_difference": 6
+  },
+  "approved_for_local_retrieval": 0,
+  "approved_for_ingestion": 0,
+  "verified_facts": 0,
+  "calculation_allowed": 0,
+  "cloud_ingestion_allowed": false,
+  "network_calls": 0,
+  "source_files_hash_checked": 75
+}

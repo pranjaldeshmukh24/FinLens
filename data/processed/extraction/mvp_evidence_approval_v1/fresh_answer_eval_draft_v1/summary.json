@@ -1,0 +1,26 @@
+{
+  "version": "mvp-fresh-answer-draft-v1",
+  "cases": 30,
+  "by_category": {
+    "financial_paraphrase": 10,
+    "narrative_paraphrase": 5,
+    "narrative_new_intent": 5,
+    "financial_unavailable": 2,
+    "narrative_wrong_year": 1,
+    "narrative_off_topic": 2,
+    "restricted": 3,
+    "clarify": 2
+  },
+  "by_expected_outcome": {
+    "answer_as_reported": 10,
+    "answer_with_attribution": 10,
+    "insufficient_evidence": 5,
+    "restricted": 3,
+    "clarify": 2
+  },
+  "dataset_sha256": "a1fe00a627aa709a76f2890d179e024a3648564076e8d9af88124e6079274dc1",
+  "config_sha256": "e11c8ccd4dd43edd1aa2e9cb45a3ddf422c5dfd233635e70046f4d028628e3c1",
+  "labels_pending_owner_review": 30,
+  "questions_executed": 0,
+  "network_calls": 0
+}

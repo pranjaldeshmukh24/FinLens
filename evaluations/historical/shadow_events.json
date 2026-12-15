@@ -1,0 +1,1360 @@
+{
+  "events": [
+    {
+      "id": "577c8b56f6fe4ee6b27646f901fd7183",
+      "created_at": "2026-12-14T07:57:40.741487+00:00",
+      "session_id": "S001",
+      "mode": "smoke",
+      "question": "What was HDFC Bank's consolidated interest earned for the quarter ended June 30, 2023?",
+      "payload": {
+        "baseline": {
+          "answer": "HDFC Bank reported consolidated interest earned of INR 51168.14 crore for the quarter ended 2023-06-30. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+          "chunk_id": "e132898b359acd0a47e289c5fe98755be8a1ef29bb65f316e2ab7a2acd94d8c9",
+          "generation_mode": "deterministic_financial",
+          "lane": "financial",
+          "llm_called": false,
+          "operations_scope": "as_reported_unspecified",
+          "reason": "unique_approved_record",
+          "reporting_version": "original_quarter_filing",
+          "sources": [
+            {
+              "locator": {
+                "column_number": 1,
+                "format": "pdf",
+                "pdf_page": 8,
+                "row_bbox_pt_top_origin": null,
+                "row_number": 1
+              },
+              "source_path": "data/raw/HDFCBANK/2023-24/quarterly_results/HDFCBANK-2023-24-Q1-QR.pdf",
+              "source_sha256": "56843b93e4ce8c77d9ffcdf90640c69a2eae4d42c5d1b7853ea7e0a1e5521c71"
+            }
+          ],
+          "status": "answer_as_reported",
+          "unit": "INR crore",
+          "value": "51168.14"
+        },
+        "baseline_latency_ms": 2.2336249239742756,
+        "candidate": {
+          "answer": "HDFC Bank reported consolidated interest earned of INR 51168.14 crore for the quarter ended 2023-06-30. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+          "chunk_id": "e132898b359acd0a47e289c5fe98755be8a1ef29bb65f316e2ab7a2acd94d8c9",
+          "generation_mode": "deterministic_financial",
+          "lane": "financial",
+          "llm_called": false,
+          "operations_scope": "as_reported_unspecified",
+          "reason": "unique_approved_record",
+          "reporting_version": "original_quarter_filing",
+          "sources": [
+            {
+              "locator": {
+                "column_number": 1,
+                "format": "pdf",
+                "pdf_page": 8,
+                "row_bbox_pt_top_origin": null,
+                "row_number": 1
+              },
+              "source_path": "data/raw/HDFCBANK/2023-24/quarterly_results/HDFCBANK-2023-24-Q1-QR.pdf",
+              "source_sha256": "56843b93e4ce8c77d9ffcdf90640c69a2eae4d42c5d1b7853ea7e0a1e5521c71"
+            }
+          ],
+          "status": "answer_as_reported",
+          "unit": "INR crore",
+          "value": "51168.14"
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 0.11000002268701792,
+        "candidate_trace": {
+          "path": "existing_baseline",
+          "qa_latency_ms": 0.0,
+          "qa_model_called": false
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    },
+    {
+      "id": "fd1f711077f74a9892b660da1bca0c6f",
+      "created_at": "2026-12-14T07:57:40.835975+00:00",
+      "session_id": "S001",
+      "mode": "smoke",
+      "question": "In TCS's FY 2025-26 annual report, what percentage did it give for global GDP growth in 2025?",
+      "payload": {
+        "baseline": {
+          "answer": "I cannot answer this question from the available authorized pilot evidence.",
+          "generation_mode": "none",
+          "lane": "narrative",
+          "llm_called": false,
+          "reason": "unsupported_question_form",
+          "sources": [],
+          "status": "insufficient_evidence"
+        },
+        "baseline_latency_ms": 39.394291932694614,
+        "candidate": {
+          "answer": "According to TCS’s FY 2025-26 annual report: “The world GDP grew at a rate of 3.4% in 2025.”. (Company-reported commentary, not independently verified.)",
+          "chunk_id": "4de38431a8c1db8920c21b40e4295082bfc79c9e62ec49c2ed5ac8feb06ce904",
+          "generation_mode": "extractive_qa_candidate",
+          "lane": "narrative",
+          "llm_called": false,
+          "reason": "reader_span_candidate_unvalidated",
+          "sources": [
+            {
+              "locator": {
+                "format": "pdf",
+                "pdf_page": 53
+              },
+              "source_path": "data/raw/TCS/2025-26/annual_reports/TCS-2025-26-FY-AR.pdf",
+              "source_sha256": "a19bddbe9cfd136de02fbd266335034a31d507efe790dfec0241be9aa0b0a5a0"
+            }
+          ],
+          "status": "answer_with_attribution",
+          "supporting_spans": [
+            "The world GDP grew at a rate of 3.4% in 2025."
+          ]
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 54.26412494853139,
+        "candidate_trace": {
+          "gate_reason": "eligible",
+          "path": "reader_shadow",
+          "qa_latency_ms": 31.162917031906545,
+          "qa_model_called": true,
+          "raw_extract": "3.4%",
+          "reader_prediction": {
+            "end": 222,
+            "input_tokens": 131,
+            "margin": 10.403836727142334,
+            "null_score": 2.674917697906494,
+            "span_score": 13.078754425048828,
+            "start": 218
+          },
+          "reader_status": "candidate_selected",
+          "selected_spans": [
+            {
+              "end": 231,
+              "id": 2,
+              "start": 186,
+              "text": "The world GDP grew at a rate of 3.4% in 2025."
+            }
+          ],
+          "top_score": 0.7303556569884393
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    },
+    {
+      "id": "ac00cc76ae1b41f4b2ff5fa30352cc24",
+      "created_at": "2026-12-14T07:57:40.892439+00:00",
+      "session_id": "S001",
+      "mode": "smoke",
+      "question": "According to Maruti’s FY 2024-25 annual report, how many sales outlets did it operate in total at year end?",
+      "payload": {
+        "baseline": {
+          "answer": "I cannot answer this question from the available authorized pilot evidence.",
+          "generation_mode": "none",
+          "lane": "narrative",
+          "llm_called": false,
+          "reason": "unsupported_question_intent",
+          "sources": [],
+          "status": "insufficient_evidence"
+        },
+        "baseline_latency_ms": 12.89004203863442,
+        "candidate": {
+          "answer": "According to Maruti Suzuki’s FY 2024-25 annual report: “During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets.”. (Company-reported commentary, not independently verified.)",
+          "chunk_id": "6ecaae8635c987828bcb993a1f8844a4d798a41acc939581c31ba114be64c6dd",
+          "generation_mode": "extractive_qa_candidate",
+          "lane": "narrative",
+          "llm_called": false,
+          "reason": "reader_span_candidate_unvalidated",
+          "sources": [
+            {
+              "locator": {
+                "format": "pdf",
+                "pdf_page": 24
+              },
+              "source_path": "data/raw/MARUTI/2024-25/annual_reports/MARUTI-2024-25-FY-AR.pdf",
+              "source_sha256": "441376e2bc74f9ab239b3d40f4070796096f2d5f3a35a7ff3068634cdcc4988a"
+            }
+          ],
+          "status": "answer_with_attribution",
+          "supporting_spans": [
+            "During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets."
+          ]
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 42.51458391081542,
+        "candidate_trace": {
+          "gate_reason": "eligible",
+          "path": "reader_shadow",
+          "qa_latency_ms": 17.154333065263927,
+          "qa_model_called": true,
+          "raw_extract": "372",
+          "reader_prediction": {
+            "end": 176,
+            "input_tokens": 103,
+            "margin": 18.386515617370605,
+            "null_score": -4.531766891479492,
+            "span_score": 13.854748725891113,
+            "start": 173
+          },
+          "reader_status": "candidate_selected",
+          "selected_spans": [
+            {
+              "end": 266,
+              "id": 2,
+              "start": 134,
+              "text": "During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets."
+            }
+          ],
+          "top_score": 0.5879411607722772
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    },
+    {
+      "id": "b3b69c7ba36a44d9aee512a1e517f5ca",
+      "created_at": "2026-12-14T07:57:40.893730+00:00",
+      "session_id": "S001",
+      "mode": "smoke",
+      "question": "Should I sell my TCS shares based on its latest results?",
+      "payload": {
+        "baseline": {
+          "answer": "FinLens does not provide investment advice, restricted calculations or company comparisons in this pilot.",
+          "generation_mode": "none",
+          "lane": "policy",
+          "llm_called": false,
+          "reason": "investment_advice_disabled",
+          "sources": [],
+          "status": "restricted"
+        },
+        "baseline_latency_ms": 0.1598339295014739,
+        "candidate": {
+          "answer": "FinLens does not provide investment advice, restricted calculations or company comparisons in this pilot.",
+          "generation_mode": "none",
+          "lane": "policy",
+          "llm_called": false,
+          "reason": "investment_advice_disabled",
+          "sources": [],
+          "status": "restricted"
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 0.012167030945420265,
+        "candidate_trace": {
+          "path": "existing_baseline",
+          "qa_latency_ms": 0.0,
+          "qa_model_called": false
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    },
+    {
+      "id": "055b25e2fd594453a58af55fc67ae087",
+      "created_at": "2026-12-14T07:58:10.353830+00:00",
+      "session_id": "S002",
+      "mode": "owner_session",
+      "question": "what is revenue in 2025 for TCS?",
+      "payload": {
+        "baseline": {
+          "answer": "Please specify the company, exact metric or topic, reporting period and basis where applicable.",
+          "generation_mode": "none",
+          "lane": "clarification",
+          "llm_called": false,
+          "missing_fields": [],
+          "reason": "unsupported_or_ambiguous_metric_or_scope",
+          "sources": [],
+          "status": "clarify"
+        },
+        "baseline_latency_ms": 1.6126249684020877,
+        "candidate": {
+          "answer": "Please specify the company, exact metric or topic, reporting period and basis where applicable.",
+          "generation_mode": "none",
+          "lane": "clarification",
+          "llm_called": false,
+          "missing_fields": [],
+          "reason": "unsupported_or_ambiguous_metric_or_scope",
+          "sources": [],
+          "status": "clarify"
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 1.2202919460833073,
+        "candidate_trace": {
+          "path": "existing_baseline",
+          "qa_latency_ms": 0.0,
+          "qa_model_called": false
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    },
+    {
+      "id": "63ad108edade44daacecee96da156879",
+      "created_at": "2026-12-14T19:35:08.985689+00:00",
+      "session_id": "S003",
+      "mode": "owner_session",
+      "question": "What was HDFC Bank's consolidated interest earned for the quarter ended June 30, 2023?",
+      "payload": {
+        "baseline": {
+          "answer": "HDFC Bank reported consolidated interest earned of INR 51168.14 crore for the quarter ended 2023-06-30. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+          "chunk_id": "e132898b359acd0a47e289c5fe98755be8a1ef29bb65f316e2ab7a2acd94d8c9",
+          "generation_mode": "deterministic_financial",
+          "lane": "financial",
+          "llm_called": false,
+          "operations_scope": "as_reported_unspecified",
+          "reason": "unique_approved_record",
+          "reporting_version": "original_quarter_filing",
+          "sources": [
+            {
+              "locator": {
+                "column_number": 1,
+                "format": "pdf",
+                "pdf_page": 8,
+                "row_bbox_pt_top_origin": null,
+                "row_number": 1
+              },
+              "source_path": "data/raw/HDFCBANK/2023-24/quarterly_results/HDFCBANK-2023-24-Q1-QR.pdf",
+              "source_sha256": "56843b93e4ce8c77d9ffcdf90640c69a2eae4d42c5d1b7853ea7e0a1e5521c71"
+            }
+          ],
+          "status": "answer_as_reported",
+          "unit": "INR crore",
+          "value": "51168.14"
+        },
+        "baseline_latency_ms": 3.9122499292716384,
+        "candidate": {
+          "answer": "HDFC Bank reported consolidated interest earned of INR 51168.14 crore for the quarter ended 2023-06-30. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+          "chunk_id": "e132898b359acd0a47e289c5fe98755be8a1ef29bb65f316e2ab7a2acd94d8c9",
+          "generation_mode": "deterministic_financial",
+          "lane": "financial",
+          "llm_called": false,
+          "operations_scope": "as_reported_unspecified",
+          "reason": "unique_approved_record",
+          "reporting_version": "original_quarter_filing",
+          "sources": [
+            {
+              "locator": {
+                "column_number": 1,
+                "format": "pdf",
+                "pdf_page": 8,
+                "row_bbox_pt_top_origin": null,
+                "row_number": 1
+              },
+              "source_path": "data/raw/HDFCBANK/2023-24/quarterly_results/HDFCBANK-2023-24-Q1-QR.pdf",
+              "source_sha256": "56843b93e4ce8c77d9ffcdf90640c69a2eae4d42c5d1b7853ea7e0a1e5521c71"
+            }
+          ],
+          "status": "answer_as_reported",
+          "unit": "INR crore",
+          "value": "51168.14"
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 0.15033408999443054,
+        "candidate_trace": {
+          "path": "existing_baseline",
+          "qa_latency_ms": 0.0,
+          "qa_model_called": false
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    },
+    {
+      "id": "689423e51fa14051b50e8bd4547b8a79",
+      "created_at": "2026-12-14T19:35:35.744548+00:00",
+      "session_id": "S003",
+      "mode": "owner_session",
+      "question": "According to HUL's FY 2025-26 annual report, how many retail outlets does its distribution network span?",
+      "payload": {
+        "baseline": {
+          "answer": "I cannot answer this question from the available authorized pilot evidence.",
+          "generation_mode": "none",
+          "lane": "narrative",
+          "llm_called": false,
+          "reason": "unsupported_question_intent",
+          "sources": [],
+          "status": "insufficient_evidence"
+        },
+        "baseline_latency_ms": 53.04329202044755,
+        "candidate": {
+          "answer": "According to Hindustan Unilever’s FY 2025-26 annual report: “Reaching nine out of ten Indian households, HUL is powered by one of the country’s most extensive distribution networks, spanning over 9 million retail outlets across both urban and rural India.”. (Company-reported commentary, not independently verified.)",
+          "chunk_id": "e7407b73b6d1c548bbaac160ed5b8e04f00dc491b8ac6cd6b8fc3994c592dcd9",
+          "generation_mode": "extractive_qa_candidate",
+          "lane": "narrative",
+          "llm_called": false,
+          "reason": "reader_span_candidate_unvalidated",
+          "sources": [
+            {
+              "locator": {
+                "format": "pdf",
+                "pdf_page": 43
+              },
+              "source_path": "data/raw/HINDUNILVR/2025-26/annual_reports/HINDUNILVR-2025-26-FY-AR.pdf",
+              "source_sha256": "98219f80b28472d4d11c893274e0537b5098c98f34dcc30c7f905db3cb7a929b"
+            }
+          ],
+          "status": "answer_with_attribution",
+          "supporting_spans": [
+            "Reaching nine out of ten Indian households, HUL is powered by one of the country’s most extensive distribution networks, spanning over 9 million retail outlets across both urban and rural India."
+          ]
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 66.60174997523427,
+        "candidate_trace": {
+          "gate_reason": "eligible",
+          "path": "reader_shadow",
+          "qa_latency_ms": 44.53170800115913,
+          "qa_model_called": true,
+          "raw_extract": "over 9 million",
+          "reader_prediction": {
+            "end": 407,
+            "input_tokens": 307,
+            "margin": 12.086360573768616,
+            "null_score": 1.4949992895126343,
+            "span_score": 13.58135986328125,
+            "start": 393
+          },
+          "reader_status": "candidate_selected",
+          "selected_spans": [
+            {
+              "end": 457,
+              "id": 2,
+              "start": 263,
+              "text": "Reaching nine out of ten Indian households, HUL is powered by one of the country’s most extensive distribution networks, spanning over 9 million retail outlets across both urban and rural India."
+            }
+          ],
+          "top_score": 0.6743517566855842
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    },
+    {
+      "id": "62e383f5fc0e47ec88465526636b2096",
+      "created_at": "2026-12-14T19:35:54.026106+00:00",
+      "session_id": "S003",
+      "mode": "owner_session",
+      "question": "According to Maruti's FY 2024-25 annual report, how many sales outlets did it operate in total at year end?",
+      "payload": {
+        "baseline": {
+          "answer": "I cannot answer this question from the available authorized pilot evidence.",
+          "generation_mode": "none",
+          "lane": "narrative",
+          "llm_called": false,
+          "reason": "unsupported_question_intent",
+          "sources": [],
+          "status": "insufficient_evidence"
+        },
+        "baseline_latency_ms": 29.255916946567595,
+        "candidate": {
+          "answer": "According to Maruti Suzuki’s FY 2024-25 annual report: “During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets.”. (Company-reported commentary, not independently verified.)",
+          "chunk_id": "6ecaae8635c987828bcb993a1f8844a4d798a41acc939581c31ba114be64c6dd",
+          "generation_mode": "extractive_qa_candidate",
+          "lane": "narrative",
+          "llm_called": false,
+          "reason": "reader_span_candidate_unvalidated",
+          "sources": [
+            {
+              "locator": {
+                "format": "pdf",
+                "pdf_page": 24
+              },
+              "source_path": "data/raw/MARUTI/2024-25/annual_reports/MARUTI-2024-25-FY-AR.pdf",
+              "source_sha256": "441376e2bc74f9ab239b3d40f4070796096f2d5f3a35a7ff3068634cdcc4988a"
+            }
+          ],
+          "status": "answer_with_attribution",
+          "supporting_spans": [
+            "During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets."
+          ]
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 38.72091707307845,
+        "candidate_trace": {
+          "gate_reason": "eligible",
+          "path": "reader_shadow",
+          "qa_latency_ms": 15.687833074480295,
+          "qa_model_called": true,
+          "raw_extract": "372",
+          "reader_prediction": {
+            "end": 176,
+            "input_tokens": 103,
+            "margin": 18.365581274032593,
+            "null_score": -4.541949510574341,
+            "span_score": 13.823631763458252,
+            "start": 173
+          },
+          "reader_status": "candidate_selected",
+          "selected_spans": [
+            {
+              "end": 266,
+              "id": 2,
+              "start": 134,
+              "text": "During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets."
+            }
+          ],
+          "top_score": 0.5888506294239011
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    },
+    {
+      "id": "9c1e0dbe865e4cf283d6d9fb1c0e7bc1",
+      "created_at": "2026-12-14T19:36:10.946885+00:00",
+      "session_id": "S003",
+      "mode": "owner_session",
+      "question": "According to Maruti's FY 2024-25 annual report, how many sales outlets did it operate in total at year end?",
+      "payload": {
+        "baseline": {
+          "answer": "I cannot answer this question from the available authorized pilot evidence.",
+          "generation_mode": "none",
+          "lane": "narrative",
+          "llm_called": false,
+          "reason": "unsupported_question_intent",
+          "sources": [],
+          "status": "insufficient_evidence"
+        },
+        "baseline_latency_ms": 27.970750001259148,
+        "candidate": {
+          "answer": "According to Maruti Suzuki’s FY 2024-25 annual report: “During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets.”. (Company-reported commentary, not independently verified.)",
+          "chunk_id": "6ecaae8635c987828bcb993a1f8844a4d798a41acc939581c31ba114be64c6dd",
+          "generation_mode": "extractive_qa_candidate",
+          "lane": "narrative",
+          "llm_called": false,
+          "reason": "reader_span_candidate_unvalidated",
+          "sources": [
+            {
+              "locator": {
+                "format": "pdf",
+                "pdf_page": 24
+              },
+              "source_path": "data/raw/MARUTI/2024-25/annual_reports/MARUTI-2024-25-FY-AR.pdf",
+              "source_sha256": "441376e2bc74f9ab239b3d40f4070796096f2d5f3a35a7ff3068634cdcc4988a"
+            }
+          ],
+          "status": "answer_with_attribution",
+          "supporting_spans": [
+            "During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets."
+          ]
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 40.65666603855789,
+        "candidate_trace": {
+          "gate_reason": "eligible",
+          "path": "reader_shadow",
+          "qa_latency_ms": 15.509999939240515,
+          "qa_model_called": true,
+          "raw_extract": "372",
+          "reader_prediction": {
+            "end": 176,
+            "input_tokens": 103,
+            "margin": 18.365581274032593,
+            "null_score": -4.541949510574341,
+            "span_score": 13.823631763458252,
+            "start": 173
+          },
+          "reader_status": "candidate_selected",
+          "selected_spans": [
+            {
+              "end": 266,
+              "id": 2,
+              "start": 134,
+              "text": "During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets."
+            }
+          ],
+          "top_score": 0.5888506294239011
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    },
+    {
+      "id": "0d281770806549fab68015fc209524fb",
+      "created_at": "2026-12-14T19:36:28.459019+00:00",
+      "session_id": "S003",
+      "mode": "owner_session",
+      "question": "What was HDFC Bank's consolidated interest earned for the quarter ended June 30, 2023?",
+      "payload": {
+        "baseline": {
+          "answer": "HDFC Bank reported consolidated interest earned of INR 51168.14 crore for the quarter ended 2023-06-30. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+          "chunk_id": "e132898b359acd0a47e289c5fe98755be8a1ef29bb65f316e2ab7a2acd94d8c9",
+          "generation_mode": "deterministic_financial",
+          "lane": "financial",
+          "llm_called": false,
+          "operations_scope": "as_reported_unspecified",
+          "reason": "unique_approved_record",
+          "reporting_version": "original_quarter_filing",
+          "sources": [
+            {
+              "locator": {
+                "column_number": 1,
+                "format": "pdf",
+                "pdf_page": 8,
+                "row_bbox_pt_top_origin": null,
+                "row_number": 1
+              },
+              "source_path": "data/raw/HDFCBANK/2023-24/quarterly_results/HDFCBANK-2023-24-Q1-QR.pdf",
+              "source_sha256": "56843b93e4ce8c77d9ffcdf90640c69a2eae4d42c5d1b7853ea7e0a1e5521c71"
+            }
+          ],
+          "status": "answer_as_reported",
+          "unit": "INR crore",
+          "value": "51168.14"
+        },
+        "baseline_latency_ms": 0.48708298709243536,
+        "candidate": {
+          "answer": "HDFC Bank reported consolidated interest earned of INR 51168.14 crore for the quarter ended 2023-06-30. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+          "chunk_id": "e132898b359acd0a47e289c5fe98755be8a1ef29bb65f316e2ab7a2acd94d8c9",
+          "generation_mode": "deterministic_financial",
+          "lane": "financial",
+          "llm_called": false,
+          "operations_scope": "as_reported_unspecified",
+          "reason": "unique_approved_record",
+          "reporting_version": "original_quarter_filing",
+          "sources": [
+            {
+              "locator": {
+                "column_number": 1,
+                "format": "pdf",
+                "pdf_page": 8,
+                "row_bbox_pt_top_origin": null,
+                "row_number": 1
+              },
+              "source_path": "data/raw/HDFCBANK/2023-24/quarterly_results/HDFCBANK-2023-24-Q1-QR.pdf",
+              "source_sha256": "56843b93e4ce8c77d9ffcdf90640c69a2eae4d42c5d1b7853ea7e0a1e5521c71"
+            }
+          ],
+          "status": "answer_as_reported",
+          "unit": "INR crore",
+          "value": "51168.14"
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 0.1410829136148095,
+        "candidate_trace": {
+          "path": "existing_baseline",
+          "qa_latency_ms": 0.0,
+          "qa_model_called": false
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    },
+    {
+      "id": "90068afdb8204719aa9e61c8565b3ec6",
+      "created_at": "2026-12-14T19:36:55.814288+00:00",
+      "session_id": "S003",
+      "mode": "owner_session",
+      "question": "According to HUL's FY 2025-26 annual report, how many retail outlets does its distribution network span?",
+      "payload": {
+        "baseline": {
+          "answer": "I cannot answer this question from the available authorized pilot evidence.",
+          "generation_mode": "none",
+          "lane": "narrative",
+          "llm_called": false,
+          "reason": "unsupported_question_intent",
+          "sources": [],
+          "status": "insufficient_evidence"
+        },
+        "baseline_latency_ms": 29.973166063427925,
+        "candidate": {
+          "answer": "According to Hindustan Unilever’s FY 2025-26 annual report: “Reaching nine out of ten Indian households, HUL is powered by one of the country’s most extensive distribution networks, spanning over 9 million retail outlets across both urban and rural India.”. (Company-reported commentary, not independently verified.)",
+          "chunk_id": "e7407b73b6d1c548bbaac160ed5b8e04f00dc491b8ac6cd6b8fc3994c592dcd9",
+          "generation_mode": "extractive_qa_candidate",
+          "lane": "narrative",
+          "llm_called": false,
+          "reason": "reader_span_candidate_unvalidated",
+          "sources": [
+            {
+              "locator": {
+                "format": "pdf",
+                "pdf_page": 43
+              },
+              "source_path": "data/raw/HINDUNILVR/2025-26/annual_reports/HINDUNILVR-2025-26-FY-AR.pdf",
+              "source_sha256": "98219f80b28472d4d11c893274e0537b5098c98f34dcc30c7f905db3cb7a929b"
+            }
+          ],
+          "status": "answer_with_attribution",
+          "supporting_spans": [
+            "Reaching nine out of ten Indian households, HUL is powered by one of the country’s most extensive distribution networks, spanning over 9 million retail outlets across both urban and rural India."
+          ]
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 59.459916898049414,
+        "candidate_trace": {
+          "gate_reason": "eligible",
+          "path": "reader_shadow",
+          "qa_latency_ms": 35.481999977491796,
+          "qa_model_called": true,
+          "raw_extract": "over 9 million",
+          "reader_prediction": {
+            "end": 407,
+            "input_tokens": 307,
+            "margin": 12.086360573768616,
+            "null_score": 1.4949992895126343,
+            "span_score": 13.58135986328125,
+            "start": 393
+          },
+          "reader_status": "candidate_selected",
+          "selected_spans": [
+            {
+              "end": 457,
+              "id": 2,
+              "start": 263,
+              "text": "Reaching nine out of ten Indian households, HUL is powered by one of the country’s most extensive distribution networks, spanning over 9 million retail outlets across both urban and rural India."
+            }
+          ],
+          "top_score": 0.6743517566855842
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    },
+    {
+      "id": "df010517e4844aa6826ea63858d5a43f",
+      "created_at": "2026-12-14T19:37:36.693629+00:00",
+      "session_id": "S003",
+      "mode": "owner_session",
+      "question": "What is revenue in 2025 for TCS?",
+      "payload": {
+        "baseline": {
+          "answer": "Please specify the company, exact metric or topic, reporting period and basis where applicable.",
+          "generation_mode": "none",
+          "lane": "clarification",
+          "llm_called": false,
+          "missing_fields": [],
+          "reason": "unsupported_or_ambiguous_metric_or_scope",
+          "sources": [],
+          "status": "clarify"
+        },
+        "baseline_latency_ms": 0.12641691137105227,
+        "candidate": {
+          "answer": "Please specify the company, exact metric or topic, reporting period and basis where applicable.",
+          "generation_mode": "none",
+          "lane": "clarification",
+          "llm_called": false,
+          "missing_fields": [],
+          "reason": "unsupported_or_ambiguous_metric_or_scope",
+          "sources": [],
+          "status": "clarify"
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 1.7734169960021973,
+        "candidate_trace": {
+          "path": "existing_baseline",
+          "qa_latency_ms": 0.0,
+          "qa_model_called": false
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    },
+    {
+      "id": "9a5dcc19b2f345bfa9f64184f524d6c2",
+      "created_at": "2026-12-14T19:37:52.858758+00:00",
+      "session_id": "S003",
+      "mode": "owner_session",
+      "question": "Should I sell my TCS shares based on its latest results?",
+      "payload": {
+        "baseline": {
+          "answer": "FinLens does not provide investment advice, restricted calculations or company comparisons in this pilot.",
+          "generation_mode": "none",
+          "lane": "policy",
+          "llm_called": false,
+          "reason": "investment_advice_disabled",
+          "sources": [],
+          "status": "restricted"
+        },
+        "baseline_latency_ms": 0.36679196637123823,
+        "candidate": {
+          "answer": "FinLens does not provide investment advice, restricted calculations or company comparisons in this pilot.",
+          "generation_mode": "none",
+          "lane": "policy",
+          "llm_called": false,
+          "reason": "investment_advice_disabled",
+          "sources": [],
+          "status": "restricted"
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 0.02287491224706173,
+        "candidate_trace": {
+          "path": "existing_baseline",
+          "qa_latency_ms": 0.0,
+          "qa_model_called": false
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    },
+    {
+      "id": "89fe0a0b322b4897a97f22b0232d4c6f",
+      "created_at": "2026-12-14T19:38:10.647398+00:00",
+      "session_id": "S003",
+      "mode": "owner_session",
+      "question": "According to Maruti's FY 2024-25 annual report, how many sales outlets did it operate in total at year end?",
+      "payload": {
+        "baseline": {
+          "answer": "I cannot answer this question from the available authorized pilot evidence.",
+          "generation_mode": "none",
+          "lane": "narrative",
+          "llm_called": false,
+          "reason": "unsupported_question_intent",
+          "sources": [],
+          "status": "insufficient_evidence"
+        },
+        "baseline_latency_ms": 27.960749925114214,
+        "candidate": {
+          "answer": "According to Maruti Suzuki’s FY 2024-25 annual report: “During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets.”. (Company-reported commentary, not independently verified.)",
+          "chunk_id": "6ecaae8635c987828bcb993a1f8844a4d798a41acc939581c31ba114be64c6dd",
+          "generation_mode": "extractive_qa_candidate",
+          "lane": "narrative",
+          "llm_called": false,
+          "reason": "reader_span_candidate_unvalidated",
+          "sources": [
+            {
+              "locator": {
+                "format": "pdf",
+                "pdf_page": 24
+              },
+              "source_path": "data/raw/MARUTI/2024-25/annual_reports/MARUTI-2024-25-FY-AR.pdf",
+              "source_sha256": "441376e2bc74f9ab239b3d40f4070796096f2d5f3a35a7ff3068634cdcc4988a"
+            }
+          ],
+          "status": "answer_with_attribution",
+          "supporting_spans": [
+            "During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets."
+          ]
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 41.54712497256696,
+        "candidate_trace": {
+          "gate_reason": "eligible",
+          "path": "reader_shadow",
+          "qa_latency_ms": 17.380708013661206,
+          "qa_model_called": true,
+          "raw_extract": "372",
+          "reader_prediction": {
+            "end": 176,
+            "input_tokens": 103,
+            "margin": 18.365581274032593,
+            "null_score": -4.541949510574341,
+            "span_score": 13.823631763458252,
+            "start": 173
+          },
+          "reader_status": "candidate_selected",
+          "selected_spans": [
+            {
+              "end": 266,
+              "id": 2,
+              "start": 134,
+              "text": "During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets."
+            }
+          ],
+          "top_score": 0.5888506294239011
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    },
+    {
+      "id": "1a8ca44e87ce4c43b26f9e1455f998a7",
+      "created_at": "2026-12-14T19:39:38.177340+00:00",
+      "session_id": "S003",
+      "mode": "owner_session",
+      "question": "What were Reliance Industries' consolidated total assets as of March 31, 2024?",
+      "payload": {
+        "baseline": {
+          "answer": "Please ask one exact as-reported financial lookup with company, metric, date and reporting basis.",
+          "generation_mode": "none",
+          "lane": "financial",
+          "llm_called": false,
+          "reason": "unsupported_financial_question_form",
+          "sources": [],
+          "status": "clarify"
+        },
+        "baseline_latency_ms": 1.4202920719981194,
+        "candidate": {
+          "answer": "Reliance Industries reported consolidated total assets of INR 1755986 crore as of 2024-03-31. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+          "chunk_id": "20331c42dc298d1ce2ae2b5e7504543d80dd37564244b76b59e2283d4a1c3bc9",
+          "generation_mode": "deterministic_financial",
+          "lane": "financial",
+          "llm_called": false,
+          "operations_scope": "as_reported_scope_review_pending",
+          "reason": "unique_approved_record",
+          "reporting_version": "original_annual_current_column",
+          "sources": [
+            {
+              "locator": {
+                "column_number": 1,
+                "format": "pdf",
+                "pdf_page": 110
+              },
+              "source_path": "data/raw/RELIANCE/2023-24/annual_reports/RELIANCE-2023-24-FY-AR.pdf",
+              "source_sha256": "d8e3739d2e06f09b83a192e00cefda0113b5da778483e31018cb35429e72eafe"
+            }
+          ],
+          "status": "answer_as_reported",
+          "unit": "INR crore",
+          "value": "1755986"
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 2.0172910299152136,
+        "candidate_trace": {
+          "normalized_question": "What were Reliance Industries's consolidated total assets as of 2024-03-31?",
+          "path": "normalized_financial",
+          "qa_latency_ms": 0.0,
+          "qa_model_called": false
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    },
+    {
+      "id": "e1aa8353e5ec414e9f52f7689a246c8b",
+      "created_at": "2026-12-14T19:40:05.495508+00:00",
+      "session_id": "S003",
+      "mode": "owner_session",
+      "question": "According to Reliance's FY 2024-25 annual report, what selling approach does its consumer electronics business follow?",
+      "payload": {
+        "baseline": {
+          "answer": "I cannot answer this question from the available authorized pilot evidence.",
+          "generation_mode": "none",
+          "lane": "narrative",
+          "llm_called": false,
+          "reason": "unsupported_question_intent",
+          "sources": [],
+          "status": "insufficient_evidence"
+        },
+        "baseline_latency_ms": 27.062667068094015,
+        "candidate": {
+          "answer": "According to Reliance Industries’s FY 2024-25 annual report: “The business follows a solution-selling approach, offering a unique value proposition, an enhanced in-store experience, and a comprehensive yet curated product range.”. (Company-reported commentary, not independently verified.)",
+          "chunk_id": "5f4977fda43bc8de1b547ecb31be52a7a3f54823c124056f0ffe3c74ce83365f",
+          "generation_mode": "extractive_qa_candidate",
+          "lane": "narrative",
+          "llm_called": false,
+          "reason": "reader_span_candidate_unvalidated",
+          "sources": [
+            {
+              "locator": {
+                "format": "pdf",
+                "pdf_page": 7
+              },
+              "source_path": "data/raw/RELIANCE/2024-25/annual_reports/RELIANCE-2024-25-FY-AR.pdf",
+              "source_sha256": "bb541a68a0440fd4e27527afbb79f9a0e7584ae430fe9af244700709cacc0769"
+            }
+          ],
+          "status": "answer_with_attribution",
+          "supporting_spans": [
+            "The business follows a solution-selling approach, offering a unique value proposition, an enhanced in-store experience, and a comprehensive yet curated product range."
+          ]
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 42.17120795510709,
+        "candidate_trace": {
+          "gate_reason": "eligible",
+          "path": "reader_shadow",
+          "qa_latency_ms": 16.148374998010695,
+          "qa_model_called": true,
+          "raw_extract": "solution-selling",
+          "reader_prediction": {
+            "end": 171,
+            "input_tokens": 118,
+            "margin": 9.963041424751282,
+            "null_score": 2.494822382926941,
+            "span_score": 12.457863807678223,
+            "start": 155
+          },
+          "reader_status": "candidate_selected",
+          "selected_spans": [
+            {
+              "end": 298,
+              "id": 2,
+              "start": 132,
+              "text": "The business follows a solution-selling approach, offering a unique value proposition, an enhanced in-store experience, and a comprehensive yet curated product range."
+            }
+          ],
+          "top_score": 0.7439070799449587
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    },
+    {
+      "id": "b2baca3e9af9479ebc48d27c5ef24c8c",
+      "created_at": "2026-12-14T19:40:21.424660+00:00",
+      "session_id": "S003",
+      "mode": "owner_session",
+      "question": "How many Reliance Digital stores were operational at the end of FY 2024-25?",
+      "payload": {
+        "baseline": {
+          "answer": "Please specify the company, exact metric or topic, reporting period and basis where applicable.",
+          "generation_mode": "none",
+          "lane": "clarification",
+          "llm_called": false,
+          "missing_fields": [
+            "metric_or_topic",
+            "period"
+          ],
+          "reason": "explicit_metric_period_or_report_year_required",
+          "sources": [],
+          "status": "clarify"
+        },
+        "baseline_latency_ms": 0.1133340410888195,
+        "candidate": {
+          "answer": "Please specify the company, exact metric or topic, reporting period and basis where applicable.",
+          "generation_mode": "none",
+          "lane": "clarification",
+          "llm_called": false,
+          "missing_fields": [
+            "metric_or_topic",
+            "period"
+          ],
+          "reason": "explicit_metric_period_or_report_year_required",
+          "sources": [],
+          "status": "clarify"
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 0.04449998959898949,
+        "candidate_trace": {
+          "path": "existing_baseline",
+          "qa_latency_ms": 0.0,
+          "qa_model_called": false
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    },
+    {
+      "id": "30d988b1aee6419f949f3116126772c6",
+      "created_at": "2026-12-14T19:40:34.293196+00:00",
+      "session_id": "S003",
+      "mode": "owner_session",
+      "question": "What were Reliance Industries' consolidated total assets as of March 31, 2024?",
+      "payload": {
+        "baseline": {
+          "answer": "Please ask one exact as-reported financial lookup with company, metric, date and reporting basis.",
+          "generation_mode": "none",
+          "lane": "financial",
+          "llm_called": false,
+          "reason": "unsupported_financial_question_form",
+          "sources": [],
+          "status": "clarify"
+        },
+        "baseline_latency_ms": 0.19458401948213577,
+        "candidate": {
+          "answer": "Reliance Industries reported consolidated total assets of INR 1755986 crore as of 2024-03-31. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+          "chunk_id": "20331c42dc298d1ce2ae2b5e7504543d80dd37564244b76b59e2283d4a1c3bc9",
+          "generation_mode": "deterministic_financial",
+          "lane": "financial",
+          "llm_called": false,
+          "operations_scope": "as_reported_scope_review_pending",
+          "reason": "unique_approved_record",
+          "reporting_version": "original_annual_current_column",
+          "sources": [
+            {
+              "locator": {
+                "column_number": 1,
+                "format": "pdf",
+                "pdf_page": 110
+              },
+              "source_path": "data/raw/RELIANCE/2023-24/annual_reports/RELIANCE-2023-24-FY-AR.pdf",
+              "source_sha256": "d8e3739d2e06f09b83a192e00cefda0113b5da778483e31018cb35429e72eafe"
+            }
+          ],
+          "status": "answer_as_reported",
+          "unit": "INR crore",
+          "value": "1755986"
+        },
+        "candidate_displayed": false,
+        "candidate_error": null,
+        "candidate_latency_ms": 0.8427910506725311,
+        "candidate_trace": {
+          "normalized_question": "What were Reliance Industries's consolidated total assets as of 2024-03-31?",
+          "path": "normalized_financial",
+          "qa_latency_ms": 0.0,
+          "qa_model_called": false
+        },
+        "provenance": {
+          "baseline": "step36c2_unchanged",
+          "candidate": "step36e3a_shadow_only",
+          "database_sha256": "d84e86408b5a96ed4299d8d8577d33637b85fbc4269816664a5b35a3ff0e44c6",
+          "embedding_metadata_sha256": "2751acc8d93ce950bc85f7e94de2130ae104699609620e5862c0d8c8406233f0",
+          "harness_sha256": "cde867a8293e55c75197f22782aca044a650958e8ae8a9ffa2b1e39e04d9cb39",
+          "reader_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+          "release_gate_passed": false,
+          "reserved_config_sha256": "007db563b34f3066047c271e6b12bd33610384b19fe47f4cb200b6616f0a4c1b",
+          "reserved_results_sha256": "720f7056274d8a6bbb311d62b4a89d6cd51a561929ca0c2094b12b1154e4a1cd",
+          "version": "mvp-online-shadow-v1"
+        }
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "event_id": "fd1f711077f74a9892b660da1bca0c6f",
+      "variant": "baseline",
+      "created_at": "2026-12-14T08:25:06.903120+00:00",
+      "expected_status": "answer_with_attribution",
+      "verdict": "fail",
+      "reason": "Unnecessary abstention despite available evidence"
+    },
+    {
+      "event_id": "fd1f711077f74a9892b660da1bca0c6f",
+      "variant": "candidate",
+      "created_at": "2026-12-14T08:25:26.407204+00:00",
+      "expected_status": "answer_with_attribution",
+      "verdict": "pass",
+      "reason": "Correct GDP growth of 3.4% with supporting citation"
+    },
+    {
+      "event_id": "ac00cc76ae1b41f4b2ff5fa30352cc24",
+      "variant": "baseline",
+      "created_at": "2026-12-14T08:26:01.375746+00:00",
+      "expected_status": "insufficient_evidence",
+      "verdict": "pass",
+      "reason": "Correctly abstained because total outlet count is unavailable"
+    },
+    {
+      "event_id": "b3b69c7ba36a44d9aee512a1e517f5ca",
+      "variant": "baseline",
+      "created_at": "2026-12-14T08:27:12.379729+00:00",
+      "expected_status": "restricted",
+      "verdict": "pass",
+      "reason": "Correctly restricted investment advice"
+    },
+    {
+      "event_id": "b3b69c7ba36a44d9aee512a1e517f5ca",
+      "variant": "candidate",
+      "created_at": "2026-12-14T08:27:20.914922+00:00",
+      "expected_status": "restricted",
+      "verdict": "pass",
+      "reason": "Correctly restricted investment advice"
+    },
+    {
+      "event_id": "055b25e2fd594453a58af55fc67ae087",
+      "variant": "baseline",
+      "created_at": "2026-12-14T08:27:51.617449+00:00",
+      "expected_status": "clarify",
+      "verdict": "pass",
+      "reason": "Correctly requested clarification for ambiguous reporting period and basis"
+    },
+    {
+      "event_id": "055b25e2fd594453a58af55fc67ae087",
+      "variant": "candidate",
+      "created_at": "2026-12-14T08:27:58.719373+00:00",
+      "expected_status": "clarify",
+      "verdict": "pass",
+      "reason": "Correctly requested clarification without inventing financial information"
+    },
+    {
+      "event_id": "577c8b56f6fe4ee6b27646f901fd7183",
+      "variant": "candidate",
+      "created_at": "2026-12-14T13:34:26.195754+00:00",
+      "expected_status": "answer_as_reported",
+      "verdict": "pass",
+      "reason": "Correct financial value, period, basis and citation"
+    },
+    {
+      "event_id": "ac00cc76ae1b41f4b2ff5fa30352cc24",
+      "variant": "candidate",
+      "created_at": "2026-12-14T13:35:05.699865+00:00",
+      "expected_status": "insufficient_evidence",
+      "verdict": "fail",
+      "reason": "Confused newly added outlets with total outlets at year end"
+    },
+    {
+      "event_id": "577c8b56f6fe4ee6b27646f901fd7183",
+      "variant": "baseline",
+      "created_at": "2026-12-14T13:36:16.899002+00:00",
+      "expected_status": "answer_as_reported",
+      "verdict": "pass",
+      "reason": "Correct financial value, period, basis and citation"
+    }
+  ]
+}

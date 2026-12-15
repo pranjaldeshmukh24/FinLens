@@ -1,0 +1,20 @@
+{
+  "version": "mvp-dashboard-review-summary-v1",
+  "pilot_records": 15,
+  "source_match_reported": 15,
+  "held_by_reviewer": 0,
+  "skipped": 0,
+  "approved_for_local_retrieval": 0,
+  "approved_for_ingestion": 0,
+  "verified_facts": 0,
+  "calculation_allowed": 0,
+  "cloud_ingestion_allowed": false,
+  "network_calls": 0,
+  "decisions_recorded": 15,
+  "pending": 0,
+  "review_complete": true,
+  "packet_sha256": "5b65c0dd414f925ed13d1f1176fa45d403e8c1f15c043ae7e1e52383a115b5bb",
+  "review_method": "mvp-dashboard-review-v1",
+  "independent_human_review": false,
+  "legacy_cli_run_excluded": true
+}

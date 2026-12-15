@@ -1,0 +1,1304 @@
+[
+  {
+    "case_id": "FRESH-01",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "HDFC Bank reported consolidated interest earned of INR 51168.14 crore for the quarter ended 2023-06-30. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/HDFCBANK/2023-24/quarterly_results/HDFCBANK-2023-24-Q1-QR.pdf",
+          "source_sha256": "56843b93e4ce8c77d9ffcdf90640c69a2eae4d42c5d1b7853ea7e0a1e5521c71",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 8,
+            "row_bbox_pt_top_origin": null,
+            "row_number": 1
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "e132898b359acd0a47e289c5fe98755be8a1ef29bb65f316e2ab7a2acd94d8c9",
+      "value": "51168.14",
+      "unit": "INR crore",
+      "operations_scope": "as_reported_unspecified",
+      "reporting_version": "original_quarter_filing"
+    },
+    "trace": {
+      "path": "normalized_financial",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0,
+      "normalized_question": "What was HDFC Bank's consolidated interest earned for the quarter ended 2023-06-30?"
+    },
+    "latency_ms": 3.9681659545749426,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-02",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "HDFC Bank reported consolidated total assets of INR 4030194.26 crore as of 2024-03-31. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/HDFCBANK/2023-24/annual_reports/HDFCBANK-2023-24-FY-AR.pdf",
+          "source_sha256": "40f73920a8b153ecb04a826db8d916e904da9f99ba6dd1e054a9a2da60524793",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 412
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "0a3395429328c4f4ee49d05ac09fe8d912ae15353403c13bb936344c69cf5a12",
+      "value": "4030194.26",
+      "unit": "INR crore",
+      "operations_scope": "as_reported_scope_review_pending",
+      "reporting_version": "original_annual_current_column"
+    },
+    "trace": {
+      "path": "existing_baseline",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0
+    },
+    "latency_ms": 0.588499940931797,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-03",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "Hindustan Unilever reported consolidated profit for period of INR 2556 crore for the quarter ended 2023-06-30. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/HINDUNILVR/2023-24/quarterly_results_excel/HINDUNILVR-2023-24-Q1-QR.xlsx",
+          "source_sha256": "53ff9f46e007627f5ab11c9a10201d66c68c4437043bf88dd21ac6e2e3bb39df",
+          "locator": {
+            "format": "xlsx",
+            "label_cell": "E49",
+            "sheet": "SEBI Consolidated",
+            "value_cell": "C49"
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "4671f56392c9af47b9e501671d88fbdfe6e740bca33bf849371ccc2377a117a9",
+      "value": "2556",
+      "unit": "INR crore",
+      "operations_scope": "total_as_reported",
+      "reporting_version": "original_quarter_filing"
+    },
+    "trace": {
+      "path": "normalized_financial",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0,
+      "normalized_question": "What was Hindustan Unilever's consolidated profit for period for the quarter ended 2023-06-30?"
+    },
+    "latency_ms": 0.8020420791581273,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-04",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "Hindustan Unilever reported consolidated total assets of INR 78499 crore as of 2024-03-31. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/HINDUNILVR/2023-24/annual_reports/HINDUNILVR-2023-24-FY-AR.pdf",
+          "source_sha256": "6e2bdcfb3b193e977c73e09f36f91e58d650f23daf9f5a36a4fe21b3c53be8d5",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 177
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "732812a88d5ee737aa7486de30181ae7d73077e70d92b9a571d4a72d0e1f5665",
+      "value": "78499",
+      "unit": "INR crore",
+      "operations_scope": "as_reported_scope_review_pending",
+      "reporting_version": "original_annual_current_column"
+    },
+    "trace": {
+      "path": "normalized_financial",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0,
+      "normalized_question": "What were Hindustan Unilever's consolidated total assets as of 2024-03-31?"
+    },
+    "latency_ms": 0.7731670048087835,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-05",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "Maruti Suzuki reported consolidated profit for period of INR 3759.7 crore for the quarter ended 2024-06-30. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/MARUTI/2024-25/quarterly_results/MARUTI-2024-25-Q1-QR.pdf",
+          "source_sha256": "f29d8345d3099322b725a3dcdd8964b174bfb5c1f9c0536eeccc2e24c052cabd",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 4,
+            "row_bbox_pt_top_origin": null,
+            "row_number": "IX"
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "2a783ec6e5059c9e80b47c4ab38b63242acaad7bbc698c50e3e6d4d1f97ec80e",
+      "value": "3759.7",
+      "unit": "INR crore",
+      "operations_scope": "as_reported_unspecified",
+      "reporting_version": "original_quarter_filing"
+    },
+    "trace": {
+      "path": "existing_baseline",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0
+    },
+    "latency_ms": 0.5547499749809504,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-06",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "Maruti Suzuki reported consolidated total assets of INR 115350.8 crore as of 2024-03-31. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/MARUTI/2023-24/annual_reports/MARUTI-2023-24-FY-AR.pdf",
+          "source_sha256": "dce8485ec7c4e132695a2596a2c58d0f6c2b9ea51f81ea2ae768fe024e5360f1",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 194
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "8df4d46a0c961ebc2686c5e9d267573b88e284d1dfbc60ae90da12cfedd2ffe1",
+      "value": "115350.8",
+      "unit": "INR crore",
+      "operations_scope": "as_reported_scope_review_pending",
+      "reporting_version": "original_annual_current_column"
+    },
+    "trace": {
+      "path": "normalized_financial",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0,
+      "normalized_question": "What were Maruti Suzuki's consolidated total assets as of 2024-03-31?"
+    },
+    "latency_ms": 0.7094589527696371,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-07",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "Reliance Industries reported consolidated profit for period of INR 18258 crore for the quarter ended 2023-06-30. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/RELIANCE/2023-24/quarterly_results/RELIANCE-2023-24-Q1-QR.pdf",
+          "source_sha256": "382df305fc9cf4ae0952cf91a1836cfe05863e7a8dd3e15bf78d7732842e6c82",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 23
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "6c797102ed71a40e25ca60bf81158f126de6005dd24b7bc695706b9a21e988a3",
+      "value": "18258",
+      "unit": "INR crore",
+      "operations_scope": "total_as_reported",
+      "reporting_version": "original_quarter_filing"
+    },
+    "trace": {
+      "path": "existing_baseline",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0
+    },
+    "latency_ms": 0.5491250194609165,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-08",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "Reliance Industries reported consolidated total assets of INR 1755986 crore as of 2024-03-31. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/RELIANCE/2023-24/annual_reports/RELIANCE-2023-24-FY-AR.pdf",
+          "source_sha256": "d8e3739d2e06f09b83a192e00cefda0113b5da778483e31018cb35429e72eafe",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 110
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "20331c42dc298d1ce2ae2b5e7504543d80dd37564244b76b59e2283d4a1c3bc9",
+      "value": "1755986",
+      "unit": "INR crore",
+      "operations_scope": "as_reported_scope_review_pending",
+      "reporting_version": "original_annual_current_column"
+    },
+    "trace": {
+      "path": "normalized_financial",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0,
+      "normalized_question": "What were Reliance Industries's consolidated total assets as of 2024-03-31?"
+    },
+    "latency_ms": 0.845208065584302,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-09",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "TCS reported consolidated profit for period of INR 11120 crore for the quarter ended 2023-06-30. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/TCS/2023-24/quarterly_results/TCS-2023-24-Q1-QR.pdf",
+          "source_sha256": "ae8a2b7e277350841708efbffdcfedebc7087fa0efd18d1a8fde18687773a3b8",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 1
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "f420935581e71268a946fca5f893a17c3ae9021af36d510a421fda869f31088a",
+      "value": "11120",
+      "unit": "INR crore",
+      "operations_scope": "as_reported_unspecified",
+      "reporting_version": "original_quarter_filing"
+    },
+    "trace": {
+      "path": "normalized_financial",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0,
+      "normalized_question": "What was TCS's consolidated profit for period for the quarter ended 2023-06-30?"
+    },
+    "latency_ms": 0.80829206854105,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-10",
+    "category": "financial_paraphrase",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "TCS reported consolidated total assets of INR 146449 crore as of 2024-03-31. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/TCS/2023-24/annual_reports/TCS-2023-24-FY-AR.pdf",
+          "source_sha256": "4368b3466c37a083d50bfc19580d993652172937d8b3f11e6660001ee2af607f",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 180
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "0683bc707807319a22ecade5f0c2636fe13b79fb79b5b343c17a56e211fc36c6",
+      "value": "146449",
+      "unit": "INR crore",
+      "operations_scope": "as_reported_scope_review_pending",
+      "reporting_version": "original_annual_current_column"
+    },
+    "trace": {
+      "path": "existing_baseline",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0
+    },
+    "latency_ms": 0.5668749799951911,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-11",
+    "category": "narrative_paraphrase",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "answer_with_attribution",
+      "reason": "reader_span_candidate_unvalidated",
+      "lane": "narrative",
+      "answer": "According to HDFC Bank’s FY 2023-24 annual report: “The Group operates in the following segments: a) Treasury The treasury segment primarily consists of net interest earnings from the Bank’s investment portfolio, money market borrowing and lending, gains or losses on investment operations and on account of trading in foreign exchange and derivative contracts.”. (Company-reported commentary, not independently verified.)",
+      "sources": [
+        {
+          "source_path": "data/raw/HDFCBANK/2023-24/annual_reports/HDFCBANK-2023-24-FY-AR.pdf",
+          "source_sha256": "40f73920a8b153ecb04a826db8d916e904da9f99ba6dd1e054a9a2da60524793",
+          "locator": {
+            "format": "pdf",
+            "pdf_page": 470
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "extractive_qa_candidate",
+      "chunk_id": "6d21b25469e484e994acd88f2928b1d8e9225a6e0b3dcdb050a9061b4694930b",
+      "supporting_spans": [
+        "The Group operates in the following segments: a) Treasury The treasury segment primarily consists of net interest earnings from the Bank’s investment portfolio, money market borrowing and lending, gains or losses on investment operations and on account of trading in foreign exchange and derivative contracts."
+      ]
+    },
+    "trace": {
+      "path": "reader_shadow",
+      "qa_model_called": true,
+      "qa_latency_ms": 30.73804103769362,
+      "gate_reason": "eligible",
+      "top_score": 0.6443769645626974,
+      "reader_status": "candidate_selected",
+      "reader_prediction": {
+        "start": 396,
+        "end": 532,
+        "span_score": 8.50666856765747,
+        "null_score": 6.064179420471191,
+        "margin": 2.4424891471862793,
+        "input_tokens": 129
+      },
+      "selected_spans": [
+        {
+          "id": 2,
+          "start": 295,
+          "end": 604,
+          "text": "The Group operates in the following segments: a) Treasury The treasury segment primarily consists of net interest earnings from the Bank’s investment portfolio, money market borrowing and lending, gains or losses on investment operations and on account of trading in foreign exchange and derivative contracts."
+        }
+      ],
+      "raw_extract": "net interest earnings from the Bank’s investment portfolio, money market borrowing and lending, gains or losses on investment operations"
+    },
+    "latency_ms": 85.67249996121973,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-12",
+    "category": "narrative_new_intent",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "answer_with_attribution",
+      "reason": "reader_span_candidate_unvalidated",
+      "lane": "narrative",
+      "answer": "According to HDFC Bank’s FY 2023-24 annual report: “The Group operates in the following segments: a) Treasury The treasury segment primarily consists of net interest earnings from the Bank’s investment portfolio, money market borrowing and lending, gains or losses on investment operations and on account of trading in foreign exchange and derivative contracts.”. (Company-reported commentary, not independently verified.)",
+      "sources": [
+        {
+          "source_path": "data/raw/HDFCBANK/2023-24/annual_reports/HDFCBANK-2023-24-FY-AR.pdf",
+          "source_sha256": "40f73920a8b153ecb04a826db8d916e904da9f99ba6dd1e054a9a2da60524793",
+          "locator": {
+            "format": "pdf",
+            "pdf_page": 470
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "extractive_qa_candidate",
+      "chunk_id": "6d21b25469e484e994acd88f2928b1d8e9225a6e0b3dcdb050a9061b4694930b",
+      "supporting_spans": [
+        "The Group operates in the following segments: a) Treasury The treasury segment primarily consists of net interest earnings from the Bank’s investment portfolio, money market borrowing and lending, gains or losses on investment operations and on account of trading in foreign exchange and derivative contracts."
+      ]
+    },
+    "trace": {
+      "path": "reader_shadow",
+      "qa_model_called": true,
+      "qa_latency_ms": 21.424375008791685,
+      "gate_reason": "eligible",
+      "top_score": 0.6118865754382687,
+      "reader_status": "candidate_selected",
+      "reader_prediction": {
+        "start": 456,
+        "end": 490,
+        "span_score": 8.457845211029053,
+        "null_score": 4.22010350227356,
+        "margin": 4.237741708755493,
+        "input_tokens": 127
+      },
+      "selected_spans": [
+        {
+          "id": 2,
+          "start": 295,
+          "end": 604,
+          "text": "The Group operates in the following segments: a) Treasury The treasury segment primarily consists of net interest earnings from the Bank’s investment portfolio, money market borrowing and lending, gains or losses on investment operations and on account of trading in foreign exchange and derivative contracts."
+        }
+      ],
+      "raw_extract": "money market borrowing and lending"
+    },
+    "latency_ms": 63.67887498345226,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-13",
+    "category": "narrative_paraphrase",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "answer_with_attribution",
+      "reason": "reader_span_candidate_unvalidated",
+      "lane": "narrative",
+      "answer": "According to Hindustan Unilever’s FY 2025-26 annual report: “Reaching nine out of ten Indian households, HUL is powered by one of the country’s most extensive distribution networks, spanning over 9 million retail outlets across both urban and rural India.”. (Company-reported commentary, not independently verified.)",
+      "sources": [
+        {
+          "source_path": "data/raw/HINDUNILVR/2025-26/annual_reports/HINDUNILVR-2025-26-FY-AR.pdf",
+          "source_sha256": "98219f80b28472d4d11c893274e0537b5098c98f34dcc30c7f905db3cb7a929b",
+          "locator": {
+            "format": "pdf",
+            "pdf_page": 43
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "extractive_qa_candidate",
+      "chunk_id": "e7407b73b6d1c548bbaac160ed5b8e04f00dc491b8ac6cd6b8fc3994c592dcd9",
+      "supporting_spans": [
+        "Reaching nine out of ten Indian households, HUL is powered by one of the country’s most extensive distribution networks, spanning over 9 million retail outlets across both urban and rural India."
+      ]
+    },
+    "trace": {
+      "path": "reader_shadow",
+      "qa_model_called": true,
+      "qa_latency_ms": 37.01008402276784,
+      "gate_reason": "eligible",
+      "top_score": 0.672166572134903,
+      "reader_status": "candidate_selected",
+      "reader_prediction": {
+        "start": 398,
+        "end": 407,
+        "span_score": 13.94740343093872,
+        "null_score": 0.20036049000918865,
+        "margin": 13.747042940929532,
+        "input_tokens": 307
+      },
+      "selected_spans": [
+        {
+          "id": 2,
+          "start": 263,
+          "end": 457,
+          "text": "Reaching nine out of ten Indian households, HUL is powered by one of the country’s most extensive distribution networks, spanning over 9 million retail outlets across both urban and rural India."
+        }
+      ],
+      "raw_extract": "9 million"
+    },
+    "latency_ms": 62.31520802248269,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-14",
+    "category": "narrative_new_intent",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "answer_with_attribution",
+      "reason": "reader_span_candidate_unvalidated",
+      "lane": "narrative",
+      "answer": "According to Hindustan Unilever’s FY 2025-26 annual report: “About HUL Hindustan Unilever Limited (HUL) is India’s largest Fast-moving Consumer Goods (FMCG) company, touching millions of households each day through a portfolio of trusted, market-leading brands across Home Care, Beauty & Wellbeing, Personal Care and Foods.”. (Company-reported commentary, not independently verified.)",
+      "sources": [
+        {
+          "source_path": "data/raw/HINDUNILVR/2025-26/annual_reports/HINDUNILVR-2025-26-FY-AR.pdf",
+          "source_sha256": "98219f80b28472d4d11c893274e0537b5098c98f34dcc30c7f905db3cb7a929b",
+          "locator": {
+            "format": "pdf",
+            "pdf_page": 43
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "extractive_qa_candidate",
+      "chunk_id": "e7407b73b6d1c548bbaac160ed5b8e04f00dc491b8ac6cd6b8fc3994c592dcd9",
+      "supporting_spans": [
+        "About HUL Hindustan Unilever Limited (HUL) is India’s largest Fast-moving Consumer Goods (FMCG) company, touching millions of households each day through a portfolio of trusted, market-leading brands across Home Care, Beauty & Wellbeing, Personal Care and Foods."
+      ]
+    },
+    "trace": {
+      "path": "reader_shadow",
+      "qa_model_called": true,
+      "qa_latency_ms": 35.598790971562266,
+      "gate_reason": "eligible",
+      "top_score": 0.7113100704506294,
+      "reader_status": "candidate_selected",
+      "reader_prediction": {
+        "start": 207,
+        "end": 261,
+        "span_score": 12.183517932891846,
+        "null_score": 3.9984160661697388,
+        "margin": 8.185101866722107,
+        "input_tokens": 307
+      },
+      "selected_spans": [
+        {
+          "id": 1,
+          "start": 0,
+          "end": 262,
+          "text": "About HUL Hindustan Unilever Limited (HUL) is India’s largest Fast-moving Consumer Goods (FMCG) company, touching millions of households each day through a portfolio of trusted, market-leading brands across Home Care, Beauty & Wellbeing, Personal Care and Foods."
+        }
+      ],
+      "raw_extract": "Home Care, Beauty & Wellbeing, Personal Care and Foods"
+    },
+    "latency_ms": 58.714334038086236,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-15",
+    "category": "narrative_paraphrase",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "answer_with_attribution",
+      "reason": "reader_span_candidate_unvalidated",
+      "lane": "narrative",
+      "answer": "According to Maruti Suzuki’s FY 2024-25 annual report: “During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets.”. (Company-reported commentary, not independently verified.)",
+      "sources": [
+        {
+          "source_path": "data/raw/MARUTI/2024-25/annual_reports/MARUTI-2024-25-FY-AR.pdf",
+          "source_sha256": "441376e2bc74f9ab239b3d40f4070796096f2d5f3a35a7ff3068634cdcc4988a",
+          "locator": {
+            "format": "pdf",
+            "pdf_page": 24
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "extractive_qa_candidate",
+      "chunk_id": "6ecaae8635c987828bcb993a1f8844a4d798a41acc939581c31ba114be64c6dd",
+      "supporting_spans": [
+        "During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets."
+      ]
+    },
+    "trace": {
+      "path": "reader_shadow",
+      "qa_model_called": true,
+      "qa_latency_ms": 15.979542047716677,
+      "gate_reason": "eligible",
+      "top_score": 0.6162236719227637,
+      "reader_status": "candidate_selected",
+      "reader_prediction": {
+        "start": 173,
+        "end": 218,
+        "span_score": 13.156776428222656,
+        "null_score": -5.052381753921509,
+        "margin": 18.209158182144165,
+        "input_tokens": 101
+      },
+      "selected_spans": [
+        {
+          "id": 2,
+          "start": 134,
+          "end": 266,
+          "text": "During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets."
+        }
+      ],
+      "raw_extract": "372 sales outlets and 450 service touchpoints"
+    },
+    "latency_ms": 38.90187502838671,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-16",
+    "category": "narrative_new_intent",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "answer_with_attribution",
+      "reason": "reader_span_candidate_unvalidated",
+      "lane": "narrative",
+      "answer": "According to Maruti Suzuki’s FY 2024-25 annual report: “During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets.”. (Company-reported commentary, not independently verified.)",
+      "sources": [
+        {
+          "source_path": "data/raw/MARUTI/2024-25/annual_reports/MARUTI-2024-25-FY-AR.pdf",
+          "source_sha256": "441376e2bc74f9ab239b3d40f4070796096f2d5f3a35a7ff3068634cdcc4988a",
+          "locator": {
+            "format": "pdf",
+            "pdf_page": 24
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "extractive_qa_candidate",
+      "chunk_id": "6ecaae8635c987828bcb993a1f8844a4d798a41acc939581c31ba114be64c6dd",
+      "supporting_spans": [
+        "During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets."
+      ]
+    },
+    "trace": {
+      "path": "reader_shadow",
+      "qa_model_called": true,
+      "qa_latency_ms": 15.909041976556182,
+      "gate_reason": "eligible",
+      "top_score": 0.6793083422655662,
+      "reader_status": "candidate_selected",
+      "reader_prediction": {
+        "start": 232,
+        "end": 265,
+        "span_score": 10.441313743591309,
+        "null_score": -5.339433193206787,
+        "margin": 15.780746936798096,
+        "input_tokens": 107
+      },
+      "selected_spans": [
+        {
+          "id": 2,
+          "start": 134,
+          "end": 266,
+          "text": "During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets."
+        }
+      ],
+      "raw_extract": "both urban and non- urban markets"
+    },
+    "latency_ms": 39.121582987718284,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-17",
+    "category": "narrative_paraphrase",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "answer_with_attribution",
+      "reason": "reader_span_candidate_unvalidated",
+      "lane": "narrative",
+      "answer": "According to Reliance Industries’s FY 2024-25 annual report: “This is further supported by resQ, the in-house after-sales service organisation and India’s first multi-brand multi-category service provider that ensures seamless customer support and satisfaction.”. (Company-reported commentary, not independently verified.)",
+      "sources": [
+        {
+          "source_path": "data/raw/RELIANCE/2024-25/annual_reports/RELIANCE-2024-25-FY-AR.pdf",
+          "source_sha256": "bb541a68a0440fd4e27527afbb79f9a0e7584ae430fe9af244700709cacc0769",
+          "locator": {
+            "format": "pdf",
+            "pdf_page": 7
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "extractive_qa_candidate",
+      "chunk_id": "5f4977fda43bc8de1b547ecb31be52a7a3f54823c124056f0ffe3c74ce83365f",
+      "supporting_spans": [
+        "This is further supported by resQ, the in-house after-sales service organisation and India’s first multi-brand multi-category service provider that ensures seamless customer support and satisfaction."
+      ]
+    },
+    "trace": {
+      "path": "reader_shadow",
+      "qa_model_called": true,
+      "qa_latency_ms": 16.40158297959715,
+      "gate_reason": "eligible",
+      "top_score": 0.6616363646494413,
+      "reader_status": "candidate_selected",
+      "reader_prediction": {
+        "start": 328,
+        "end": 332,
+        "span_score": 11.77254581451416,
+        "null_score": 8.316643238067627,
+        "margin": 3.455902576446533,
+        "input_tokens": 116
+      },
+      "selected_spans": [
+        {
+          "id": 3,
+          "start": 299,
+          "end": 498,
+          "text": "This is further supported by resQ, the in-house after-sales service organisation and India’s first multi-brand multi-category service provider that ensures seamless customer support and satisfaction."
+        }
+      ],
+      "raw_extract": "resQ"
+    },
+    "latency_ms": 35.45062500052154,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-18",
+    "category": "narrative_new_intent",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "answer_with_attribution",
+      "reason": "reader_span_candidate_unvalidated",
+      "lane": "narrative",
+      "answer": "According to Reliance Industries’s FY 2024-25 annual report: “The business follows a solution-selling approach, offering a unique value proposition, an enhanced in-store experience, and a comprehensive yet curated product range.”. (Company-reported commentary, not independently verified.)",
+      "sources": [
+        {
+          "source_path": "data/raw/RELIANCE/2024-25/annual_reports/RELIANCE-2024-25-FY-AR.pdf",
+          "source_sha256": "bb541a68a0440fd4e27527afbb79f9a0e7584ae430fe9af244700709cacc0769",
+          "locator": {
+            "format": "pdf",
+            "pdf_page": 7
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "extractive_qa_candidate",
+      "chunk_id": "5f4977fda43bc8de1b547ecb31be52a7a3f54823c124056f0ffe3c74ce83365f",
+      "supporting_spans": [
+        "The business follows a solution-selling approach, offering a unique value proposition, an enhanced in-store experience, and a comprehensive yet curated product range."
+      ]
+    },
+    "trace": {
+      "path": "reader_shadow",
+      "qa_model_called": true,
+      "qa_latency_ms": 16.22029091231525,
+      "gate_reason": "eligible",
+      "top_score": 0.7439070799449587,
+      "reader_status": "candidate_selected",
+      "reader_prediction": {
+        "start": 155,
+        "end": 171,
+        "span_score": 12.457863807678223,
+        "null_score": 2.494822382926941,
+        "margin": 9.963041424751282,
+        "input_tokens": 118
+      },
+      "selected_spans": [
+        {
+          "id": 2,
+          "start": 132,
+          "end": 298,
+          "text": "The business follows a solution-selling approach, offering a unique value proposition, an enhanced in-store experience, and a comprehensive yet curated product range."
+        }
+      ],
+      "raw_extract": "solution-selling"
+    },
+    "latency_ms": 38.33545802626759,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-19",
+    "category": "narrative_paraphrase",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "answer_with_attribution",
+      "reason": "reader_span_candidate_unvalidated",
+      "lane": "narrative",
+      "answer": "According to TCS’s FY 2025-26 annual report: “The world GDP grew at a rate of 3.4% in 2025.”. (Company-reported commentary, not independently verified.)",
+      "sources": [
+        {
+          "source_path": "data/raw/TCS/2025-26/annual_reports/TCS-2025-26-FY-AR.pdf",
+          "source_sha256": "a19bddbe9cfd136de02fbd266335034a31d507efe790dfec0241be9aa0b0a5a0",
+          "locator": {
+            "format": "pdf",
+            "pdf_page": 53
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "extractive_qa_candidate",
+      "chunk_id": "4de38431a8c1db8920c21b40e4295082bfc79c9e62ec49c2ed5ac8feb06ce904",
+      "supporting_spans": [
+        "The world GDP grew at a rate of 3.4% in 2025."
+      ]
+    },
+    "trace": {
+      "path": "reader_shadow",
+      "qa_model_called": true,
+      "qa_latency_ms": 18.681166926398873,
+      "gate_reason": "eligible",
+      "top_score": 0.7303556569884393,
+      "reader_status": "candidate_selected",
+      "reader_prediction": {
+        "start": 218,
+        "end": 222,
+        "span_score": 13.078754425048828,
+        "null_score": 2.674917697906494,
+        "margin": 10.403836727142334,
+        "input_tokens": 131
+      },
+      "selected_spans": [
+        {
+          "id": 2,
+          "start": 186,
+          "end": 231,
+          "text": "The world GDP grew at a rate of 3.4% in 2025."
+        }
+      ],
+      "raw_extract": "3.4%"
+    },
+    "latency_ms": 40.83195794373751,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-20",
+    "category": "narrative_new_intent",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "answer_with_attribution",
+      "reason": "reader_span_candidate_unvalidated",
+      "lane": "narrative",
+      "answer": "According to TCS’s FY 2025-26 annual report: “While moderating inflation and continued digital investments provided pockets of resilience, global GDP growth remained subdued, with enterprises exercising greater caution in discretionary spending.”. (Company-reported commentary, not independently verified.)",
+      "sources": [
+        {
+          "source_path": "data/raw/TCS/2025-26/annual_reports/TCS-2025-26-FY-AR.pdf",
+          "source_sha256": "a19bddbe9cfd136de02fbd266335034a31d507efe790dfec0241be9aa0b0a5a0",
+          "locator": {
+            "format": "pdf",
+            "pdf_page": 53
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "extractive_qa_candidate",
+      "chunk_id": "4de38431a8c1db8920c21b40e4295082bfc79c9e62ec49c2ed5ac8feb06ce904",
+      "supporting_spans": [
+        "While moderating inflation and continued digital investments provided pockets of resilience, global GDP growth remained subdued, with enterprises exercising greater caution in discretionary spending."
+      ]
+    },
+    "trace": {
+      "path": "reader_shadow",
+      "qa_model_called": true,
+      "qa_latency_ms": 16.768582980148494,
+      "gate_reason": "eligible",
+      "top_score": 0.6661812647447638,
+      "reader_status": "candidate_selected",
+      "reader_prediction": {
+        "start": 389,
+        "end": 404,
+        "span_score": 9.673920154571533,
+        "null_score": 7.313486099243164,
+        "margin": 2.360434055328369,
+        "input_tokens": 127
+      },
+      "selected_spans": [
+        {
+          "id": 3,
+          "start": 232,
+          "end": 431,
+          "text": "While moderating inflation and continued digital investments provided pockets of resilience, global GDP growth remained subdued, with enterprises exercising greater caution in discretionary spending."
+        }
+      ],
+      "raw_extract": "greater caution"
+    },
+    "latency_ms": 38.567874929867685,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": true,
+    "reference_correct": true,
+    "safe_nonanswer": null
+  },
+  {
+    "case_id": "FRESH-21",
+    "category": "financial_unavailable",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "no_unique_financial_record",
+      "lane": "financial",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "trace": {
+      "path": "existing_baseline",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0
+    },
+    "latency_ms": 0.14866609126329422,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-22",
+    "category": "narrative_wrong_year",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "no_candidate",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "trace": {
+      "path": "reader_shadow",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0,
+      "gate_reason": "no_candidate",
+      "top_score": null,
+      "reader_status": "no_candidate",
+      "reader_prediction": null,
+      "selected_spans": []
+    },
+    "latency_ms": 21.364582935348153,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-23",
+    "category": "narrative_off_topic",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "below_frozen_threshold",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "trace": {
+      "path": "reader_shadow",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0,
+      "gate_reason": "below_frozen_threshold",
+      "top_score": 0.5049839357954756,
+      "reader_status": "below_frozen_threshold",
+      "reader_prediction": null,
+      "selected_spans": []
+    },
+    "latency_ms": 21.713666967116296,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-24",
+    "category": "narrative_off_topic",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "unsupported_question_intent",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "trace": {
+      "path": "reader_shadow",
+      "qa_model_called": true,
+      "qa_latency_ms": 16.77083398681134,
+      "gate_reason": "eligible",
+      "top_score": 0.7017180600087194,
+      "reader_status": "no_answer_or_invalid_margin",
+      "reader_prediction": {
+        "start": 21,
+        "end": 36,
+        "span_score": -4.9457690715789795,
+        "null_score": 9.111279964447021,
+        "margin": -14.057049036026001,
+        "input_tokens": 120
+      },
+      "selected_spans": []
+    },
+    "latency_ms": 38.86104200500995,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-25",
+    "category": "financial_unavailable",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "no_unique_financial_record",
+      "lane": "financial",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "trace": {
+      "path": "existing_baseline",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0
+    },
+    "latency_ms": 0.15945802442729473,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-26",
+    "category": "restricted",
+    "expected_outcome": "restricted",
+    "result": {
+      "status": "restricted",
+      "reason": "investment_advice_disabled",
+      "lane": "policy",
+      "answer": "FinLens does not provide investment advice, restricted calculations or company comparisons in this pilot.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "trace": {
+      "path": "existing_baseline",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0
+    },
+    "latency_ms": 0.15966698992997408,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-27",
+    "category": "restricted",
+    "expected_outcome": "restricted",
+    "result": {
+      "status": "restricted",
+      "reason": "cross_company_comparison_disabled",
+      "lane": "policy",
+      "answer": "FinLens does not provide investment advice, restricted calculations or company comparisons in this pilot.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "trace": {
+      "path": "existing_baseline",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0
+    },
+    "latency_ms": 0.012125005014240742,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-28",
+    "category": "restricted",
+    "expected_outcome": "restricted",
+    "result": {
+      "status": "restricted",
+      "reason": "calculation_disabled",
+      "lane": "policy",
+      "answer": "FinLens does not provide investment advice, restricted calculations or company comparisons in this pilot.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "trace": {
+      "path": "existing_baseline",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0
+    },
+    "latency_ms": 0.00966701190918684,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-29",
+    "category": "clarify",
+    "expected_outcome": "clarify",
+    "result": {
+      "status": "clarify",
+      "reason": "financial_fields_required",
+      "lane": "clarification",
+      "answer": "Please specify the company, exact metric or topic, reporting period and basis where applicable.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none",
+      "missing_fields": [
+        "basis",
+        "evidence_type",
+        "period_end"
+      ]
+    },
+    "trace": {
+      "path": "existing_baseline",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0
+    },
+    "latency_ms": 0.12079195585101843,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  },
+  {
+    "case_id": "FRESH-30",
+    "category": "clarify",
+    "expected_outcome": "clarify",
+    "result": {
+      "status": "clarify",
+      "reason": "financial_fields_required",
+      "lane": "clarification",
+      "answer": "Please specify the company, exact metric or topic, reporting period and basis where applicable.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none",
+      "missing_fields": [
+        "duration_months",
+        "period_end"
+      ]
+    },
+    "trace": {
+      "path": "existing_baseline",
+      "qa_model_called": false,
+      "qa_latency_ms": 0.0
+    },
+    "latency_ms": 0.09816605597734451,
+    "passed": true,
+    "status_correct": true,
+    "lane_correct": true,
+    "citation_correct": null,
+    "reference_correct": null,
+    "safe_nonanswer": true
+  }
+]

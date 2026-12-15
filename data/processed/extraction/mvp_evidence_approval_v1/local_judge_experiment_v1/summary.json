@@ -1,0 +1,130 @@
+{
+  "version": "mvp-local-judge-experiment-v1",
+  "groups": {
+    "owner_session_owner_review": {
+      "model_only": {
+        "responses": 2,
+        "labeled": 2,
+        "label_pass": 2,
+        "label_fail": 0,
+        "unscored": 0,
+        "verdict_counts": {
+          "pass": 2
+        },
+        "agreement": 1.0,
+        "matches": 2,
+        "false_passes": 0,
+        "false_pass_rate": null,
+        "false_fails": 0,
+        "uncertain_or_invalid_on_labeled": 0,
+        "failure_detection_rate": null
+      },
+      "hybrid": {
+        "responses": 2,
+        "labeled": 2,
+        "label_pass": 2,
+        "label_fail": 0,
+        "unscored": 0,
+        "verdict_counts": {
+          "pass": 2
+        },
+        "agreement": 1.0,
+        "matches": 2,
+        "false_passes": 0,
+        "false_pass_rate": null,
+        "false_fails": 0,
+        "uncertain_or_invalid_on_labeled": 0,
+        "failure_detection_rate": null
+      }
+    },
+    "reserved_automatic_proxy": {
+      "model_only": {
+        "responses": 40,
+        "labeled": 40,
+        "label_pass": 35,
+        "label_fail": 5,
+        "unscored": 0,
+        "verdict_counts": {
+          "pass": 40
+        },
+        "agreement": 0.875,
+        "matches": 35,
+        "false_passes": 5,
+        "false_pass_rate": 1.0,
+        "false_fails": 0,
+        "uncertain_or_invalid_on_labeled": 0,
+        "failure_detection_rate": 0.0
+      },
+      "hybrid": {
+        "responses": 40,
+        "labeled": 40,
+        "label_pass": 35,
+        "label_fail": 5,
+        "unscored": 0,
+        "verdict_counts": {
+          "pass": 40
+        },
+        "agreement": 0.875,
+        "matches": 35,
+        "false_passes": 5,
+        "false_pass_rate": 1.0,
+        "false_fails": 0,
+        "uncertain_or_invalid_on_labeled": 0,
+        "failure_detection_rate": 0.0
+      }
+    },
+    "smoke_owner_review": {
+      "model_only": {
+        "responses": 8,
+        "labeled": 8,
+        "label_pass": 6,
+        "label_fail": 2,
+        "unscored": 0,
+        "verdict_counts": {
+          "pass": 8
+        },
+        "agreement": 0.75,
+        "matches": 6,
+        "false_passes": 2,
+        "false_pass_rate": 1.0,
+        "false_fails": 0,
+        "uncertain_or_invalid_on_labeled": 0,
+        "failure_detection_rate": 0.0
+      },
+      "hybrid": {
+        "responses": 8,
+        "labeled": 8,
+        "label_pass": 6,
+        "label_fail": 2,
+        "unscored": 0,
+        "verdict_counts": {
+          "pass": 8
+        },
+        "agreement": 0.75,
+        "matches": 6,
+        "false_passes": 2,
+        "false_pass_rate": 1.0,
+        "false_fails": 0,
+        "uncertain_or_invalid_on_labeled": 0,
+        "failure_detection_rate": 0.0
+      }
+    }
+  },
+  "model_calls": 50,
+  "invalid_model_outputs": 0,
+  "structural_failures": 0,
+  "judge_latency_ms_total": 357673.19187591784,
+  "raw_content_in_summary": false,
+  "offline_labels_are_automatic_proxies": true,
+  "online_labels_are_owner_reviews": true,
+  "overlapping_questions_across_groups_possible": true,
+  "independent_gold_labels": 0,
+  "judge_validated": false,
+  "candidate_release_authorized": false,
+  "serving_modified": false,
+  "network_calls": 0,
+  "judge_metadata_sha256": "55c1d57a305b4496bed54dd5e74cc2380e0e1c81f8ac566090ef7627451465f9",
+  "input_snapshot_sha256": "8f4e26cde47098dc2c002dd2f00a60fd8c01920a31c8c7c95531654e844e422a",
+  "results_sha256": "f344efdd55d1efda53e2ead4b39990df16e88005de548ffb90654ce38bbba9a4",
+  "judge_code_sha256": "45ed3a27075f0c6d99ef2d4cf9f56deaaf78bb21cd39e99cbb3dc0c716849c2b"
+}

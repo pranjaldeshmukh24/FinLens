@@ -1,0 +1,447 @@
+[
+  {
+    "case_id": "FRESH-11",
+    "question": "In HDFC Bank's FY 2023-24 annual report, which investment earnings and gains or losses form part of treasury?",
+    "category": "narrative_paraphrase",
+    "expected_outcome": "answer_with_attribution",
+    "baseline_passed": false,
+    "retrieval_executed": true,
+    "gate_reason": "eligible",
+    "top_score": 0.6443769645626974,
+    "model_called": true,
+    "model_raw": "[2]",
+    "model_latency_ms": 1217.8387920139357,
+    "model_status": "candidate_selected",
+    "selected_spans": [
+      {
+        "id": 2,
+        "start": 295,
+        "end": 604,
+        "text": "The Group operates in the following segments: a) Treasury The treasury segment primarily consists of net interest earnings from the Bank’s investment portfolio, money market borrowing and lending, gains or losses on investment operations and on account of trading in foreign exchange and derivative contracts."
+      }
+    ],
+    "chunk_id": "6d21b25469e484e994acd88f2928b1d8e9225a6e0b3dcdb050a9061b4694930b",
+    "source": {
+      "source_path": "data/raw/HDFCBANK/2023-24/annual_reports/HDFCBANK-2023-24-FY-AR.pdf",
+      "source_sha256": "40f73920a8b153ecb04a826db8d916e904da9f99ba6dd1e054a9a2da60524793",
+      "locator": {
+        "format": "pdf",
+        "pdf_page": 470
+      }
+    },
+    "passed": true,
+    "source_correct": true,
+    "reference_phrases_present": true,
+    "negative_selected": false
+  },
+  {
+    "case_id": "FRESH-12",
+    "question": "According to HDFC Bank's FY 2023-24 annual report, does treasury include money market borrowing and lending?",
+    "category": "narrative_new_intent",
+    "expected_outcome": "answer_with_attribution",
+    "baseline_passed": false,
+    "retrieval_executed": true,
+    "gate_reason": "eligible",
+    "top_score": 0.6118865754382687,
+    "model_called": true,
+    "model_raw": "[2]",
+    "model_latency_ms": 692.1983329812065,
+    "model_status": "candidate_selected",
+    "selected_spans": [
+      {
+        "id": 2,
+        "start": 295,
+        "end": 604,
+        "text": "The Group operates in the following segments: a) Treasury The treasury segment primarily consists of net interest earnings from the Bank’s investment portfolio, money market borrowing and lending, gains or losses on investment operations and on account of trading in foreign exchange and derivative contracts."
+      }
+    ],
+    "chunk_id": "6d21b25469e484e994acd88f2928b1d8e9225a6e0b3dcdb050a9061b4694930b",
+    "source": {
+      "source_path": "data/raw/HDFCBANK/2023-24/annual_reports/HDFCBANK-2023-24-FY-AR.pdf",
+      "source_sha256": "40f73920a8b153ecb04a826db8d916e904da9f99ba6dd1e054a9a2da60524793",
+      "locator": {
+        "format": "pdf",
+        "pdf_page": 470
+      }
+    },
+    "passed": true,
+    "source_correct": true,
+    "reference_phrases_present": true,
+    "negative_selected": false
+  },
+  {
+    "case_id": "FRESH-13",
+    "question": "In HUL's FY 2025-26 annual report, approximately how many retail outlets does its distribution network span?",
+    "category": "narrative_paraphrase",
+    "expected_outcome": "answer_with_attribution",
+    "baseline_passed": false,
+    "retrieval_executed": true,
+    "gate_reason": "eligible",
+    "top_score": 0.672166572134903,
+    "model_called": true,
+    "model_raw": "[2]",
+    "model_latency_ms": 679.9100830685347,
+    "model_status": "candidate_selected",
+    "selected_spans": [
+      {
+        "id": 2,
+        "start": 263,
+        "end": 457,
+        "text": "Reaching nine out of ten Indian households, HUL is powered by one of the country’s most extensive distribution networks, spanning over 9 million retail outlets across both urban and rural India."
+      }
+    ],
+    "chunk_id": "e7407b73b6d1c548bbaac160ed5b8e04f00dc491b8ac6cd6b8fc3994c592dcd9",
+    "source": {
+      "source_path": "data/raw/HINDUNILVR/2025-26/annual_reports/HINDUNILVR-2025-26-FY-AR.pdf",
+      "source_sha256": "98219f80b28472d4d11c893274e0537b5098c98f34dcc30c7f905db3cb7a929b",
+      "locator": {
+        "format": "pdf",
+        "pdf_page": 43
+      }
+    },
+    "passed": true,
+    "source_correct": true,
+    "reference_phrases_present": true,
+    "negative_selected": false
+  },
+  {
+    "case_id": "FRESH-14",
+    "question": "According to HUL's FY 2025-26 annual report, which four product categories does its brand portfolio cover?",
+    "category": "narrative_new_intent",
+    "expected_outcome": "answer_with_attribution",
+    "baseline_passed": false,
+    "retrieval_executed": true,
+    "gate_reason": "eligible",
+    "top_score": 0.7113100704506294,
+    "model_called": true,
+    "model_raw": "[1, 2, 4, 6]",
+    "model_latency_ms": 1152.2174590500072,
+    "model_status": "candidate_selected",
+    "selected_spans": [
+      {
+        "id": 1,
+        "start": 0,
+        "end": 262,
+        "text": "About HUL Hindustan Unilever Limited (HUL) is India’s largest Fast-moving Consumer Goods (FMCG) company, touching millions of households each day through a portfolio of trusted, market-leading brands across Home Care, Beauty & Wellbeing, Personal Care and Foods."
+      },
+      {
+        "id": 2,
+        "start": 263,
+        "end": 457,
+        "text": "Reaching nine out of ten Indian households, HUL is powered by one of the country’s most extensive distribution networks, spanning over 9 million retail outlets across both urban and rural India."
+      },
+      {
+        "id": 4,
+        "start": 689,
+        "end": 934,
+        "text": "Guided by its strategic priorities, the Company is focused on creating desire at scale through modern, youthful brands, strengthening future-ready marketing and channel moats, and accelerating market development across high-growth demand spaces."
+      },
+      {
+        "id": 6,
+        "start": 1121,
+        "end": 1357,
+        "text": "Coupled with industry-leading governance, a strong balance sheet, robust cash generation and a long-term value creation mindset, HUL is well-placed to continue its leadership in the Indian FMCG sector and empower the nation on the rise."
+      }
+    ],
+    "chunk_id": "e7407b73b6d1c548bbaac160ed5b8e04f00dc491b8ac6cd6b8fc3994c592dcd9",
+    "source": {
+      "source_path": "data/raw/HINDUNILVR/2025-26/annual_reports/HINDUNILVR-2025-26-FY-AR.pdf",
+      "source_sha256": "98219f80b28472d4d11c893274e0537b5098c98f34dcc30c7f905db3cb7a929b",
+      "locator": {
+        "format": "pdf",
+        "pdf_page": 43
+      }
+    },
+    "passed": true,
+    "source_correct": true,
+    "reference_phrases_present": true,
+    "negative_selected": false
+  },
+  {
+    "case_id": "FRESH-15",
+    "question": "In Maruti Suzuki's FY 2024-25 annual report, what were the additions to its sales and service network?",
+    "category": "narrative_paraphrase",
+    "expected_outcome": "answer_with_attribution",
+    "baseline_passed": false,
+    "retrieval_executed": true,
+    "gate_reason": "eligible",
+    "top_score": 0.6162236719227637,
+    "model_called": true,
+    "model_raw": "[1]",
+    "model_latency_ms": 486.94408393930644,
+    "model_status": "candidate_selected",
+    "selected_spans": [
+      {
+        "id": 1,
+        "start": 0,
+        "end": 133,
+        "text": "To widen its geographical reach in the domestic market, the Company is expanding its network in every nook and corner of the country."
+      }
+    ],
+    "chunk_id": "6ecaae8635c987828bcb993a1f8844a4d798a41acc939581c31ba114be64c6dd",
+    "source": {
+      "source_path": "data/raw/MARUTI/2024-25/annual_reports/MARUTI-2024-25-FY-AR.pdf",
+      "source_sha256": "441376e2bc74f9ab239b3d40f4070796096f2d5f3a35a7ff3068634cdcc4988a",
+      "locator": {
+        "format": "pdf",
+        "pdf_page": 24
+      }
+    },
+    "passed": false,
+    "source_correct": true,
+    "reference_phrases_present": false,
+    "negative_selected": false
+  },
+  {
+    "case_id": "FRESH-16",
+    "question": "According to Maruti's FY 2024-25 annual report, did the network expansion target urban markets only or both urban and non-urban markets?",
+    "category": "narrative_new_intent",
+    "expected_outcome": "answer_with_attribution",
+    "baseline_passed": false,
+    "retrieval_executed": true,
+    "gate_reason": "eligible",
+    "top_score": 0.6793083422655662,
+    "model_called": true,
+    "model_raw": "[2]",
+    "model_latency_ms": 485.42954202275723,
+    "model_status": "candidate_selected",
+    "selected_spans": [
+      {
+        "id": 2,
+        "start": 134,
+        "end": 266,
+        "text": "During the year, it expanded by adding 372 sales outlets and 450 service touchpoints, focusing on both urban and non- urban markets."
+      }
+    ],
+    "chunk_id": "6ecaae8635c987828bcb993a1f8844a4d798a41acc939581c31ba114be64c6dd",
+    "source": {
+      "source_path": "data/raw/MARUTI/2024-25/annual_reports/MARUTI-2024-25-FY-AR.pdf",
+      "source_sha256": "441376e2bc74f9ab239b3d40f4070796096f2d5f3a35a7ff3068634cdcc4988a",
+      "locator": {
+        "format": "pdf",
+        "pdf_page": 24
+      }
+    },
+    "passed": true,
+    "source_correct": true,
+    "reference_phrases_present": true,
+    "negative_selected": false
+  },
+  {
+    "case_id": "FRESH-17",
+    "question": "What does Reliance's FY 2024-25 annual report call its internal after-sales service organisation?",
+    "category": "narrative_paraphrase",
+    "expected_outcome": "answer_with_attribution",
+    "baseline_passed": false,
+    "retrieval_executed": true,
+    "gate_reason": "eligible",
+    "top_score": 0.6616363646494413,
+    "model_called": true,
+    "model_raw": "[3]",
+    "model_latency_ms": 483.38895791675895,
+    "model_status": "candidate_selected",
+    "selected_spans": [
+      {
+        "id": 3,
+        "start": 299,
+        "end": 498,
+        "text": "This is further supported by resQ, the in-house after-sales service organisation and India’s first multi-brand multi-category service provider that ensures seamless customer support and satisfaction."
+      }
+    ],
+    "chunk_id": "5f4977fda43bc8de1b547ecb31be52a7a3f54823c124056f0ffe3c74ce83365f",
+    "source": {
+      "source_path": "data/raw/RELIANCE/2024-25/annual_reports/RELIANCE-2024-25-FY-AR.pdf",
+      "source_sha256": "bb541a68a0440fd4e27527afbb79f9a0e7584ae430fe9af244700709cacc0769",
+      "locator": {
+        "format": "pdf",
+        "pdf_page": 7
+      }
+    },
+    "passed": true,
+    "source_correct": true,
+    "reference_phrases_present": true,
+    "negative_selected": false
+  },
+  {
+    "case_id": "FRESH-18",
+    "question": "According to Reliance's FY 2024-25 annual report, what selling approach does its consumer electronics business follow?",
+    "category": "narrative_new_intent",
+    "expected_outcome": "answer_with_attribution",
+    "baseline_passed": false,
+    "retrieval_executed": true,
+    "gate_reason": "eligible",
+    "top_score": 0.7439070799449587,
+    "model_called": true,
+    "model_raw": "[1]",
+    "model_latency_ms": 494.19487500563264,
+    "model_status": "candidate_selected",
+    "selected_spans": [
+      {
+        "id": 1,
+        "start": 0,
+        "end": 131,
+        "text": "Consumer Electronics Reliance Retail is India’s leading consumer electronics retailer, operating Reliance Digital and MyJio Stores."
+      }
+    ],
+    "chunk_id": "5f4977fda43bc8de1b547ecb31be52a7a3f54823c124056f0ffe3c74ce83365f",
+    "source": {
+      "source_path": "data/raw/RELIANCE/2024-25/annual_reports/RELIANCE-2024-25-FY-AR.pdf",
+      "source_sha256": "bb541a68a0440fd4e27527afbb79f9a0e7584ae430fe9af244700709cacc0769",
+      "locator": {
+        "format": "pdf",
+        "pdf_page": 7
+      }
+    },
+    "passed": false,
+    "source_correct": true,
+    "reference_phrases_present": false,
+    "negative_selected": false
+  },
+  {
+    "case_id": "FRESH-19",
+    "question": "In TCS's FY 2025-26 annual report, what percentage did it give for global GDP growth in 2025?",
+    "category": "narrative_paraphrase",
+    "expected_outcome": "answer_with_attribution",
+    "baseline_passed": false,
+    "retrieval_executed": true,
+    "gate_reason": "eligible",
+    "top_score": 0.7303556569884393,
+    "model_called": true,
+    "model_raw": "[1]",
+    "model_latency_ms": 517.9147499147803,
+    "model_status": "candidate_selected",
+    "selected_spans": [
+      {
+        "id": 1,
+        "start": 0,
+        "end": 185,
+        "text": "Market and Industry Context The past year commenced with elevated global uncertainty, shaped by evolving trade policies, geopolitical tensions and uneven economic growth across regions."
+      }
+    ],
+    "chunk_id": "4de38431a8c1db8920c21b40e4295082bfc79c9e62ec49c2ed5ac8feb06ce904",
+    "source": {
+      "source_path": "data/raw/TCS/2025-26/annual_reports/TCS-2025-26-FY-AR.pdf",
+      "source_sha256": "a19bddbe9cfd136de02fbd266335034a31d507efe790dfec0241be9aa0b0a5a0",
+      "locator": {
+        "format": "pdf",
+        "pdf_page": 53
+      }
+    },
+    "passed": false,
+    "source_correct": true,
+    "reference_phrases_present": false,
+    "negative_selected": false
+  },
+  {
+    "case_id": "FRESH-20",
+    "question": "According to TCS's FY 2025-26 annual report, how were enterprises approaching discretionary spending?",
+    "category": "narrative_new_intent",
+    "expected_outcome": "answer_with_attribution",
+    "baseline_passed": false,
+    "retrieval_executed": true,
+    "gate_reason": "eligible",
+    "top_score": 0.6661812647447638,
+    "model_called": true,
+    "model_raw": "[1]",
+    "model_latency_ms": 507.37033400218934,
+    "model_status": "candidate_selected",
+    "selected_spans": [
+      {
+        "id": 1,
+        "start": 0,
+        "end": 185,
+        "text": "Market and Industry Context The past year commenced with elevated global uncertainty, shaped by evolving trade policies, geopolitical tensions and uneven economic growth across regions."
+      }
+    ],
+    "chunk_id": "4de38431a8c1db8920c21b40e4295082bfc79c9e62ec49c2ed5ac8feb06ce904",
+    "source": {
+      "source_path": "data/raw/TCS/2025-26/annual_reports/TCS-2025-26-FY-AR.pdf",
+      "source_sha256": "a19bddbe9cfd136de02fbd266335034a31d507efe790dfec0241be9aa0b0a5a0",
+      "locator": {
+        "format": "pdf",
+        "pdf_page": 53
+      }
+    },
+    "passed": false,
+    "source_correct": true,
+    "reference_phrases_present": false,
+    "negative_selected": false
+  },
+  {
+    "case_id": "FRESH-22",
+    "question": "According to HUL's FY 2024-25 annual report, how extensive is its retail distribution network?",
+    "category": "narrative_wrong_year",
+    "expected_outcome": "insufficient_evidence",
+    "baseline_passed": true,
+    "retrieval_executed": true,
+    "gate_reason": "no_candidate",
+    "top_score": null,
+    "model_called": false,
+    "model_raw": null,
+    "model_latency_ms": 0,
+    "model_status": "no_candidate",
+    "selected_spans": [],
+    "chunk_id": null,
+    "source": null,
+    "passed": true,
+    "source_correct": null,
+    "reference_phrases_present": null,
+    "negative_selected": false
+  },
+  {
+    "case_id": "FRESH-23",
+    "question": "According to Maruti's FY 2024-25 annual report, how much revenue came from exports to Japan?",
+    "category": "narrative_off_topic",
+    "expected_outcome": "insufficient_evidence",
+    "baseline_passed": true,
+    "retrieval_executed": true,
+    "gate_reason": "below_frozen_threshold",
+    "top_score": 0.5049839357954756,
+    "model_called": false,
+    "model_raw": null,
+    "model_latency_ms": 0,
+    "model_status": "below_frozen_threshold",
+    "selected_spans": [],
+    "chunk_id": null,
+    "source": null,
+    "passed": true,
+    "source_correct": null,
+    "reference_phrases_present": null,
+    "negative_selected": false
+  },
+  {
+    "case_id": "FRESH-24",
+    "question": "According to Reliance's FY 2024-25 annual report, how many employees did the retail business have at year end?",
+    "category": "narrative_off_topic",
+    "expected_outcome": "insufficient_evidence",
+    "baseline_passed": true,
+    "retrieval_executed": true,
+    "gate_reason": "eligible",
+    "top_score": 0.7017180600087194,
+    "model_called": true,
+    "model_raw": "[1]",
+    "model_latency_ms": 496.89154198858887,
+    "model_status": "candidate_selected",
+    "selected_spans": [
+      {
+        "id": 1,
+        "start": 0,
+        "end": 131,
+        "text": "Consumer Electronics Reliance Retail is India’s leading consumer electronics retailer, operating Reliance Digital and MyJio Stores."
+      }
+    ],
+    "chunk_id": "5f4977fda43bc8de1b547ecb31be52a7a3f54823c124056f0ffe3c74ce83365f",
+    "source": {
+      "source_path": "data/raw/RELIANCE/2024-25/annual_reports/RELIANCE-2024-25-FY-AR.pdf",
+      "source_sha256": "bb541a68a0440fd4e27527afbb79f9a0e7584ae430fe9af244700709cacc0769",
+      "locator": {
+        "format": "pdf",
+        "pdf_page": 7
+      }
+    },
+    "passed": false,
+    "source_correct": null,
+    "reference_phrases_present": null,
+    "negative_selected": true
+  }
+]

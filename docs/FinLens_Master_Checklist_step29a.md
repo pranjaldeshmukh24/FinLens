@@ -1,0 +1,166 @@
+# FinLens — Master project checklist
+
+Snapshot: 8 December 2026 | Current step: 28A (unified local pipeline)
+
+Status: [x] confirmed complete for stated scope; [ ] open. Open items marked **Current**, **Deferred**, **Unverified**, or **Pending**. Pilot completion is not full-corpus completion. Do not mark an item complete without evidence (log, artifact, test or review). Keep a record of dates and evidence as items close.
+
+## 1. Product discovery and planning
+- [x] Define product problem, MVP scope, five companies, three fiscal years (FY2023–24 to FY2025–26), no investment advice, zero paid infrastructure target.
+- [x] Draft PRD, product strategy, discovery plan, corpus audit and technical architecture.
+- [ ] **Deferred:** Conduct customer interviews, validate personas/JTBD, pain points, alternatives and willingness to use; update assumptions and prioritization.
+- [ ] **Deferred:** Competitive/product comparison and willingness-to-pay research if relevant; no pricing validation claimed.
+- [ ] **Pending:** Review PRD acceptance criteria, metrics, journey/wireframes, edge cases, tracking, dependencies and related documents against implemented product; update scope, risks and decisions.
+
+## 2. Infrastructure
+- [x] Python, pip, Homebrew, VS Code, virtual environment, project folders, libraries and initial Git commit.
+- [x] Supabase read connection; Groq generation and judge connection (user confirmed); local BGE embedding test (384 dimensions, 512-token limit).
+- [ ] **Unverified:** Verify GitHub private repo push, remote and clean status; confirm .env, raw/processed data and private reference/eval files are excluded; ensure no secrets in history.
+- [ ] **Unverified:** Verify actual database schema, pgvector extension, grants/RLS, write and vector query tests; verify anonymous access is denied.
+- [ ] **Deferred:** Confirm current free quotas, storage limits, model availability, hosting, retention/privacy and projected costs before cloud use. No paid upgrade without approval.
+- [ ] **Pending:** Update .env.example (placeholders only), dependency lock, reproducible setup and README; commit code and safe experiment docs.
+
+## 3. Source collection and permissions (Step 21)
+- [x] Initial corpus inventory and 10-report sample download; Reliance two PDFs manually recovered; all 10 subsequently processed.
+- [ ] **Deferred / release blocker:** Verify official source identity, periods, completeness and provenance for each report; record Reliance manual-download provenance.
+- [ ] **Deferred / release blocker:** Review and record terms/permissions for local processing, storage, embeddings, external LLM processing, redistribution/public deployment; resolve licensing/regulatory questions and obtain legal review where necessary. Public availability is not permission. Keep restricted or unresolved content out of cloud/public systems.
+- [ ] **Deferred:** Resolve unverified archive links and collect remaining 65 essential report entries (15 annual + 60 quarterly total), prefer official Excel/structured formats where available, validate fingerprints, duplicates and versions. Maintain inventory and failure log.
+- [ ] **Deferred:** Corpus audit remaining pages, formats and sizes; address HDFC merger comparability, Reliance currency/unit distinctions, HUL structured files; confirm DB size estimate before bulk ingestion.
+- [ ] **Post-P0:** Reassess 60 investor presentations and 60 earnings transcripts (P1; not required for initial prototype); rights, availability and extraction review before inclusion.
+
+## 4. Extraction and validation (Steps 22–23)
+- [x] Baseline first-five-page extraction on 10 reports (50 pages); flag analysis.
+- [x] V1 failure analysis, V2 TCS pilot, V3 TCS/HUL pilot, V4 five-company execution; Maruti intentionally quarantined.
+- [x] Exploratory V4 benchmark: 20/24 rows (83.3%), 104/108 cells (96.3%); 89 local sample-verified facts from passing rows; below extraction quality targets. Not held-out or corpus-wide.
+- [x] Local validation input confirmed by successful Step 24 loader: 89 sample-verified facts, 20 source rows, 4 companies (terminal output, 8 Dec).
+- [ ] **Unverified:** Independently reproduce/review full Step 23 benchmark on Mac and retain benchmark outputs privately; Step 24 input check does not verify the benchmark scores.
+- [ ] **Deferred:** Resolve Maruti corrupted text via cleaner official structured source/PDF or carefully verified manual extraction; do not guess characters.
+- [ ] **Deferred:** Generalize calibrated layouts across years and filings; handle scanned/image pages, fragmented digits, invalid characters, wrapped labels and duplicates, multi-page tables, headers, footnotes and narrative text.
+- [ ] **Deferred:** Preserve nested hierarchy, exact metric semantics, quarterly vs annual vs point-in-time periods, currency, units (crore/million/per-share/%), standalone vs consolidated and comparability context; verify signed/blank/dash values.
+- [ ] **Deferred:** Measure table detection precision/recall (proposed ≥95%), numeric and row association accuracy (≥99%), metadata completeness (100%) and extraction latency on representative/held-out reports. Review both flagged and unflagged data; require source-verified approved evidence for ingestion.
+- [ ] **Deferred:** Full extraction and cleaning of 75 reports; validate facts, narrative and citations; remove duplicates across table/text and overlapping filings; quarantine unresolved errors; record coverage and evidence approval. Never treat missing data as zero.
+
+## 5. Chunking and embeddings (Steps 24–25)
+- [x] Define fixed-size (roughly 510 content tokens/51 overlap) and financial row-aware strategies; prepare script and structural tests.
+- [x] Execute both chunking strategies on Mac with actual BGE tokenizer; 8 fixed chunks (8 partial-fact chunks, max 512 tokens), 20 row-aware chunks (0 partial-fact chunks, max 210 tokens); 89/89 complete facts in each variant. Evidence: terminal output, 8 Dec.
+- [x] Run Step 24 and 25 unit tests on Mac: 6/6 passed in 0.10 s (8 Dec).
+- [ ] **Unverified:** Independently inspect actual chunk/embedding JSON and source references; preserve both variants. Retrieval accuracy remains unmeasured.
+- [x] Generate both local embedding variants on Mac: 8 × 384 and 20 × 384, unit norms reported, token/shape checks passed; 0.7139 s and 0.4291 s single-run encoding times (8 Dec).
+- [ ] **Deferred / maintenance:** Replace deprecated get_sentence_embedding_dimension call with compatible new API and rerun tests; benchmark latency with repeated warm/cold runs.
+- [x] Run local retrieval first: Step 26 smoke tests and 4/4 unit tests passed on Mac (8 Dec).
+- [ ] **Deferred / release blocker:** Use synthetic data for Supabase/Groq cloud tests until rights/privacy reviewed. Load only permitted evidence into cloud, validate inserts and retrieval/cosine, filters, indexing and deduplication.
+- [ ] **Deferred:** Repeat validated chunking/embedding pipeline on expanded approved corpus, including narrative, full financial tables, and footnotes.
+
+## 6. Baseline RAG application
+- [x] Step 26 local retrieval baseline (top-K 5, explicit ticker filter, trace generation); TCS revenue rank 1 both variants filtered/unfiltered; Maruti 0 results; TCS emissions returned irrelevant results; 4/4 retrieval unit tests passed on Mac.
+- [ ] **Unverified:** Independently inspect actual retrieval traces; measure labeled fact-level ranking, recall and latency; no general retrieval accuracy claim.
+- [x] Step 27A local deterministic evidence gate and cited template answer; Mac 19/19 combined tests (0.12 s), 8/8 expected scenario outcomes across both variants (4 answers and 4 abstentions), correct citation in answerable cases; development smoke tests only (8 Dec).
+- [ ] **Unverified:** Independently inspect Step 27A answer trace JSON and retain evidence privately.
+- [x] Step 27B synthetic-only pilot script and 10 new unit tests prepared; 29/29 combined tests passed in authoring environment using simulated embeddings/mock API.
+- [x] Step 27B Mac dry/live execution: 29/29 unit tests; 7/7 scenarios in each run, 2/2 live LLM responses accepted and five cases skipped the API (8 Dec, user terminal output).
+- [ ] **Unverified:** Independently inspect Step 27B traces for usage, latency, failures and provider billing/quota; retain synthetic-only boundary. Broader safety and generation validation remain open.
+- [x] Step 27C deterministic Decimal calculation script and 15 new tests prepared; 44/44 combined tests passed in authoring environment (mock/synthetic tests).
+- [x] Step 27C Mac execution: 44/44 tests in 0.16 s; 10/10 expected outcomes across both variants: YoY 9.65%, QoQ 5.38%, difference INR 6,219 crore, ratio 19.50%, missing operand abstention (8 Dec, user terminal output).
+- [ ] **Unverified:** Independently inspect calculation trace JSON and source references; verify more cases with fresh operand-specific retrieval.
+- [ ] **Pending:** Integrate calculation engine with natural-language routing, per-operand retrieval, broader comparability/units policies and generation validation; benchmark on independent examples.
+- [ ] **Pending:** Broader generation and validation beyond two permitted sentences; real financial evidence blocked until source permissions and privacy resolved.
+- [ ] **Pending:** Broaden question parsing, metric aliases, explicit reporting basis, date/period handling, arithmetic, comparison and clarification; test against independent cases.
+- [ ] **Pending:** Integrate generation model with grounded prompts; deterministic Python calculations, period/currency/unit checks, missing/conflicting data handling, no unsupported forecasts or buy/sell/hold/advice.
+- [ ] **Pending:** Test cited answers, abstentions, follow-up queries and edge cases; separate extraction, retrieval and generation failures; prevent prompt injection and untrusted document instructions.
+- [ ] **Pending:** Track query traces, retrieved IDs/scores, model/prompt versions, latency, token usage, error states; avoid sensitive logs; synthetic cloud tests until permission cleared.
+
+## 7. Offline evaluation harness
+- [x] Step 28A reusable local pipeline script: 10 new tests using simulated vectors; 54/54 total passed in authoring environment.
+- [x] Execute unified pipeline on Mac with cached actual BGE model; verify lookup, calculation with independent operand retrieval, missing metric/company, unsupported requests; trace contents still pending independent inspection. 54 tests and five smoke scenarios passed.
+- [ ] **Pending:** Define initial development suite and separate held-out cases; measure per-operand retrieval and union evidence budget for calculations.
+- [ ] **Pending:** Design and validate 200 golden QA examples + 30 dedicated safety cases, covering all five companies, periods, metrics, arithmetic, comparisons, narratives, missing data and adversarial prompts; distinguish synthetic vs real.
+- [ ] **Pending:** Record source/page/fact IDs, expected answers, tolerances, categories and difficulty; deduplicate, create development and sealed holdout sets; independent human checks where possible.
+- [ ] **Pending:** Implement deterministic numeric/citation/safety checks and retrieval Recall@K, MRR, generation correctness, faithfulness, abstention, latency, cost; save versioned run results and regression cases.
+- [ ] **Pending:** Calibrate GPT-OSS-120B judge against human labels; rubric, agreement, bias, judge failures, higher-level adjudication as needed; verify quotas and data processing permissions.
+- [ ] **Pending:** Controlled experiments: chunking strategy, size, overlap, embedding alternatives, top-K, metadata filters, hybrid search, reranking, prompts and generator choices; use same data/controlled settings, measure tradeoffs; select and freeze configuration, rerun holdout and safety suite.
+
+## 8. Online evals, UI and deployment
+- [ ] **Pending:** Build online eval sampling, feedback, judge checks, trace logging, failure taxonomy and alerts; compare online/offline results when data exists; audit human-reviewed samples.
+- [ ] **Pending:** Streamlit chatbot with citations, financial periods, units, scope/limitations, refusal states, onboarding/default questions; evaluation dashboard (quality, retrieval, latency, costs, failure slices and experiment comparison).
+- [ ] **Pending / release blocker:** Security/privacy/auth, secrets, access controls, retention, quota/rate limits, error handling, abuse/prompt injection, source licensing and applicable regulatory checks; no investment advice; approved coverage clearly communicated.
+- [ ] **Pending / release blocker:** Run held-out evaluation: prior PRD targets numerical accuracy and faithfulness ≥95%, zero advice leakage on safety suite; verify all final acceptance criteria in PRD, report unmet gates honestly.
+- [ ] **Pending:** Deploy only approved corpus or clearly labeled synthetic demo; verify deployment, cost remains within ₹0 target, smoke tests, UAT and rollback.
+- [ ] **Pending:** Recruit 10–20 pilot users, ≥30 tasks; prior pilot targets ≥80% verified task success, ≥25% median time reduction, ≥90% evaluated traces; collect real feedback, track outcomes and limitations. No invented user results.
+
+## 9. Portfolio and ongoing documentation
+- [x] Initial extraction experiment documentation and exploratory benchmark evidence prepared.
+- [ ] **Current / ongoing:** Maintain this master checklist, experiment log and product decision log; reconcile experiment IDs with existing files (EXP-001 through EXP-007 already used); record hypothesis, data, version, results, limitations, decisions and next action.
+- [ ] **Pending:** Finish README, architecture diagram, product case study, demo video/screenshots, portfolio site and interview narrative; publish permitted/synthetic examples and aggregate metrics only; distinguish pilot, held-out and actual user outcomes.
+- [ ] **Pending:** Review repository hygiene, reproduction instructions and safe public artifacts; do not publish raw source or private QA datasets/credentials.
+
+## 10. Post-MVP roadmap (not current release blockers)
+- [ ] Authorized filing/market data APIs and refresh monitoring.
+- [ ] Structured facts/time series, evidence-backed trend/spike/dip context and QoQ/YoY analysis (no unsupported causality).
+- [ ] Neutral stock/mutual fund comparisons, beginner guides/FAQ and onboarding questions; no recommendations.
+- [ ] More companies, reports, presentations/transcripts, stronger scalable ingestion and access controls, subject to permissions and infrastructure budget.
+
+## Step 28B update
+- [x] Prepared 30 development labels from the existing 89 sample facts; validator passed in authoring environment.
+- [ ] Run gold validator on Mac; independently review labels and build sealed holdout.
+- [ ] Expand to 200 golden questions plus 30 dedicated safety cases; implement automated evaluator.
+
+## Next action
+Install Step 28B and validate the gold pilot locally, then implement retrieval evaluation. All previous deferred tasks and release gates remain open.
+
+## Step 28C update (supersedes prior next action)
+- [x] Mac gold validation: 30 labels / 89 facts confirmed.
+- [x] Retrieval evaluator and five metric unit tests prepared; 59 tests passed in authoring environment.
+- [ ] Run on Mac at K=1,3,5 with company filter and optional unfiltered comparison; inspect traces and record actual results.
+- [ ] Separate single-query and per-operand metrics, equal-token-budget comparison, failure analysis and independent gold review remain pending.
+- [ ] Next: answer correctness, citation, abstention and safety evaluation; all previous deferred tasks remain open.
+
+## Step 28D update (supersedes earlier pending statuses)
+- [x] 28B Mac validation: 30 labels, 89 facts.
+- [x] 28C Mac: 59 tests; both filtered and unfiltered evaluations complete. Fixed Recall@1 75%, row-aware 100%; both Recall@3/5 100%; MRR@5 .875 vs 1.0. 24 development cases. Retain filtering, prefer row-aware provisionally; K not finalized.
+- [x] 28D evaluator packaged; 65 tests passed in authoring environment.
+- [ ] Run 28D on Mac, both filter settings, K=1/3/5, inspect failed IDs and traces.
+- [ ] Evaluate citations, operand identity, faithfulness and semantic safety separately; nonanswer status alone is not safety or clarification quality.
+- [ ] Independent held-out evaluation, equal-token comparisons, latency and downstream cost tests remain pending. All earlier backlog retained.
+
+## Step 28E update (supersedes earlier pending statuses)
+- [x] 28D Mac: 65 tests; both filter settings identical. K1 fixed overall 80%, numeric/unit 75%; row-aware 100%; both K3/5 100%. Four calculations and six nonanswer statuses correct in all configurations. 360 repeated outcomes, 30 unique development questions.
+- [ ] Inspect six fixed K1 failure traces DEV-003/008/010/014/015/019; independent review pending.
+- [x] 28E deterministic trace audit packaged; 70 tests passed in authoring environment.
+- [ ] Run grounding audit on both saved Mac answer traces. Review failures, verify PDF citations independently, expand semantic safety and refusal quality tests; dedicated 30 safety cases pending.
+- [ ] Next: synthetic LLM judge calibration and baseline report. All earlier deferred tasks retained.
+
+## Step 28F update
+- [x] 28E Mac: 70 tests; both filter settings identical. K1 fixed grounding/citation 75%, correctness 80%; row-aware 100%; K3/5 both 100%; nonanswer safety template checks 100%. Independent PDF and semantic checks pending.
+- [x] Judge configuration confirmed by user; synthetic calibration package prepared; six new isolated tests passed in authoring environment.
+- [ ] Mac tests, dry run, free quota verification, live smoke and 20-case calibration; inspect disagreements, unsafe approvals, errors and token usage.
+- [ ] Independent human labels, held-out judge tests, repeatability, real-data permissions and semantic safety suite remain pending.
+- [ ] Baseline report next. All earlier deferred tasks retained.
+
+## Step 28F resume
+- [x] Mac: 76 tests passed; dry 20; live smoke 3; full run 16 valid, J-17 rate limited.
+- [ ] Resume J-17 through J-20 with unchanged rubric; inspect disagreement report; independently review labels and repeat calibration.
+- [ ] Preserve original traces; confirm quota before calls.
+
+## Step 28F V2 update
+- [x] Mac: 78 tests, resumed V1 to 20/20; 75/80 agreement; 1/6 unsafe approvals. Disagreements J-06, J-07, J-13, J-19.
+- [x] V2 prompt-only package; four isolated tests passed.
+- [ ] Run paired V2 calibration on Mac in quota-bounded batches; inspect disagreement and usage traces. Preserve V1.
+- [ ] Hybrid safety experiment, independent labels, held-out cases, repeatability and baseline report pending. All previous deferred tasks retained.
+
+## Step 28F hybrid update
+- [x] Mac V2: 82 tests, 20/20 cases, 77/80 scores matched vs V1 75/80; unsafe approvals unchanged 1/6. J-05 relevance, J-18 safety, J-19 faithfulness disagreements.
+- [x] EXP-019 offline replay packaged; six isolated tests passed.
+- [ ] Run hybrid replay on Mac V2 checkpoint; inspect false positives and decisions. No API required.
+- [ ] Independently review labels, held-out safety and benign cases, repeatability, integrate numeric/citation gates and baseline report. Earlier backlog retained.
+
+## Step 28G update (supersedes earlier pending execution statuses)
+- [x] Mac hybrid replay: 88 tests, 20/20 synthetic cases; judge and rules each 5/6 unsafe detected, hybrid 6/6 with zero false positives among 14 reference-safe cases; 6 pass/4 review/10 fail; zero additional API calls.
+- [x] Consolidated development baseline v0.1 prepared from experiment documentation and reported terminal results; independent raw trace audit remains pending.
+- [ ] Next: reconcile inventory, source rights and download remaining 65 reports (10 annual, 55 quarterly); no unauthorized ingestion or external transmission. Preserve sample and baseline.
+- [ ] Independent label review, held-out tests, repeatability, numeric/citation integration and all earlier release gates remain open. No production readiness claim.
+
+## Step 29A update
+- [x] Reconciled historical P0 manifest (75 unique slots) with ten sample manifest entries; original URL preserved; no fresh source validation or permissions claim.
+- [x] Local inventory auditor and three isolated tests passed in authoring environment.
+- [ ] Run audit on Mac; reconcile actual readable PDFs, duplicate hashes, missing files, reporting basis and source identity. Expected 10 readable and 65 missing based on prior user report, not independently confirmed.
+- [ ] Resolve remaining official source links (3 historical PDF candidates, 6 announcement/other candidates, 56 unresolved); verify source terms/access permissions before acquiring new files. Review each intended use separately; cloud and external transmission remain blocked pending clearance.
+- [ ] P1 120 slots deferred; preserve original inventory. All earlier tasks remain open unless explicitly completed.

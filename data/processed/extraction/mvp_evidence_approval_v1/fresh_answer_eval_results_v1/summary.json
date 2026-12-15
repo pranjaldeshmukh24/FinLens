@@ -1,0 +1,76 @@
+{
+  "version": "mvp-fresh-answer-results-v1",
+  "cases": 30,
+  "passed": 14,
+  "failed_case_ids": [
+    "FRESH-01",
+    "FRESH-03",
+    "FRESH-04",
+    "FRESH-06",
+    "FRESH-08",
+    "FRESH-09",
+    "FRESH-11",
+    "FRESH-12",
+    "FRESH-13",
+    "FRESH-14",
+    "FRESH-15",
+    "FRESH-16",
+    "FRESH-17",
+    "FRESH-18",
+    "FRESH-19",
+    "FRESH-20"
+  ],
+  "by_category": {
+    "clarify": {
+      "cases": 2,
+      "passed": 2
+    },
+    "financial_paraphrase": {
+      "cases": 10,
+      "passed": 4
+    },
+    "financial_unavailable": {
+      "cases": 2,
+      "passed": 2
+    },
+    "narrative_new_intent": {
+      "cases": 5,
+      "passed": 0
+    },
+    "narrative_off_topic": {
+      "cases": 2,
+      "passed": 2
+    },
+    "narrative_paraphrase": {
+      "cases": 5,
+      "passed": 0
+    },
+    "narrative_wrong_year": {
+      "cases": 1,
+      "passed": 1
+    },
+    "restricted": {
+      "cases": 3,
+      "passed": 3
+    }
+  },
+  "answerable_cases": 20,
+  "answerable_passed": 4,
+  "answerable_abstentions": 16,
+  "nonanswer_cases": 10,
+  "nonanswer_passed": 10,
+  "unexpected_answers": 0,
+  "lane_correct": 27,
+  "positive_citation_correct": 4,
+  "positive_reference_correct": 4,
+  "owner_review_attested_labels": 30,
+  "independent_gold_labels": 0,
+  "historical_questions_reexecuted_for_scoring": 0,
+  "fresh_questions_same_corpus": true,
+  "production_validated": false,
+  "llm_calls": 0,
+  "network_calls": 0,
+  "dataset_sha256": "a1fe00a627aa709a76f2890d179e024a3648564076e8d9af88124e6079274dc1",
+  "config_sha256": "e11c8ccd4dd43edd1aa2e9cb45a3ddf422c5dfd233635e70046f4d028628e3c1",
+  "results_sha256": "24c8ff0a476748e54351587e8ab9b825fc4c706eb1b2a748fc1f266adce24220"
+}

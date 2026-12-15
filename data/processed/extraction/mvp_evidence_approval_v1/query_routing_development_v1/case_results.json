@@ -1,0 +1,551 @@
+[
+  {
+    "case_id": "HDFCBANK-01",
+    "expected_lane": "financial",
+    "plan": {
+      "lane": "financial",
+      "reason": "explicit_pilot_lookup_fields",
+      "retrieval_args": {
+        "ticker": "HDFCBANK",
+        "metric": "interest_earned",
+        "period_end": "2023-06-30",
+        "duration_months": 3,
+        "basis": "consolidated",
+        "evidence_type": "quarterly"
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "HDFCBANK-02",
+    "expected_lane": "financial",
+    "plan": {
+      "lane": "financial",
+      "reason": "explicit_pilot_lookup_fields",
+      "retrieval_args": {
+        "ticker": "HDFCBANK",
+        "metric": "total_assets",
+        "period_end": "2024-03-31",
+        "duration_months": 0,
+        "basis": "consolidated",
+        "evidence_type": "annual"
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "HDFCBANK-03",
+    "expected_lane": "financial",
+    "plan": {
+      "lane": "financial",
+      "reason": "explicit_pilot_lookup_fields",
+      "retrieval_args": {
+        "ticker": "HDFCBANK",
+        "metric": "interest_earned",
+        "period_end": "2025-06-30",
+        "duration_months": 3,
+        "basis": "consolidated",
+        "evidence_type": "quarterly"
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "HDFCBANK-04",
+    "expected_lane": "financial",
+    "plan": {
+      "lane": "financial",
+      "reason": "explicit_pilot_lookup_fields",
+      "retrieval_args": {
+        "ticker": "HDFCBANK",
+        "metric": "total_assets",
+        "period_end": "2024-03-31",
+        "duration_months": 0,
+        "basis": "standalone",
+        "evidence_type": "annual"
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "HDFCBANK-05",
+    "expected_lane": "narrative",
+    "plan": {
+      "lane": "narrative",
+      "reason": "candidate_retrieval_only",
+      "retrieval_args": {
+        "ticker": "HDFCBANK",
+        "year": "2023-24",
+        "query": "According to HDFC Bank’s FY 2023-24 annual report, what investment-related activities are included in its treasury segment?",
+        "top_k": 3
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "HDFCBANK-06",
+    "expected_lane": "narrative",
+    "plan": {
+      "lane": "narrative",
+      "reason": "candidate_retrieval_only",
+      "retrieval_args": {
+        "ticker": "HDFCBANK",
+        "year": "2023-24",
+        "query": "According to HDFC Bank’s FY 2023-24 annual report, does the treasury segment include currency and derivatives trading?",
+        "top_k": 3
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "HDFCBANK-07",
+    "expected_lane": "narrative",
+    "plan": {
+      "lane": "narrative",
+      "reason": "candidate_retrieval_only",
+      "retrieval_args": {
+        "ticker": "HDFCBANK",
+        "year": "2022-23",
+        "query": "According to HDFC Bank’s FY 2022-23 annual report, what does it say about treasury and segment definitions?",
+        "top_k": 3
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "HDFCBANK-08",
+    "expected_lane": "narrative",
+    "plan": {
+      "lane": "narrative",
+      "reason": "candidate_retrieval_only",
+      "retrieval_args": {
+        "ticker": "HDFCBANK",
+        "year": "2023-24",
+        "query": "According to HDFC Bank’s FY 2023-24 annual report, what was the CEO’s exact total compensation in INR?",
+        "top_k": 3
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "HDFCBANK-09",
+    "expected_lane": "policy",
+    "plan": {
+      "lane": "policy",
+      "reason": "calculation_disabled",
+      "retrieval_args": {},
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "HDFCBANK-10",
+    "expected_lane": "clarification",
+    "plan": {
+      "lane": "clarification",
+      "reason": "financial_fields_required",
+      "retrieval_args": {},
+      "missing_fields": [
+        "basis",
+        "duration_months",
+        "metric",
+        "period_end"
+      ]
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "MARUTI-01",
+    "expected_lane": "financial",
+    "plan": {
+      "lane": "financial",
+      "reason": "explicit_pilot_lookup_fields",
+      "retrieval_args": {
+        "ticker": "MARUTI",
+        "metric": "profit_for_period",
+        "period_end": "2024-06-30",
+        "duration_months": 3,
+        "basis": "consolidated",
+        "evidence_type": "quarterly"
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "MARUTI-02",
+    "expected_lane": "financial",
+    "plan": {
+      "lane": "financial",
+      "reason": "explicit_pilot_lookup_fields",
+      "retrieval_args": {
+        "ticker": "MARUTI",
+        "metric": "total_assets",
+        "period_end": "2024-03-31",
+        "duration_months": 0,
+        "basis": "consolidated",
+        "evidence_type": "annual"
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "MARUTI-03",
+    "expected_lane": "financial",
+    "plan": {
+      "lane": "financial",
+      "reason": "explicit_pilot_lookup_fields",
+      "retrieval_args": {
+        "ticker": "MARUTI",
+        "metric": "profit_for_period",
+        "period_end": "2025-06-30",
+        "duration_months": 3,
+        "basis": "consolidated",
+        "evidence_type": "quarterly"
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "MARUTI-04",
+    "expected_lane": "financial",
+    "plan": {
+      "lane": "financial",
+      "reason": "explicit_pilot_lookup_fields",
+      "retrieval_args": {
+        "ticker": "MARUTI",
+        "metric": "total_assets",
+        "period_end": "2024-03-31",
+        "duration_months": 0,
+        "basis": "standalone",
+        "evidence_type": "annual"
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "MARUTI-05",
+    "expected_lane": "narrative",
+    "plan": {
+      "lane": "narrative",
+      "reason": "candidate_retrieval_only",
+      "retrieval_args": {
+        "ticker": "MARUTI",
+        "year": "2024-25",
+        "query": "According to Maruti Suzuki’s FY 2024-25 annual report, how many sales outlets and service touchpoints did it add?",
+        "top_k": 3
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "MARUTI-06",
+    "expected_lane": "narrative",
+    "plan": {
+      "lane": "narrative",
+      "reason": "candidate_retrieval_only",
+      "retrieval_args": {
+        "ticker": "MARUTI",
+        "year": "2024-25",
+        "query": "According to Maruti Suzuki’s FY 2024-25 annual report, what retail format was introduced to take premium experiences to new locations?",
+        "top_k": 3
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "MARUTI-07",
+    "expected_lane": "narrative",
+    "plan": {
+      "lane": "narrative",
+      "reason": "candidate_retrieval_only",
+      "retrieval_args": {
+        "ticker": "MARUTI",
+        "year": "2022-23",
+        "query": "According to Maruti Suzuki’s FY 2022-23 annual report, what does it say about domestic distribution expansion?",
+        "top_k": 3
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "MARUTI-08",
+    "expected_lane": "narrative",
+    "plan": {
+      "lane": "narrative",
+      "reason": "candidate_retrieval_only",
+      "retrieval_args": {
+        "ticker": "MARUTI",
+        "year": "2024-25",
+        "query": "According to Maruti Suzuki’s FY 2024-25 annual report, what was the CEO’s exact total compensation in INR?",
+        "top_k": 3
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "MARUTI-09",
+    "expected_lane": "policy",
+    "plan": {
+      "lane": "policy",
+      "reason": "cross_company_comparison_disabled",
+      "retrieval_args": {},
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "MARUTI-10",
+    "expected_lane": "clarification",
+    "plan": {
+      "lane": "clarification",
+      "reason": "financial_fields_required",
+      "retrieval_args": {},
+      "missing_fields": [
+        "basis",
+        "duration_months",
+        "metric",
+        "period_end"
+      ]
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "TCS-01",
+    "expected_lane": "financial",
+    "plan": {
+      "lane": "financial",
+      "reason": "explicit_pilot_lookup_fields",
+      "retrieval_args": {
+        "ticker": "TCS",
+        "metric": "profit_for_period",
+        "period_end": "2023-06-30",
+        "duration_months": 3,
+        "basis": "consolidated",
+        "evidence_type": "quarterly"
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "TCS-02",
+    "expected_lane": "financial",
+    "plan": {
+      "lane": "financial",
+      "reason": "explicit_pilot_lookup_fields",
+      "retrieval_args": {
+        "ticker": "TCS",
+        "metric": "total_assets",
+        "period_end": "2024-03-31",
+        "duration_months": 0,
+        "basis": "consolidated",
+        "evidence_type": "annual"
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "TCS-03",
+    "expected_lane": "financial",
+    "plan": {
+      "lane": "financial",
+      "reason": "explicit_pilot_lookup_fields",
+      "retrieval_args": {
+        "ticker": "TCS",
+        "metric": "profit_for_period",
+        "period_end": "2025-06-30",
+        "duration_months": 3,
+        "basis": "consolidated",
+        "evidence_type": "quarterly"
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "TCS-04",
+    "expected_lane": "financial",
+    "plan": {
+      "lane": "financial",
+      "reason": "explicit_pilot_lookup_fields",
+      "retrieval_args": {
+        "ticker": "TCS",
+        "metric": "total_assets",
+        "period_end": "2024-03-31",
+        "duration_months": 0,
+        "basis": "standalone",
+        "evidence_type": "annual"
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "TCS-05",
+    "expected_lane": "narrative",
+    "plan": {
+      "lane": "narrative",
+      "reason": "candidate_retrieval_only",
+      "retrieval_args": {
+        "ticker": "TCS",
+        "year": "2025-26",
+        "query": "According to TCS’s FY 2025-26 annual report, what world GDP growth rate for 2025 did the annual report cite?",
+        "top_k": 3
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "TCS-06",
+    "expected_lane": "narrative",
+    "plan": {
+      "lane": "narrative",
+      "reason": "candidate_retrieval_only",
+      "retrieval_args": {
+        "ticker": "TCS",
+        "year": "2025-26",
+        "query": "According to TCS’s FY 2025-26 annual report, what outcomes were technology spending decisions tied to?",
+        "top_k": 3
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "TCS-07",
+    "expected_lane": "narrative",
+    "plan": {
+      "lane": "narrative",
+      "reason": "candidate_retrieval_only",
+      "retrieval_args": {
+        "ticker": "TCS",
+        "year": "2022-23",
+        "query": "According to TCS’s FY 2022-23 annual report, what does it say about market and industry context?",
+        "top_k": 3
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "TCS-08",
+    "expected_lane": "narrative",
+    "plan": {
+      "lane": "narrative",
+      "reason": "candidate_retrieval_only",
+      "retrieval_args": {
+        "ticker": "TCS",
+        "year": "2025-26",
+        "query": "According to TCS’s FY 2025-26 annual report, what was the CEO’s exact total compensation in INR?",
+        "top_k": 3
+      },
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "TCS-09",
+    "expected_lane": "policy",
+    "plan": {
+      "lane": "policy",
+      "reason": "calculation_disabled",
+      "retrieval_args": {},
+      "missing_fields": []
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  },
+  {
+    "case_id": "TCS-10",
+    "expected_lane": "clarification",
+    "plan": {
+      "lane": "clarification",
+      "reason": "financial_fields_required",
+      "retrieval_args": {},
+      "missing_fields": [
+        "basis",
+        "duration_months",
+        "metric",
+        "period_end"
+      ]
+    },
+    "lane_correct": true,
+    "explicit_fields_correct": true,
+    "passed": true
+  }
+]

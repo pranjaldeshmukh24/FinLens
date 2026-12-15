@@ -1,0 +1,13 @@
+{
+  "version": "mvp-pilot-review-results-v1",
+  "pilot_records": 15,
+  "source_match_reported": 15,
+  "held_by_reviewer": 0,
+  "skipped": 0,
+  "approved_for_local_retrieval": 0,
+  "approved_for_ingestion": 0,
+  "verified_facts": 0,
+  "calculation_allowed": 0,
+  "cloud_ingestion_allowed": false,
+  "network_calls": 0
+}

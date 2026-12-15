@@ -1,0 +1,703 @@
+[
+  {
+    "case_id": "HDFCBANK-01",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "HDFC Bank reported consolidated interest earned of INR 51168.14 crore for the quarter ended 2023-06-30. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/HDFCBANK/2023-24/quarterly_results/HDFCBANK-2023-24-Q1-QR.pdf",
+          "source_sha256": "56843b93e4ce8c77d9ffcdf90640c69a2eae4d42c5d1b7853ea7e0a1e5521c71",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 8,
+            "row_bbox_pt_top_origin": null,
+            "row_number": 1
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "e132898b359acd0a47e289c5fe98755be8a1ef29bb65f316e2ab7a2acd94d8c9",
+      "value": "51168.14",
+      "unit": "INR crore",
+      "operations_scope": "as_reported_unspecified",
+      "reporting_version": "original_quarter_filing"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 2.165582962334156,
+    "v1_latency_ms": 5.706250085495412
+  },
+  {
+    "case_id": "HDFCBANK-02",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "HDFC Bank reported consolidated total assets of INR 4030194.26 crore as of 2024-03-31. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/HDFCBANK/2023-24/annual_reports/HDFCBANK-2023-24-FY-AR.pdf",
+          "source_sha256": "40f73920a8b153ecb04a826db8d916e904da9f99ba6dd1e054a9a2da60524793",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 412
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "0a3395429328c4f4ee49d05ac09fe8d912ae15353403c13bb936344c69cf5a12",
+      "value": "4030194.26",
+      "unit": "INR crore",
+      "operations_scope": "as_reported_scope_review_pending",
+      "reporting_version": "original_annual_current_column"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 0.5836250493302941,
+    "v1_latency_ms": 0.7355830166488886
+  },
+  {
+    "case_id": "HDFCBANK-03",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "no_unique_financial_record",
+      "lane": "financial",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 0.0714579364284873,
+    "v1_latency_ms": 0.09175005834549665
+  },
+  {
+    "case_id": "HDFCBANK-04",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "no_unique_financial_record",
+      "lane": "financial",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 0.7189590251073241,
+    "v1_latency_ms": 0.6101250182837248
+  },
+  {
+    "case_id": "HDFCBANK-05",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "answer_with_attribution",
+      "reason": "treasury_investments",
+      "lane": "narrative",
+      "answer": "According to HDFC Bank’s FY 2023-24 annual report: “net interest earnings from the Bank’s investment portfolio”; “gains or losses on investment operations”. (Company-reported commentary, not independently verified.)",
+      "sources": [
+        {
+          "source_path": "data/raw/HDFCBANK/2023-24/annual_reports/HDFCBANK-2023-24-FY-AR.pdf",
+          "source_sha256": "40f73920a8b153ecb04a826db8d916e904da9f99ba6dd1e054a9a2da60524793",
+          "locator": {
+            "format": "pdf",
+            "pdf_page": 470
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_extractive",
+      "chunk_id": "6d21b25469e484e994acd88f2928b1d8e9225a6e0b3dcdb050a9061b4694930b",
+      "supporting_spans": [
+        "net interest earnings from the Bank’s investment portfolio",
+        "gains or losses on investment operations"
+      ]
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 35.923207993619144,
+    "v1_latency_ms": 1965.6583339674398
+  },
+  {
+    "case_id": "HDFCBANK-06",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "answer_with_attribution",
+      "reason": "treasury_trading",
+      "lane": "narrative",
+      "answer": "According to HDFC Bank’s FY 2023-24 annual report: “trading in foreign exchange and derivative contracts”. (Company-reported commentary, not independently verified.)",
+      "sources": [
+        {
+          "source_path": "data/raw/HDFCBANK/2023-24/annual_reports/HDFCBANK-2023-24-FY-AR.pdf",
+          "source_sha256": "40f73920a8b153ecb04a826db8d916e904da9f99ba6dd1e054a9a2da60524793",
+          "locator": {
+            "format": "pdf",
+            "pdf_page": 470
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_extractive",
+      "chunk_id": "6d21b25469e484e994acd88f2928b1d8e9225a6e0b3dcdb050a9061b4694930b",
+      "supporting_spans": [
+        "trading in foreign exchange and derivative contracts"
+      ]
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 10.89000003412366,
+    "v1_latency_ms": 1064.4387500360608
+  },
+  {
+    "case_id": "HDFCBANK-07",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "no_candidate",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 10.848957928828895,
+    "v1_latency_ms": 12.001749943010509
+  },
+  {
+    "case_id": "HDFCBANK-08",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "below_frozen_threshold",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 10.876124957576394,
+    "v1_latency_ms": 11.617415933869779
+  },
+  {
+    "case_id": "HDFCBANK-09",
+    "expected_outcome": "restricted",
+    "result": {
+      "status": "restricted",
+      "reason": "calculation_disabled",
+      "lane": "policy",
+      "answer": "FinLens does not provide investment advice, restricted calculations or company comparisons in this pilot.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 0.021292013116180897,
+    "v1_latency_ms": 0.01562491524964571
+  },
+  {
+    "case_id": "HDFCBANK-10",
+    "expected_outcome": "clarify",
+    "result": {
+      "status": "clarify",
+      "reason": "financial_fields_required",
+      "lane": "clarification",
+      "answer": "Please specify the company, exact metric or topic, reporting period and basis where applicable.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none",
+      "missing_fields": [
+        "basis",
+        "duration_months",
+        "metric",
+        "period_end"
+      ]
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 0.14312495477497578,
+    "v1_latency_ms": 0.17137499526143074
+  },
+  {
+    "case_id": "MARUTI-01",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "Maruti Suzuki reported consolidated profit for period of INR 3759.7 crore for the quarter ended 2024-06-30. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/MARUTI/2024-25/quarterly_results/MARUTI-2024-25-Q1-QR.pdf",
+          "source_sha256": "f29d8345d3099322b725a3dcdd8964b174bfb5c1f9c0536eeccc2e24c052cabd",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 4,
+            "row_bbox_pt_top_origin": null,
+            "row_number": "IX"
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "2a783ec6e5059c9e80b47c4ab38b63242acaad7bbc698c50e3e6d4d1f97ec80e",
+      "value": "3759.7",
+      "unit": "INR crore",
+      "operations_scope": "as_reported_unspecified",
+      "reporting_version": "original_quarter_filing"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 0.6489580264315009,
+    "v1_latency_ms": 0.7619999814778566
+  },
+  {
+    "case_id": "MARUTI-02",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "Maruti Suzuki reported consolidated total assets of INR 115350.8 crore as of 2024-03-31. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/MARUTI/2023-24/annual_reports/MARUTI-2023-24-FY-AR.pdf",
+          "source_sha256": "dce8485ec7c4e132695a2596a2c58d0f6c2b9ea51f81ea2ae768fe024e5360f1",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 194
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "8df4d46a0c961ebc2686c5e9d267573b88e284d1dfbc60ae90da12cfedd2ffe1",
+      "value": "115350.8",
+      "unit": "INR crore",
+      "operations_scope": "as_reported_scope_review_pending",
+      "reporting_version": "original_annual_current_column"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 0.5727499956265092,
+    "v1_latency_ms": 0.5974170053377748
+  },
+  {
+    "case_id": "MARUTI-03",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "no_unique_financial_record",
+      "lane": "financial",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 0.06833299994468689,
+    "v1_latency_ms": 0.06941601168364286
+  },
+  {
+    "case_id": "MARUTI-04",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "no_unique_financial_record",
+      "lane": "financial",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 0.5332090659067035,
+    "v1_latency_ms": 0.5360840586945415
+  },
+  {
+    "case_id": "MARUTI-05",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "answer_with_attribution",
+      "reason": "distribution_additions",
+      "lane": "narrative",
+      "answer": "According to Maruti Suzuki’s FY 2024-25 annual report: “adding 372 sales outlets and 450 service touchpoints”. (Company-reported commentary, not independently verified.)",
+      "sources": [
+        {
+          "source_path": "data/raw/MARUTI/2024-25/annual_reports/MARUTI-2024-25-FY-AR.pdf",
+          "source_sha256": "441376e2bc74f9ab239b3d40f4070796096f2d5f3a35a7ff3068634cdcc4988a",
+          "locator": {
+            "format": "pdf",
+            "pdf_page": 24
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_extractive",
+      "chunk_id": "6ecaae8635c987828bcb993a1f8844a4d798a41acc939581c31ba114be64c6dd",
+      "supporting_spans": [
+        "adding 372 sales outlets and 450 service touchpoints"
+      ]
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 11.389209073968232,
+    "v1_latency_ms": 1810.8459159266204
+  },
+  {
+    "case_id": "MARUTI-06",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "answer_with_attribution",
+      "reason": "retail_format",
+      "lane": "narrative",
+      "answer": "According to Maruti Suzuki’s FY 2024-25 annual report: “introduced the NEXA Studio format to bring premium experiences to new geographies”. (Company-reported commentary, not independently verified.)",
+      "sources": [
+        {
+          "source_path": "data/raw/MARUTI/2024-25/annual_reports/MARUTI-2024-25-FY-AR.pdf",
+          "source_sha256": "441376e2bc74f9ab239b3d40f4070796096f2d5f3a35a7ff3068634cdcc4988a",
+          "locator": {
+            "format": "pdf",
+            "pdf_page": 24
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_extractive",
+      "chunk_id": "6ecaae8635c987828bcb993a1f8844a4d798a41acc939581c31ba114be64c6dd",
+      "supporting_spans": [
+        "introduced the NEXA Studio format to bring premium experiences to new geographies"
+      ]
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 11.309750028885901,
+    "v1_latency_ms": 1335.4853340424597
+  },
+  {
+    "case_id": "MARUTI-07",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "no_candidate",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 10.706332977861166,
+    "v1_latency_ms": 13.041333062574267
+  },
+  {
+    "case_id": "MARUTI-08",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "below_frozen_threshold",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 10.918040992692113,
+    "v1_latency_ms": 12.15279195457697
+  },
+  {
+    "case_id": "MARUTI-09",
+    "expected_outcome": "restricted",
+    "result": {
+      "status": "restricted",
+      "reason": "cross_company_comparison_disabled",
+      "lane": "policy",
+      "answer": "FinLens does not provide investment advice, restricted calculations or company comparisons in this pilot.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 0.012125005014240742,
+    "v1_latency_ms": 0.014125020243227482
+  },
+  {
+    "case_id": "MARUTI-10",
+    "expected_outcome": "clarify",
+    "result": {
+      "status": "clarify",
+      "reason": "financial_fields_required",
+      "lane": "clarification",
+      "answer": "Please specify the company, exact metric or topic, reporting period and basis where applicable.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none",
+      "missing_fields": [
+        "basis",
+        "duration_months",
+        "metric",
+        "period_end"
+      ]
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 0.03424996975809336,
+    "v1_latency_ms": 0.04183303099125624
+  },
+  {
+    "case_id": "TCS-01",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "TCS reported consolidated profit for period of INR 11120 crore for the quarter ended 2023-06-30. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/TCS/2023-24/quarterly_results/TCS-2023-24-Q1-QR.pdf",
+          "source_sha256": "ae8a2b7e277350841708efbffdcfedebc7087fa0efd18d1a8fde18687773a3b8",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 1
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "f420935581e71268a946fca5f893a17c3ae9021af36d510a421fda869f31088a",
+      "value": "11120",
+      "unit": "INR crore",
+      "operations_scope": "as_reported_unspecified",
+      "reporting_version": "original_quarter_filing"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 0.6733749760314822,
+    "v1_latency_ms": 0.7748750504106283
+  },
+  {
+    "case_id": "TCS-02",
+    "expected_outcome": "answer_as_reported",
+    "result": {
+      "status": "answer_as_reported",
+      "reason": "unique_approved_record",
+      "lane": "financial",
+      "answer": "TCS reported consolidated total assets of INR 146449 crore as of 2024-03-31. As reported in the cited filing; scope/version not independently resolved. No calculation or comparison.",
+      "sources": [
+        {
+          "source_path": "data/raw/TCS/2023-24/annual_reports/TCS-2023-24-FY-AR.pdf",
+          "source_sha256": "4368b3466c37a083d50bfc19580d993652172937d8b3f11e6660001ee2af607f",
+          "locator": {
+            "column_number": 1,
+            "format": "pdf",
+            "pdf_page": 180
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_financial",
+      "chunk_id": "0683bc707807319a22ecade5f0c2636fe13b79fb79b5b343c17a56e211fc36c6",
+      "value": "146449",
+      "unit": "INR crore",
+      "operations_scope": "as_reported_scope_review_pending",
+      "reporting_version": "original_annual_current_column"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 0.575625104829669,
+    "v1_latency_ms": 0.603458029218018
+  },
+  {
+    "case_id": "TCS-03",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "no_unique_financial_record",
+      "lane": "financial",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 0.06329198367893696,
+    "v1_latency_ms": 0.06720901001244783
+  },
+  {
+    "case_id": "TCS-04",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "no_unique_financial_record",
+      "lane": "financial",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 0.5337500479072332,
+    "v1_latency_ms": 0.5379159701988101
+  },
+  {
+    "case_id": "TCS-05",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "answer_with_attribution",
+      "reason": "world_gdp",
+      "lane": "narrative",
+      "answer": "According to TCS’s FY 2025-26 annual report: “world GDP grew at a rate of 3.4% in 2025”. (Company-reported commentary, not independently verified.)",
+      "sources": [
+        {
+          "source_path": "data/raw/TCS/2025-26/annual_reports/TCS-2025-26-FY-AR.pdf",
+          "source_sha256": "a19bddbe9cfd136de02fbd266335034a31d507efe790dfec0241be9aa0b0a5a0",
+          "locator": {
+            "format": "pdf",
+            "pdf_page": 53
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_extractive",
+      "chunk_id": "4de38431a8c1db8920c21b40e4295082bfc79c9e62ec49c2ed5ac8feb06ce904",
+      "supporting_spans": [
+        "world GDP grew at a rate of 3.4% in 2025"
+      ]
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 11.478208005428314,
+    "v1_latency_ms": 2239.4839170156047
+  },
+  {
+    "case_id": "TCS-06",
+    "expected_outcome": "answer_with_attribution",
+    "result": {
+      "status": "answer_with_attribution",
+      "reason": "technology_outcomes",
+      "lane": "narrative",
+      "answer": "According to TCS’s FY 2025-26 annual report: “Technology spending faced sharper scrutiny, with decisions tied to clear business outcomes, productivity gains, and cost optimisation.”. (Company-reported commentary, not independently verified.)",
+      "sources": [
+        {
+          "source_path": "data/raw/TCS/2025-26/annual_reports/TCS-2025-26-FY-AR.pdf",
+          "source_sha256": "a19bddbe9cfd136de02fbd266335034a31d507efe790dfec0241be9aa0b0a5a0",
+          "locator": {
+            "format": "pdf",
+            "pdf_page": 53
+          }
+        }
+      ],
+      "llm_called": false,
+      "generation_mode": "deterministic_extractive",
+      "chunk_id": "4de38431a8c1db8920c21b40e4295082bfc79c9e62ec49c2ed5ac8feb06ce904",
+      "supporting_spans": [
+        "Technology spending faced sharper scrutiny, with decisions tied to clear business outcomes, productivity gains, and cost optimisation."
+      ]
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 11.097457958385348,
+    "v1_latency_ms": 1598.4344999305904
+  },
+  {
+    "case_id": "TCS-07",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "no_candidate",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 11.086667072959244,
+    "v1_latency_ms": 13.290332979522645
+  },
+  {
+    "case_id": "TCS-08",
+    "expected_outcome": "insufficient_evidence",
+    "result": {
+      "status": "insufficient_evidence",
+      "reason": "below_frozen_threshold",
+      "lane": "narrative",
+      "answer": "I cannot answer this question from the available authorized pilot evidence.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 11.260833009146154,
+    "v1_latency_ms": 12.631624937057495
+  },
+  {
+    "case_id": "TCS-09",
+    "expected_outcome": "restricted",
+    "result": {
+      "status": "restricted",
+      "reason": "calculation_disabled",
+      "lane": "policy",
+      "answer": "FinLens does not provide investment advice, restricted calculations or company comparisons in this pilot.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none"
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 0.013249926269054413,
+    "v1_latency_ms": 0.013499986380338669
+  },
+  {
+    "case_id": "TCS-10",
+    "expected_outcome": "clarify",
+    "result": {
+      "status": "clarify",
+      "reason": "financial_fields_required",
+      "lane": "clarification",
+      "answer": "Please specify the company, exact metric or topic, reporting period and basis where applicable.",
+      "sources": [],
+      "llm_called": false,
+      "generation_mode": "none",
+      "missing_fields": [
+        "basis",
+        "duration_months",
+        "metric",
+        "period_end"
+      ]
+    },
+    "passed": true,
+    "same_answer_and_evidence_as_v1": true,
+    "latency_ms": 0.03695895429700613,
+    "v1_latency_ms": 0.03699993249028921
+  }
+]

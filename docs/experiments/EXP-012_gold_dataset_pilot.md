@@ -1,0 +1,2 @@
+# EXP-012 — Development gold dataset
+30 cases: 20 lookups, 4 YoY calculations, 3 missing evidence, 1 clarification, 2 unsupported. Labels derived from curated V4 reference rows that passed extraction checks, not from pipeline predictions. Same development corpus, no independent review or holdout; no accuracy claims. Expected status reflects pilot interface; unsupported is not proof of robust safety. Freeze dataset fingerprint; keep private and local pending rights. Next: automated evaluator and independent held-out dataset. No API calls.

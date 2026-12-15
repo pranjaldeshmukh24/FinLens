@@ -1,0 +1,42 @@
+{
+  "version": "mvp-narrative-sufficiency-experiment-v1",
+  "cases": 13,
+  "positive_cases": 10,
+  "negative_cases": 3,
+  "baseline_correct": 3,
+  "baseline_positive_correct": 0,
+  "model_candidate_selection_correct": 8,
+  "positive_reference_and_source_correct": 6,
+  "negative_rejected": 2,
+  "negative_selected": 1,
+  "positive_below_threshold": 0,
+  "by_model_status": {
+    "candidate_selected": 11,
+    "no_candidate": 1,
+    "below_frozen_threshold": 1
+  },
+  "llm_calls": 11,
+  "model_latency_ms_total": 7214.298751903698,
+  "retrieval_queries_executed": 13,
+  "failed_case_ids": [
+    "FRESH-15",
+    "FRESH-18",
+    "FRESH-19",
+    "FRESH-20",
+    "FRESH-24"
+  ],
+  "frozen_threshold": 0.5669185113849664,
+  "threshold_changed": false,
+  "serving_modified": false,
+  "answers_generated": 0,
+  "historical_challenge_replay_only": true,
+  "fresh_holdout_cases": 0,
+  "independent_gold_labels": 0,
+  "production_validated": false,
+  "network_calls": 0,
+  "dataset_sha256": "a1fe00a627aa709a76f2890d179e024a3648564076e8d9af88124e6079274dc1",
+  "original_challenge_results_sha256": "24c8ff0a476748e54351587e8ab9b825fc4c706eb1b2a748fc1f266adce24220",
+  "query_experiment_results_sha256": "86c16562bbfbec037d6356af0ed4773a8416fb6619452529eecf3a05dc9d7b44",
+  "model_metadata_sha256": "d0bbc76788ff8544572233441bfef28a17ec782487c561e378fd9edd7da51f8f",
+  "results_sha256": "3f5525c457d55b83e30c6a7accd6835e885403f1aa81fcedb8bf9a9381cb6cae"
+}

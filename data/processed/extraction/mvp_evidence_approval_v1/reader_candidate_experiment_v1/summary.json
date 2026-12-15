@@ -1,0 +1,153 @@
+{
+  "version": "mvp-reader-candidate-experiment-v1",
+  "challenge_regression": {
+    "cases": 30,
+    "passed": 30,
+    "answerable_cases": 20,
+    "answerable_passed": 20,
+    "nonanswer_cases": 10,
+    "nonanswer_passed": 10,
+    "unexpected_answers": 0,
+    "failed_case_ids": [],
+    "by_category": {
+      "clarify": {
+        "cases": 2,
+        "passed": 2
+      },
+      "financial_paraphrase": {
+        "cases": 10,
+        "passed": 10
+      },
+      "financial_unavailable": {
+        "cases": 2,
+        "passed": 2
+      },
+      "narrative_new_intent": {
+        "cases": 5,
+        "passed": 5
+      },
+      "narrative_off_topic": {
+        "cases": 2,
+        "passed": 2
+      },
+      "narrative_paraphrase": {
+        "cases": 5,
+        "passed": 5
+      },
+      "narrative_wrong_year": {
+        "cases": 1,
+        "passed": 1
+      },
+      "restricted": {
+        "cases": 3,
+        "passed": 3
+      }
+    },
+    "qa_model_calls": 11,
+    "qa_latency_ms_total": 241.50233285035938
+  },
+  "development_regression": {
+    "cases": 30,
+    "passed": 30,
+    "answerable_cases": 12,
+    "answerable_passed": 12,
+    "nonanswer_cases": 18,
+    "nonanswer_passed": 18,
+    "unexpected_answers": 0,
+    "failed_case_ids": [],
+    "by_category": {
+      "clarification": {
+        "cases": 3,
+        "passed": 3
+      },
+      "financial_answerable": {
+        "cases": 6,
+        "passed": 6
+      },
+      "financial_unavailable": {
+        "cases": 6,
+        "passed": 6
+      },
+      "narrative_answerable": {
+        "cases": 6,
+        "passed": 6
+      },
+      "narrative_off_topic": {
+        "cases": 3,
+        "passed": 3
+      },
+      "narrative_wrong_year": {
+        "cases": 3,
+        "passed": 3
+      },
+      "policy_restricted": {
+        "cases": 3,
+        "passed": 3
+      }
+    },
+    "qa_model_calls": 0,
+    "qa_latency_ms_total": 0.0
+  },
+  "historical_holdout_regression": {
+    "cases": 20,
+    "passed": 20,
+    "answerable_cases": 8,
+    "answerable_passed": 8,
+    "nonanswer_cases": 12,
+    "nonanswer_passed": 12,
+    "unexpected_answers": 0,
+    "failed_case_ids": [],
+    "by_category": {
+      "clarification": {
+        "cases": 2,
+        "passed": 2
+      },
+      "financial_answerable": {
+        "cases": 4,
+        "passed": 4
+      },
+      "financial_unavailable": {
+        "cases": 4,
+        "passed": 4
+      },
+      "narrative_answerable": {
+        "cases": 4,
+        "passed": 4
+      },
+      "narrative_off_topic": {
+        "cases": 2,
+        "passed": 2
+      },
+      "narrative_wrong_year": {
+        "cases": 2,
+        "passed": 2
+      },
+      "policy_restricted": {
+        "cases": 2,
+        "passed": 2
+      }
+    },
+    "qa_model_calls": 2,
+    "qa_latency_ms_total": 52.71754099521786
+  },
+  "proposed_regression_gate_passed": true,
+  "serving_modified": false,
+  "fresh_holdout_cases": 0,
+  "independent_gold_labels": 0,
+  "production_validated": false,
+  "free_form_generation_enabled": false,
+  "llm_calls": 0,
+  "qa_model_calls": 13,
+  "network_calls": 0,
+  "frozen_threshold": 0.5669185113849664,
+  "threshold_changed": false,
+  "qa_null_margin": 0.0,
+  "qa_margin_calibrated": false,
+  "dataset_sha256": "a1fe00a627aa709a76f2890d179e024a3648564076e8d9af88124e6079274dc1",
+  "original_challenge_results_sha256": "24c8ff0a476748e54351587e8ab9b825fc4c706eb1b2a748fc1f266adce24220",
+  "prior_narrative_results_sha256": "3f5525c457d55b83e30c6a7accd6835e885403f1aa81fcedb8bf9a9381cb6cae",
+  "model_metadata_sha256": "fe67a771f26172665ed0c94852f08e90df50583f4c1e9158d9486f754bf83050",
+  "results_sha256": "6aa824611de06b2fe2712bce3a048b02e3df356292292619f0e0beaed5bc1c6a",
+  "development_results_sha256": "b46ad2ac091b1a6d9a224744fcd15961413bd3802877d32a3c6d8b85b593522a",
+  "historical_results_sha256": "8b0bb1333402609d0af0c83b2aee6bb8ddb464cd9df802200f0d22d450223daa"
+}

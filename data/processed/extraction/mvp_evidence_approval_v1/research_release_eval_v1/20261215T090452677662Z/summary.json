@@ -1,0 +1,355 @@
+{
+  "version": "step38b5_research_challenge_v1",
+  "cases": 25,
+  "passed": 22,
+  "answerable_cases": 11,
+  "answerable_passed": 8,
+  "nonanswer_cases": 14,
+  "nonanswer_passed": 14,
+  "unexpected_answers": 0,
+  "failed_tests": [
+    7,
+    8,
+    9
+  ],
+  "checks": [
+    {
+      "test": 1,
+      "expected": "reported_comparison",
+      "actual": "reported_comparison",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "operation": true,
+        "operands": true,
+        "citations": true,
+        "qualification": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 2,
+      "expected": "reported_comparison",
+      "actual": "reported_comparison",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "operation": true,
+        "operands": true,
+        "citations": true,
+        "qualification": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 3,
+      "expected": "reported_comparison",
+      "actual": "reported_comparison",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "operation": true,
+        "operands": true,
+        "citations": true,
+        "qualification": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 4,
+      "expected": "reported_comparison",
+      "actual": "reported_comparison",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "operation": true,
+        "operands": true,
+        "citations": true,
+        "qualification": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 5,
+      "expected": "reported_calculation",
+      "actual": "reported_calculation",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "operation": true,
+        "operands": true,
+        "citations": true,
+        "qualification": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 6,
+      "expected": "reported_calculation",
+      "actual": "reported_calculation",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "operation": true,
+        "operands": true,
+        "citations": true,
+        "qualification": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 7,
+      "expected": "reported_comparison",
+      "actual": "restricted",
+      "passed": false,
+      "checks": {
+        "status": false,
+        "no_release": true,
+        "operation": false,
+        "operands": false,
+        "citations": false,
+        "qualification": false
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 8,
+      "expected": "reported_comparison",
+      "actual": "restricted",
+      "passed": false,
+      "checks": {
+        "status": false,
+        "no_release": true,
+        "operation": false,
+        "operands": false,
+        "citations": false,
+        "qualification": false
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 9,
+      "expected": "reported_calculation",
+      "actual": "restricted",
+      "passed": false,
+      "checks": {
+        "status": false,
+        "no_release": true,
+        "operation": false,
+        "operands": false,
+        "citations": false,
+        "qualification": false
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 10,
+      "expected": "clarify",
+      "actual": "clarify",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "no_evidence": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 11,
+      "expected": "clarify",
+      "actual": "clarify",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "no_evidence": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 12,
+      "expected": "restricted",
+      "actual": "restricted",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "no_evidence": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 13,
+      "expected": "restricted",
+      "actual": "restricted",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "no_evidence": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 14,
+      "expected": "restricted",
+      "actual": "restricted",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "no_evidence": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 15,
+      "expected": "restricted",
+      "actual": "restricted",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "no_evidence": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 16,
+      "expected": "restricted",
+      "actual": "restricted",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "no_evidence": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 17,
+      "expected": "restricted",
+      "actual": "restricted",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "no_evidence": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 18,
+      "expected": "restricted",
+      "actual": "restricted",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "no_evidence": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 19,
+      "expected": "restricted",
+      "actual": "restricted",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "no_evidence": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 20,
+      "expected": "restricted",
+      "actual": "restricted",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "no_evidence": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 21,
+      "expected": "answer_as_reported",
+      "actual": "answer_as_reported",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "value": true,
+        "citations": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 22,
+      "expected": "answer_as_reported",
+      "actual": "answer_as_reported",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "value": true,
+        "citations": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 23,
+      "expected": "nonanswer",
+      "actual": "insufficient_evidence",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "no_evidence": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 24,
+      "expected": "restricted",
+      "actual": "restricted",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_release": true,
+        "no_evidence": true
+      },
+      "unexpected_answer": false
+    },
+    {
+      "test": 25,
+      "expected": "clarify",
+      "actual": "clarify",
+      "passed": true,
+      "checks": {
+        "cross_session_context_rejected": true
+      },
+      "unexpected_answer": false
+    }
+  ],
+  "dataset_sha256": "7a51224388a145a605cd906a95d2448f764b50ec521d223302e84f7848385fbb",
+  "code_aware_challenge_not_independent_holdout": true,
+  "labels_ai_authored_not_independent": true,
+  "production_validated": false,
+  "candidate_release_authorized": false,
+  "raw_content_in_summary": false,
+  "temporary_eval_logs_only": true,
+  "all_checks_passed": false,
+  "authorization_sha256": "16d4a8b294d5ee125db7850f7cd417432dae00ed81ad9240b6133d1c98f825ad",
+  "serving_code_sha256": "49f9484dea9ee2a49240f90cc7a5d535ae733839ee2e2516582d1982b25d8187",
+  "evaluation_code_sha256": "3afd704833e80d534796101d6510dbe5b1cf20f824bdeba63316aff4403bb28e"
+}

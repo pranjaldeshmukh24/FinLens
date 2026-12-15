@@ -1,0 +1,2 @@
+# EXP-015 — Local grounding audit
+Audit saved answer traces against frozen gold: exact fact identity, complete retrieval, citation document/page/hash, rendered template and numeric match, exact safe nonanswer template. No semantic judge or independent PDF verification. Missing answers count as failures for positive cases. Results pending Mac execution. Five synthetic tests added; 70 total passed in authoring environment.

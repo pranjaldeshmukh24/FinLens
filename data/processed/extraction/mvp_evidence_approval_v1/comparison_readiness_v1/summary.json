@@ -1,0 +1,19 @@
+{
+  "version": "step38b2_pair_review_v1",
+  "records": 6,
+  "prior_local_retrieval_records": 2,
+  "new_unapproved_records": 4,
+  "source_reports": 4,
+  "pairs": 4,
+  "pair_decisions": {},
+  "ready_for_authorization_review": 0,
+  "pending_pairs": 4,
+  "packet_sha256": "cbbafb415f1abff91da310f27cb3dd9bcefaf760163f87749bbab87bee76ba6b",
+  "permissions_granted": false,
+  "comparison_authorized": false,
+  "calculation_authorized": false,
+  "production_validated": false,
+  "raw_content_in_summary": false,
+  "owner_review_not_independent": true,
+  "model_calls": 0
+}

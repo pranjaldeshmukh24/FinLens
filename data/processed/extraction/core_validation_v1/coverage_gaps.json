@@ -1,0 +1,72 @@
+[
+  {
+    "ticker": "TCS",
+    "slot_id": "TCS-2024-25-Q3-QR",
+    "metric": "total_income",
+    "status": "missing_candidate",
+    "observation_ids": []
+  },
+  {
+    "ticker": "TCS",
+    "slot_id": "TCS-2024-25-Q3-QR",
+    "metric": "profit_for_period",
+    "status": "missing_candidate",
+    "observation_ids": []
+  },
+  {
+    "ticker": "RELIANCE",
+    "slot_id": "RELIANCE-2024-25-Q1-QR",
+    "metric": "profit_for_period",
+    "status": "missing_candidate",
+    "observation_ids": []
+  },
+  {
+    "ticker": "RELIANCE",
+    "slot_id": "RELIANCE-2024-25-Q2-QR",
+    "metric": "profit_for_period",
+    "status": "missing_candidate",
+    "observation_ids": []
+  },
+  {
+    "ticker": "RELIANCE",
+    "slot_id": "RELIANCE-2024-25-Q3-QR",
+    "metric": "profit_for_period",
+    "status": "missing_candidate",
+    "observation_ids": []
+  },
+  {
+    "ticker": "RELIANCE",
+    "slot_id": "RELIANCE-2024-25-Q4-QR",
+    "metric": "profit_for_period",
+    "status": "missing_candidate",
+    "observation_ids": []
+  },
+  {
+    "ticker": "RELIANCE",
+    "slot_id": "RELIANCE-2025-26-Q1-QR",
+    "metric": "profit_for_period",
+    "status": "missing_candidate",
+    "observation_ids": []
+  },
+  {
+    "ticker": "RELIANCE",
+    "slot_id": "RELIANCE-2025-26-Q2-QR",
+    "metric": "profit_for_period",
+    "status": "missing_candidate",
+    "observation_ids": []
+  },
+  {
+    "ticker": "RELIANCE",
+    "slot_id": "RELIANCE-2025-26-Q3-QR",
+    "metric": "profit_for_period",
+    "status": "missing_candidate",
+    "observation_ids": []
+  },
+  {
+    "ticker": "RELIANCE",
+    "slot_id": "RELIANCE-2025-26-Q4-QR",
+    "metric": "profit_for_period",
+    "status": "missing_candidate",
+    "observation_ids": []
+  }
+]
