@@ -1,0 +1,25 @@
+# Defense in depth: explicit staging is still required
+.env
+.env.*
+*.pem
+*.key
+*.p12
+.DS_Store
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+data/
+logs/
+models/
+private/
+*.sqlite
+*.sqlite3
+*.db
+*.db-*
+*.pdf
+*.docx
+*.csv
+*.zip
+*.json
+*.jsonl
