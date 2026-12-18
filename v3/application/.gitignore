@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+data/chunks.json
+data/chunks.json.gz
+data/lsa.json.gz
+data/coverage.json
+data/raw/
+ocr-output/
+reruns/
+web/statement*.webp
+web/statements/
+*.sqlite*
+.env
+.env.*

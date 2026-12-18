@@ -1,3 +1,9 @@
+# FinLens — latest source and case study
+
+**V3.1:** [Project page](https://pranjaldeshmukh24.github.io/FinLens/v3/) · [Source and documents](v3/README.md) · [Aggregate evaluation overview](https://pranjaldeshmukh24.github.io/FinLens/v3/evaluation.html). The complete-corpus preindexed package and detailed evaluations remain with the project owner. The original bounded release is recoverable through [archive/v1-bounded-release](https://github.com/pranjaldeshmukh24/FinLens/tree/archive/v1-bounded-release).
+
+---
+
 # FinLens | AI evaluation harness & financial research assistant
 
 **How do we know an AI system is ready to answer a user's question — and when should it refuse to answer?**
