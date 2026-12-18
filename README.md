@@ -1,4 +1,19 @@
-# FinLens — complete-corpus research candidate
+# FinLens
+
+[Ask FinLens](https://pranjaldeshmukh24.github.io/FinLens/chat/) · [Live checks](https://pranjaldeshmukh24.github.io/FinLens/chat/#activity) · [Evaluation Explorer](https://pranjaldeshmukh24.github.io/FinLens/evaluation.html)
+
+Try “How has HDFC Bank’s profit grown in the last 1.5 years?” Open Sources to verify the inputs. The cutoff is 31 March 2026. FY25 is April 2024 through March 2025.
+
+The public chat uses 285 consolidated records from five companies. It runs in your browser. It can load the two exact private compressed indexes for passage retrieval, or you can use the local app below for rebuilt indexes. No raw questions or report passages are sent to an analytics server. Live checks are per tab. Optional shared counts persist on this browser until cleared.
+
+| Evaluation | Browser without indexes | Complete index |
+| --- | ---: | ---: |
+| Main regression | 185/200 | 198/200 |
+| Safety | 30/30 | 30/30 |
+| Narrative challenge replay | 0/20 | 10/20 |
+
+Both runs use the same frozen cases and automated scoring. No independent human accuracy claim. The narrative questions require access to report passages.
+
 
 [Public project page](https://pranjaldeshmukh24.github.io/FinLens/) · [Evaluation Explorer](evaluation.html) · [Scripted design prototype](prototype.html)
 
