@@ -4,7 +4,7 @@
 
 Try “How has HDFC Bank’s profit grown in the last 1.5 years?” Open Sources to verify the inputs. The cutoff is 31 March 2026. FY25 is April 2024 through March 2025.
 
-The public chat uses 285 consolidated records from five companies. It runs in your browser. It can load the two exact private compressed indexes for passage retrieval, or you can use the local app below for rebuilt indexes. No raw questions or report passages are sent to an analytics server. Live checks are per tab. Optional shared counts persist on this browser until cleared.
+The public chat uses 285 consolidated records from five companies. It runs in your browser. Open Reports to browse all 75 sources or Evaluations to review checks and benchmarks. Save chats for evaluation is optional. It stores questions, replies and ratings in this browser for 30 days, with expiry on access. Use the local app for full-text retrieval.
 
 | Evaluation | Browser without indexes | Complete index |
 | --- | ---: | ---: |

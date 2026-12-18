@@ -4,10 +4,10 @@
 <script>
 function updateCounts(){
  const output=document.getElementById('activityCount')
- output.textContent="Enable sharing in the chat’s Live evaluation panel to see counts here. Only aggregate counts are stored on this browser."
+ output.textContent="Turn on Save chats for evaluation in Research to see saved counts on this browser."
  try{
  const v=JSON.parse(localStorage.getItem('finlens.live.counts'))
- if(v&&[v.n,v.pass,v.answers,v.reviewed,v.positive,v.time].every(Number.isSafeInteger))output.textContent=v.n+" turns · "+v.answers+" answered · "+v.pass+" passed automatic checks · "+v.positive+" helpful out of "+v.reviewed+" rated. Latest shared tab, "+new Date(v.time).toLocaleString()+". These checks do not measure accuracy."
+ if(v&&[v.n,v.pass,v.answers,v.reviewed,v.positive,v.time].every(Number.isSafeInteger))output.textContent=v.n+" turns · "+v.answers+" answered · "+v.pass+" passed automatic checks · "+v.positive+" helpful out of "+v.reviewed+" rated. Saved on this browser, "+new Date(v.time).toLocaleString()+". These checks do not measure accuracy."
  }catch{}
 }
 updateCounts();addEventListener('storage',updateCounts);addEventListener('pageshow',updateCounts)
