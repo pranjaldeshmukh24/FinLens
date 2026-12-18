@@ -6,14 +6,13 @@ const load=async file=>{
  if(!r.ok)throw Error('Unable to load financial data. Refresh to retry.')
  return r.json()
 }
-let financial,samples,catalog
+let financial,catalog
 self.onmessage=async({data:d})=>{
  try{
   if(d.type==='init'){
    const [facts,coverage,sources]=await Promise.all(['financial','coverage-frozen-v3.1','catalog'].map(load))
    financial=facts;catalog=sources
    if(coverage.reports.length!==75||!coverage.reports.every(r=>catalog.some(s=>s.slot===r.slot)))throw Error('Source catalog mismatch')
-   samples=await (await fetch('./prototype-samples.json')).json()
    return postMessage({type:'ready',reports:coverage.reports,records:facts.length,sha:'financial-register',semantic:false,passages:0})
   }
   if(d.type==='find'){
@@ -27,15 +26,7 @@ self.onmessage=async({data:d})=>{
    }
    return postMessage({type:'found',matches})
   }
-  const start=performance.now()
-  const norm=q=>q.toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9]+/g,' ').trim()
-  let key=norm(d.question)
-  let sample=samples[key]
-  if(key==='what about tcs'&&(!d.context?.tickers?.includes('HDFCBANK')))sample=null
-  const result=sample?structuredClone(sample.result):{status:/buy|sell|invest/.test(key)?'restricted':'clarify',route:'prototype',text:/buy|sell|invest/.test(key)?'FinLens presents historical evidence and does not provide investment recommendations.':'This is an interactive design prototype. Try one of the suggested questions to see a prerecorded example, or open the working chatbot for other financial questions.',citations:[],values:[],context:{}}
-  result.notes=[...(result.notes||[]),'Scripted prototype response. No live inference.']
-  const checks={pass:!!sample,tests:{demoScenarioMatched:!!sample},flags:['Illustrative prototype check. Separate from working application evaluation.']}
-  postMessage({type:'answer',id:d.id,result,checks,latencyMs:+(performance.now()-start).toFixed(2),version})
+  // Chat questions are intentionally not executed in the design prototype.
 
  }catch(e){postMessage({type:'error',id:d.id,message:e.message})}
 }

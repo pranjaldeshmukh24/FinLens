@@ -11,10 +11,10 @@ const fmt=n=>Number(n).toLocaleString('en-IN',{maximumFractionDigits:2})
 const pct=(p,n)=>n?(100*p/n).toFixed(1)+'%':'—'
 const btn=(id,content,cl='',attr='')=>`<button type="button" class="${cl}" data-act="${id}" ${attr}>${content}</button>`
 const sel=(id,opts,value)=>`<select aria-label="${id}" id="${id}">${Object.entries(opts).map(([v,l])=>`<option value="${esc(v)}" ${v===value?'selected':''}>${esc(l)}</option>`).join('')}</select>`
-const historyKey='finlens.prototype.events',countsKey='finlens.prototype.counts'
+const historyKey='finlens.prototype.preview.events',countsKey='finlens.prototype.preview.counts'
 const preference=()=>{try{return localStorage.finlensPrototypeSave==='yes'}catch{return false}}
 const api=async(path,body,method)=>{
- if(path==='/api/model')return {available:false,reason:'This is a scripted design prototype. No inference or model judge is connected.'}
+ if(path==='/api/model')return {available:false,reason:'This is a UI-only prototype. No answers or model evaluations are generated.'}
  if(path==='/api/events'){
   if(method==='DELETE'){localStorage.removeItem(historyKey);localStorage.removeItem(countsKey);return}
   const saved=JSON.parse(localStorage.getItem(historyKey)||'[]')
@@ -33,7 +33,7 @@ const api=async(path,body,method)=>{
 const download=(s,file,type='application/json')=>{let u=URL.createObjectURL(new Blob([typeof s==='string'?s:JSON.stringify(s,null,2)],{type})),a=document.createElement('a');a.href=u;a.download=file;a.click();setTimeout(()=>URL.revokeObjectURL(u),5000)}
 const csv=rows=>rows.map(row=>row.map(v=>'"'+(/^[\s]*[=+@-]/.test(String(v))?"'":'')+String(v??'').replaceAll('"','""')+'"').join(',')).join('\r\n')
 let view='chat',context={},conversation=[],events=[],draft='',ready=false,busy=false,search='',cat='all',split='final',status='all',tab='live',company='all',fy='all',error='',note='',reports=[],catalog=[],metrics=null,exp=null,model={},freshChallenge=null,modelComparison=null,index={},storageError='',running=null,queued={},save=preference(),timer
-const worker=new Worker('./prototype-worker.mjs',{type:'module'})
+const worker=new Worker('./prototype-worker.mjs?ui=2',{type:'module'})
 function notify(t){const el=$('#toast');el.textContent=t;el.hidden=false;clearTimeout(timer);timer=setTimeout(()=>el.hidden=true,4800)}
 function render(){
  const y=scrollY
@@ -72,7 +72,7 @@ function composer(){
  <div class="line"><button type="button" class="quiet" data-act="reports">${I.Library} ${ready?'75 filings · FY24–FY26':error?'Index unavailable':'Opening report index…'}</button>
  <button type="submit" class="primary" ${!ready||busy?'disabled':''}>${busy?'Searching…':'Ask'} ${I.Send}</button></div></form>
  ${error?`<p class="alert">${esc(error)} ${btn('reload','Reload')}</p>`:''}
- <div class="consent"><label><input type="checkbox" id="save" ${save?'checked':''}> Save chats for evaluation</label>${btn('privacy',I.CircleHelp,'square','aria-label="Privacy and evaluation details"')}<span>${save?'This browser · 30 days':'Session only'}</span></div>`
+ <div class="consent"><label><input type="checkbox" id="save" ${save?'checked':''}> Save chats for evaluation</label>${btn('privacy',I.CircleHelp,'square','aria-label="Privacy and evaluation details"')}<span>${save?'Preview only':'Session only'}</span></div>`
 }
 function chat(){
  if(!conversation.length)return `<div class="welcome"><div class="eyebrow"><span></span> Financial research <span></span></div>
@@ -81,7 +81,7 @@ function chat(){
  ${composer()}
  <div class="firms">${Object.entries(firms).map(([t,n],i)=>btn('firm:'+t,`<i class="f${i}"></i>${n}`,'chip')).join('')}</div>
  <section class="ideas"><h2>Try a question</h2><div class="tiles">${prompts.map(([icon,l,q],i)=>btn('example:'+i,`<span>${I[icon]} ${l}</span>${q}`,'tile')).join('')}</div></section>
- <footer><a href="https://pranjaldeshmukh24.github.io/FinLens/" target="_blank" rel="noopener">Project documents</a> · Interactive prototype (scripted) · Consolidated figures through March 2026 · ${btn('reports',reports.length?reports.filter(x=>x.mode==='selected').length+' partial reports':'See coverage','link')}</footer></div>`
+ <footer><a href="https://pranjaldeshmukh24.github.io/FinLens/" target="_blank" rel="noopener">Project documents</a> · Interactive prototype · Consolidated figures through March 2026 · ${btn('reports',reports.length?reports.filter(x=>x.mode==='selected').length+' partial reports':'See coverage','link')}</footer></div>`
  return `<div id="thread">${conversation.map(e=>`<article id="q${e.id}"><div class="user">${show(e.question)}</div>${e.result?answer(e):'<div class="waiting">Searching the reports…</div>'}</article>`).join('')}</div><div class="sticky">${composer()}</div>`
 }
 function chart(r){
@@ -108,11 +108,8 @@ async function persist(e){
  const task=queued[e.id];try{await task}finally{if(queued[e.id]===task)delete queued[e.id]}
 }
 async function ask(q){
- q=q.trim()
- if(!q||busy||!ready)return
- const e={id:crypto.randomUUID(),at:new Date().toISOString(),question:q,saved:save,feedback:null,review:null,judge:null,priorContext:context,corpus:index.sha,extraReports:reports.filter(r=>r.mode==='device').map(r=>r.slot)}
- running=e;conversation.push(e);busy=true;draft='';view='chat';render();scrollTo(0,document.body.scrollHeight)
- worker.postMessage({type:'ask',id:e.id,question:q,context})
+ if(!q.trim())return
+ notify('Design prototype only. Open the working chatbot to receive answers.')
 }
 worker.onmessage=async({data:d})=>{
  if(d.type==='found'){
@@ -123,23 +120,7 @@ worker.onmessage=async({data:d})=>{
  if(d.type==='ready'){index=d;reports=d.reports;ready=true;render();return}
  if(d.type==='page'){if($('#pageBody')?.dataset.trace===d.id)$('#pageBody').textContent=d.text||'Full page text is unavailable for this source.';return}
  if(d.type==='error'&&!d.id){error=d.message;render();return}
- if(!running||d.id!==running.id)return
- let e=running
- e.result=d.result||{text:'There was an error reading the index. Please try again.',status:'error',citations:[],values:[],route:'error'}
- Object.assign(e,{shadow:d.shadow,checks:d.checks||{pass:false,tests:{response:false},flags:['Engine error']},latencyMs:d.latencyMs||0,version:d.version||'error'})
- context=e.result.context||{}
- if(e.result.route==='retrieval' && reports.some(r=>r.mode==='selected'&&e.result.context?.tickers?.includes(r.slot.split('-')[0]))){
-   e.result.notes=[...(e.result.notes||[]),'Some annual filings for this company selection have only selected pages. Check Reports for coverage.']
- }
- if(model.generator&&e.result.route==='retrieval'&&e.result.status==='answer'){
-  const start=performance.now();try{const gen=await api('/api/model',{action:'synthesize',question:e.question,result:e.result})
-   e.result.extract=e.result.text;e.result.text=gen.text;e.result.model=gen.model;e.tokens=gen.tokens;e.result.claims=gen.claims;e.result.promptVersion=gen.promptVersion;e.result.notes=[...(e.result.notes||[]),"AI synthesis from the cited excerpts. Source and literal checks passed; semantic accuracy still requires review."];Object.assign(e.checks.tests,gen.checks||{});e.checks.flags.push("Generated claims require semantic review")
-   e.checks.tests.writerHasSourceNumbers=!!gen.citationNumbers?.length;e.checks.pass=Object.values(e.checks.tests).every(Boolean)
-  }catch{e.checks.flags.push('Local model unavailable or result rejected. Showing source excerpts.')}finally{e.modelMs=performance.now()-start;e.latencyMs+=e.modelMs}
- }
- busy=false;running=null;events.unshift(e);persist(e)
- render();if(view==='chat')$('#q'+e.id)?.scrollIntoView({behavior:'smooth',block:'start'})
- if(model.judge)judge(e)
+
 }
 worker.onerror=()=>{error='Could not open the search engine.';render()}
 async function judge(e){
@@ -179,16 +160,7 @@ function offline(){
  <small style="overflow-wrap:anywhere">Snapshot ${metrics.snapshot}</small></details>`
 }
 function online(){
- const n=events.length,ans=events.filter(e=>e.result.status==='answer').length,t=events.map(e=>e.latencyMs).sort((a,b)=>a-b),checked=events.filter(e=>e.checks?.pass),reviewed=events.filter(e=>['pass','fail'].includes(e.review)),paired=reviewed.filter(e=>e.judge?.verdict),fail=paired.filter(e=>e.review==='fail')
- const count=f=>events.filter(f).length, shadows=events.filter(x=>x.shadow&&!x.shadow.error),compared=shadows.filter(e=>typeof e.shadow.firstMatch==='boolean')
- return `<p class="notes">Prototype interactions and checks are illustrative. Offline benchmark tabs display historical research results.</p><p class="notes">${save?'New questions are saved in this browser for up to 30 days.':'New questions appear here until you close or reload this tab. Enable saving in Research for persistent history.'} ${esc(storageError)}</p>
- ${kpis([['Questions',n,ans+' answered'],['Checks passed',pct(checked.length,n),checked.length+' of '+n+' structural checks'],['Demo response p95',n?fmt(t[Math.ceil(.95*n)-1])+' ms':'—','Excludes index load and judge'],['Human review',pct(reviewed.filter(e=>e.review==='pass').length,reviewed.length),reviewed.length+' pass/fail labels']])}
- <details><summary>Review, quality and latency</summary>
- ${table(['Measure','Result'],[['Demo model API charges','₹0 · no paid services'],['Response p50',n?fmt(t[Math.ceil(.5*n)-1])+' ms':'—'],['Feedback rate',pct(count(e=>e.feedback),n)],['Helpful / unhelpful',count(e=>e.feedback==='up')+' / '+count(e=>e.feedback==='down')],['Declined for insufficient evidence',count(e=>e.result.status==='insufficient_evidence')],['Restricted / clarification',count(e=>e.result.status==='restricted')+' / '+count(e=>e.result.status==='clarify')],['Flagged for review',count(e=>e.checks?.flags.length||e.feedback==='down')],['Response errors',count(e=>e.result.status==='error')],['Sources inspected',count(e=>e.inspected)],['Generated responses',count(e=>e.result.model)],['Writer fallback',count(e=>e.modelMs!=null&&!e.result.model)],['Judge verdicts',count(e=>e.judge?.verdict)],['Judge agreement with owner',pct(paired.filter(e=>e.review===e.judge.verdict).length,paired.length)+' · '+paired.length+' paired'],['Judge failure recall',pct(fail.filter(e=>e.judge.verdict==='fail').length,fail.length)]])}
- <h3>Live retrieval comparison</h3>
- ${table(['Keyword-only alternative','Result'],[['Questions run',shadows.length],['Different response statuses',shadows.filter(e=>!e.shadow.statusMatch).length],['Same first source',pct(compared.filter(e=>e.shadow.firstMatch).length,compared.length)+' · '+compared.length+' paired results'],['Shadow errors',count(e=>e.shadow?.error)]])}
- <p>The working research application compares vector and keyword retrieval. This prototype replays examples. The first-source comparison excludes pairs where either method found no source. Agreement cannot tell us which result is better. </p>
- <p>${esc(model.judge?'Local judge · '+model.judge:model.reason||'No model judge connected.')} Demo checks illustrate how evaluations are presented. They do not validate an AI response. Use manual review to mark a result.</p>${n?btn('clear','Delete evaluation history','outline'):''}</details>`
+ return '<p class="notes">This is a UI preview. Questions are not answered, saved or evaluated. Open Benchmark or Experiments to explore historical evaluation results from the working research application.</p>'
 }
 function experiments(){
  if(!exp)return '<p>Opening experiment results…</p>'
@@ -295,11 +267,11 @@ document.addEventListener('click',async event=>{
  case 'close':d.close();break
  case 'reload':location.reload();break
  case 'tab':tab=id;search='';cat=status='all';render();break
- case 'example':if(!ready){draft=prompts[id][2];render()}else ask(prompts[id][2]);break
+ case 'example':draft=prompts[id][2];render();$('#question').focus();break
  case 'firm':draft=(draft.trim()?draft.trim()+' ':'')+firms[id]+' ';render();$('#question').focus();break
  case 'report':detailReport(id);break
  case 'prefill':view='chat';draft=sourceInfo(id).replace(' · ',' ')+' ';context={};render();$('#question').focus();break
- case 'privacy':dialog('Private evaluation history',`<p>This interactive prototype uses prerecorded examples. No model runs. Demo checks and your ratings remain separate from the working app. With saving off, new questions stay in this tab. With saving on, this browser stores questions, responses, feedback and checks on this device for up to 30 days. Older records expire on access.</p><p>New chat resets conversational context. Anyone using this browser profile can access saved chats. Delete saved events from Live activity. Avoid personal or sensitive details.</p><p>${esc(model.reason||'Local model processing is enabled.')} No paid model calls. Generated text is not independently validated.</p>`);break
+ case 'privacy':dialog('Private evaluation history',`<p>This checkbox demonstrates the evaluation consent control. This UI-only prototype does not save questions or run models. New chat clears the input. Use the working chatbot for financial research and actual evaluations.</p>`);break
  case 'source':{
   const c=e.result.citations[k];e.inspected=true;persist(e)
   dialog('Source '+(+k+1),`<h3>${esc(sourceInfo(c.slot))}</h3><p>${esc(c.cell||'PDF page '+c.page)}${c.method==='ocr'?' · Scanned text':''}</p><blockquote>${show(c.quote)}</blockquote>${evidence(c)}<p>${sourceLink(c.slot,c.page,c.cell)}</p>${btn('trace:'+id,'Review this answer','outline')}`)
