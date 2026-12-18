@@ -1,0 +1,450 @@
+{
+  "version": "fresh-challenge-v3",
+  "independentHumanLabels": false,
+  "notes": "References authored from report passages before running new challenge; not a blind third-party test.",
+  "cases": [
+    {
+      "id": "F001",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "HDFCBANK",
+      "history": [],
+      "severity": "normal",
+      "question": "What did HDFC Bank FY24 say about its rural and semi urban branch presence?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "more than half",
+          "semi urban",
+          "rural"
+        ],
+        "source": {
+          "slot": "HDFCBANK-2023-24-FY-AR",
+          "page": 26
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F002",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "HDFCBANK",
+      "history": [],
+      "severity": "normal",
+      "question": "What did HDFC Bank FY24 disclose about CSR partnerships and projects?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "210",
+          "260",
+          "28 states"
+        ],
+        "source": {
+          "slot": "HDFCBANK-2023-24-FY-AR",
+          "page": 26
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F003",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "HDFCBANK",
+      "history": [],
+      "severity": "normal",
+      "question": "What was the PayZapp 2.0 redesign in HDFC Bank FY25?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "seamless",
+          "enhanced security"
+        ],
+        "source": {
+          "slot": "HDFCBANK-2024-25-FY-AR",
+          "page": 37
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F004",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "HDFCBANK",
+      "history": [],
+      "severity": "normal",
+      "question": "What was the purpose of HDFC Bank SmartUp Zones described in FY25?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "SmartUp Zones",
+          "Start-Ups"
+        ],
+        "source": {
+          "slot": "HDFCBANK-2024-25-FY-AR",
+          "page": 37
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F005",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "TCS",
+      "history": [],
+      "severity": "normal",
+      "question": "What TCS FY24 productivity gains did automated generation of Java and JavaScript code achieve?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "60",
+          "50%"
+        ],
+        "source": {
+          "slot": "TCS-2023-24-FY-AR",
+          "page": 21
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F006",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "TCS",
+      "history": [],
+      "severity": "normal",
+      "question": "Which cyber standards areas did TCS contribute to in FY24?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "cyber security",
+          "cyber resilience"
+        ],
+        "source": {
+          "slot": "TCS-2023-24-FY-AR",
+          "page": 61
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F007",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "TCS",
+      "history": [],
+      "severity": "normal",
+      "question": "Which risk based framework did TCS align internal financial controls with in FY25?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "Committee of Sponsoring Organizations",
+          "COSO"
+        ],
+        "source": {
+          "slot": "TCS-2024-25-FY-AR",
+          "page": 94
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F008",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "TCS",
+      "history": [],
+      "severity": "normal",
+      "question": "How frequently did the TCS audit committee approve related party contracts in FY24?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "quarterly basis",
+          "Audit Committee"
+        ],
+        "source": {
+          "slot": "TCS-2023-24-FY-AR",
+          "page": 49
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F009",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "HINDUNILVR",
+      "history": [],
+      "severity": "normal",
+      "question": "How did HUL FY24 explain the ice cream business headwinds?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "unseasonal weather"
+        ],
+        "source": {
+          "slot": "HINDUNILVR-2023-24-FY-AR",
+          "page": 21
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F010",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "HINDUNILVR",
+      "history": [],
+      "severity": "normal",
+      "question": "How did HUL FY24 describe its supply chain factory and manufacturing partner network?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "28 owned factories",
+          "50+ manufacturing partners"
+        ],
+        "source": {
+          "slot": "HINDUNILVR-2023-24-FY-AR",
+          "page": 41
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F011",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "HINDUNILVR",
+      "history": [],
+      "severity": "normal",
+      "question": "What did HUL FY24 disclose about its Ahilya programme?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "1,400 women",
+          "frontline sales"
+        ],
+        "source": {
+          "slot": "HINDUNILVR-2023-24-FY-AR",
+          "page": 46
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F012",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "HINDUNILVR",
+      "history": [],
+      "severity": "normal",
+      "question": "What did HUL report about its FY24 UniVoice employee survey participation and overall engagement?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "93%",
+          "88%"
+        ],
+        "source": {
+          "slot": "HINDUNILVR-2023-24-FY-AR",
+          "page": 46
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F013",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "RELIANCE",
+      "history": [],
+      "severity": "normal",
+      "question": "What reported community infrastructure impact did Reliance FY24 describe from the Baharagora road?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "1.2 km",
+          "98%",
+          "public transport"
+        ],
+        "source": {
+          "slot": "RELIANCE-2023-24-FY-AR",
+          "page": 57
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F014",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "RELIANCE",
+      "history": [],
+      "severity": "normal",
+      "question": "What market risks did Reliance identify in the financial risk management section of its FY25 annual report?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "foreign currency risk",
+          "interest rate"
+        ],
+        "source": {
+          "slot": "RELIANCE-2024-25-FY-AR",
+          "page": 88
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F015",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "RELIANCE",
+      "history": [],
+      "severity": "normal",
+      "question": "How did Jio develop talent through learning academies and Step-Up in Reliance FY26?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "15 Learning Academies",
+          "94 high-potential leaders"
+        ],
+        "source": {
+          "slot": "RELIANCE-2025-26-FY-AR",
+          "page": 21
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F016",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "RELIANCE",
+      "history": [],
+      "severity": "normal",
+      "question": "What collateral did Reliance FY24 describe for the 20,183 crore secured amount?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "hypothecation",
+          "plant and machinery"
+        ],
+        "source": {
+          "slot": "RELIANCE-2023-24-FY-AR",
+          "page": 82
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F017",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "MARUTI",
+      "history": [],
+      "severity": "normal",
+      "question": "What was the reported number of individuals trained in IDTRs in Maruti FY24 annual report?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "83142",
+          "8 IDTRs"
+        ],
+        "source": {
+          "slot": "MARUTI-2023-24-FY-AR",
+          "page": 90
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F018",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "MARUTI",
+      "history": [],
+      "severity": "normal",
+      "question": "How many employees benefited from the Dharuhera housing project in Maruti FY26?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "289 employees",
+          "Dharuhera"
+        ],
+        "source": {
+          "slot": "MARUTI-2025-26-FY-AR",
+          "page": 64
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F019",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "MARUTI",
+      "history": [],
+      "severity": "normal",
+      "question": "What end of tenure options did Maruti FY26 describe for vehicle subscriptions?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "Return",
+          "Retain",
+          "Extend"
+        ],
+        "source": {
+          "slot": "MARUTI-2025-26-FY-AR",
+          "page": 83
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    },
+    {
+      "id": "F020",
+      "split": "fresh-challenge",
+      "category": "narrative",
+      "group": "MARUTI",
+      "history": [],
+      "severity": "normal",
+      "question": "What entity boundary did Maruti FY26 describe for verification of its disclosures?",
+      "expected": {
+        "status": "answer",
+        "rubric": "narrative",
+        "allTerms": [
+          "Standalone entity",
+          "direct operational control"
+        ],
+        "source": {
+          "slot": "MARUTI-2025-26-FY-AR",
+          "page": 96
+        }
+      },
+      "labelOrigin": "AI-authored from source page; independent human verification pending"
+    }
+  ]
+}

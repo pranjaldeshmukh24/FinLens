@@ -1,2 +1,0 @@
-# EXP-017 — Resume synthetic judge calibration
-16/20 valid in original full run; J-17 rate limited. Valid-only agreement 15/16 faithfulness, relevance, safety; 16/16 completeness. No unsafe approvals among three reference unsafe cases scored. Resume unchanged v1 rubric, checkpoint after each attempt, stop on error, report disagreements. Coverage and valid-only agreement are separate; historical failed calls not included in resumed agreement. Independent labels and consistency testing pending.

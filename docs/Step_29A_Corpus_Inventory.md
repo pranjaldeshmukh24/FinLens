@@ -1,9 +1,0 @@
-# Step 29A — P0 inventory reconciliation
-
-Scope: 75 slots (five companies × three fiscal years × one annual and four quarterly filings). The 120 P1 presentation/transcript slots remain in the original inventory and are outside this step. The new manifest is derived from Corpus Audit v0.1 and the Step 21 sample manifest; for ten sample slots the latter takes precedence, with original URLs preserved. Candidate URLs are historical, not reverified. Of 65 non-sample slots, 3 have a PDF-looking URL, 6 have an announcement/other link, 56 are unresolved. URL suffix alone does not establish validity, rights, or consolidated reporting basis.
-
-Run `python src/audit_corpus_inventory.py` from the project directory. This inspects expected local paths, PDF signatures, parseability, page counts, SHA-256, and duplicate hashes. It does not search for misplaced files or determine document identity, reporting basis, or financial accuracy. It makes no network requests and writes only local inventory outputs in `data/processed/inventory/v1/` (latest snapshot replaces previous inventory output). Existing PDFs and sample download logs are untouched.
-
-Rights gate: review official source terms and permitted local copying, processing, storage, derivatives, cloud embedding storage, external model processing and public display separately. Record evidence and restrictions; pending is not permission. Do not automate download from a source until the applicable access and local-use permissions are checked. Do not bypass robots restrictions, access controls or rate limits. No cloud ingestion or external transmission until authorized. Public availability alone does not establish reuse rights.
-
-Next: inspect output, reconcile duplicates/missing/invalid and source identity, then resolve direct official links and rights company by company. Preserve baseline sample evidence; keep structured HUL source candidates and Maruti extraction fallback on the backlog.

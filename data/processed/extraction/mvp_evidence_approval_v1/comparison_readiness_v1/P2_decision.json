@@ -1,9 +1,0 @@
-{
-  "pair_id": "P2",
-  "verdict": "source_and_scope_match_reported",
-  "note": "AI-assisted owner review. TCS FY25 PDF page 181 and Reliance FY25 PDF page 100 confirm consolidated revenue from operations of INR 255324 crore and 980136 crore for the year ended 31 March 2025. Units, duration and basis match. Reliance Note 25 on PDF page 116 confirms revenue net of GST. Note 42 on page 138 discloses the media acquisition. As-reported cross-sector arithmetic comparison only.",
-  "reviewer_type": "project_owner_self_review",
-  "reviewed_at_utc": "2026-12-15T08:35:55.766512+00:00",
-  "permissions_granted": false,
-  "packet_sha256": "cbbafb415f1abff91da310f27cb3dd9bcefaf760163f87749bbab87bee76ba6b"
-}

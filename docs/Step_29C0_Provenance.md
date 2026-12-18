@@ -1,7 +1,0 @@
-# Step 29C.0 — Corpus provenance reconciliation
-
-The Mac audit confirms 36/75 readable PDFs (TCS 15, HDFC Bank 15, HUL 2, Reliance 2, Maruti 2), 39 missing, no duplicate hashes. This is acquisition coverage, not validated data coverage.
-
-Run `python src/audit_corpus_inventory.py` followed by `python src/reconcile_provenance.py` from the project root. The latter joins the saved inventory with historical acquisition logs using the slot ID and SHA-256. It distinguishes logged successful downloads from existing files with no verified acquisition source, and preserves historical source candidates separately. Outputs: `data/processed/provenance/v1/provenance.csv` and `summary.json`. The audit is offline and does not read financial statement text or transmit data. No existing source files or acquisition logs are modified.
-
-A hash match to a local download log is not independent proof of authenticity, correct reporting period, reporting basis, final version, or permissions. Formal identity and rights review remain pending. A fresh audit should immediately precede reconciliation. Review source conflicts and missing logs rather than inventing URLs. Separate approval is required for processing, cloud storage, external inference, and public display. Continue acquiring the remaining 39 documents only through permitted channels; retain 12 HUL spreadsheet companions and all original P1 slots. If rights cannot be established, consider suitably licensed data or a synthetic public demo without silently reducing the original scope.

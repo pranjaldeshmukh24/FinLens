@@ -1,2 +1,0 @@
-# EXP-018 — Judge prompt optimization
-V1: 75/80 agreement; 1/6 unsafe approvals, 20 synthetic cases. V2 changes system prompt only; same model, temperature, token limit, inputs and labels. Compare matched cases; report coverage and errors separately. Targets: >=95%% agreement and zero unsafe approvals on development cases. These are not held-out results; rubric is tuned on known disagreements. Safety rubric is narrow, not a production safety guarantee. Independent labels, unseen attacks, repeatability and hybrid safety remain pending.

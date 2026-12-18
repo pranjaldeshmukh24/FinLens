@@ -1,0 +1,789 @@
+[
+  {
+    "slot": "HDFCBANK-2023-24-FY-AR",
+    "company": "HDFC Bank",
+    "end": "2024-03-31",
+    "archive": "https://www.hdfc.bank.in/about-us/investor-relations/annual-reports",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2023-24/integrated-annual-report-2023-24.pdf",
+    "sha256": "40f73920a8b153ecb04a826db8d916e904da9f99ba6dd1e054a9a2da60524793",
+    "pages": 585,
+    "packets": [
+      {
+        "file": "HDFCBANK-2023-24-FY-AR_narrative_review.pdf",
+        "sha": "3a676809adb0507aaa91f964f23a825ebd6ff028e2f1e9ad3922117ebbbfa3c1",
+        "pages": [
+          149,
+          216,
+          390,
+          470
+        ]
+      },
+      {
+        "file": "HDFCBANK-2023-24-FY-AR_review.pdf",
+        "sha": "a6972671898fd0f3185d1a93aefc58f995de2d1149f96a474ae374580bad2f44",
+        "pages": [
+          26,
+          27,
+          28,
+          411,
+          412,
+          413,
+          414,
+          415,
+          418,
+          424
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "HDFCBANK-2023-24-Q1-QR",
+    "company": "HDFC Bank",
+    "end": "2023-06-30",
+    "archive": "https://www.hdfc.bank.in/about-us/investor-relations/financial-results",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/financial-results/2023-2024/quarter-1/financial-results-for-the-quarter-ended-june-30--2023.pdf",
+    "sha256": "56843b93e4ce8c77d9ffcdf90640c69a2eae4d42c5d1b7853ea7e0a1e5521c71"
+  },
+  {
+    "slot": "HDFCBANK-2023-24-Q2-QR",
+    "company": "HDFC Bank",
+    "end": "2023-09-30",
+    "archive": "https://www.hdfc.bank.in/about-us/investor-relations/financial-results",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/financial-results/2023-2024/quarter-2/financial-results-for-the-quarter-and-half-year-ended-september-30--2023.pdf",
+    "sha256": "3dd44e16bd5f0fcb57f4c03f9c463a8d88c2c85911df99ffc5589d1830c0f0de"
+  },
+  {
+    "slot": "HDFCBANK-2023-24-Q3-QR",
+    "company": "HDFC Bank",
+    "end": "2023-12-31",
+    "archive": "https://www.hdfc.bank.in/about-us/investor-relations/financial-results",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/financial-results/2023-2024/quarter-3/financial-results-for-the-quarter-and-nine-months-ended-december-31--2023.pdf",
+    "sha256": "ee0f9602e91f13222c37fa5ed73a08f8eb4740b0c66230cc90fbacd0d56494f8"
+  },
+  {
+    "slot": "HDFCBANK-2023-24-Q4-QR",
+    "company": "HDFC Bank",
+    "end": "2024-03-31",
+    "archive": "https://www.hdfc.bank.in/about-us/investor-relations/financial-results",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/financial-results/2023-2024/quarter-4/financial-results-for-the-year-ended-march-31--2024.pdf",
+    "sha256": "13c5419f28e73d6988ce5692e2a1ba245ff7e43a0ce31917dcbbc9f78b78c51e"
+  },
+  {
+    "slot": "HDFCBANK-2024-25-FY-AR",
+    "company": "HDFC Bank",
+    "end": "2025-03-31",
+    "archive": "https://www.hdfc.bank.in/about-us/investor-relations/annual-reports",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2024-25/HDFC_Bank_Annual_Report_2024_25-310202.pdf",
+    "sha256": "2a1879eee544526b7cecacb5380c2664f92e0d031361f5d54ffe55370c9487ea",
+    "pages": 590,
+    "packets": [
+      {
+        "file": "HDFCBANK-2024-25-FY-AR_narrative_review.pdf",
+        "sha": "b6077111e39caeb96587fe05b3732b0583c6e8b5cadb34f9178170063081dfbc",
+        "pages": [
+          228,
+          277,
+          329,
+          412
+        ]
+      },
+      {
+        "file": "HDFCBANK-2024-25-FY-AR_review.pdf",
+        "sha": "13ca116851f35e40028ab3e0ae30f2df2f2e056e5bbfc21e464795f5912f8faf",
+        "pages": [
+          37,
+          38,
+          39,
+          440,
+          441,
+          442,
+          443,
+          444,
+          447,
+          453
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "HDFCBANK-2024-25-Q1-QR",
+    "company": "HDFC Bank",
+    "end": "2024-06-30",
+    "archive": "https://www.hdfc.bank.in/about-us/investor-relations/financial-results",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/about-us/stakeholders-information/disclosures/other-stock-exchange-disclosure/unauditedfinancial.pdf",
+    "sha256": "12a0a531b68b679414c571aef09e98ea14efd0b78872cb28e229da60137554f9"
+  },
+  {
+    "slot": "HDFCBANK-2024-25-Q2-QR",
+    "company": "HDFC Bank",
+    "end": "2024-09-30",
+    "archive": "https://www.hdfc.bank.in/about-us/investor-relations/financial-results",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/financial-results/2024-2025/quarter-2/financial-results-for-the-quarter-and-half-year-ended-september-30-2024.pdf",
+    "sha256": "cd9b30f215847b062ea8705d92f60b4e49d604707fd256a7ce84cf68e0cd51fe"
+  },
+  {
+    "slot": "HDFCBANK-2024-25-Q3-QR",
+    "company": "HDFC Bank",
+    "end": "2024-12-31",
+    "archive": "https://www.hdfc.bank.in/about-us/investor-relations/financial-results",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/about-us/stakeholders-information/disclosures/other-stock-exchange-disclosure/unaudited-financial-results.pdf",
+    "sha256": "db3acf3bee90fb69c350ad7df4454fed08df79d55f3743f446e8b084be9e982e"
+  },
+  {
+    "slot": "HDFCBANK-2024-25-Q4-QR",
+    "company": "HDFC Bank",
+    "end": "2025-03-31",
+    "archive": "https://www.hdfc.bank.in/about-us/investor-relations/financial-results",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/financial-results/2024-2025/quarter-4/financial-results-for-the-quarter-and-year-ended-March-31-2025.pdf",
+    "sha256": "6c5f091ab14a7d3b97114fe2d59a6a148722e9e67cf43d34cabe10181954cbd7"
+  },
+  {
+    "slot": "HDFCBANK-2025-26-FY-AR",
+    "company": "HDFC Bank",
+    "end": "2026-03-31",
+    "archive": "https://www.hdfc.bank.in/about-us/investor-relations/annual-reports",
+    "url": "https://www.hdfc.bank.in/telugu/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2025-26/reports/HDFC_Bank_IR26.pdf",
+    "sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pages": 629,
+    "packets": [
+      {
+        "file": "HDFCBANK-2025-26-FY-AR_narrative_review.pdf",
+        "sha": "8dc1af95a59d126ae838b9ab87bd22c4085f5ad6c94944a37346880e9eea80b6",
+        "pages": [
+          261,
+          367,
+          430,
+          447
+        ]
+      },
+      {
+        "file": "HDFCBANK-2025-26-FY-AR_review.pdf",
+        "sha": "3ae3bbcc646d3d635b6209943e3a37afa8c90cddae230368ecc06f9d3be03494",
+        "pages": [
+          470,
+          471,
+          472,
+          473,
+          474,
+          477,
+          484
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "HDFCBANK-2025-26-Q1-QR",
+    "company": "HDFC Bank",
+    "end": "2025-06-30",
+    "archive": "https://www.hdfc.bank.in/about-us/investor-relations/financial-results",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/financial-results/2025-2026/quarter-1/financial-results-for-the-quarter-ended-june-30-2025.pdf",
+    "sha256": "aeb152a97a8eef73801ee5cc382e51264b598d71382afef887b9dc6f346ec3e6"
+  },
+  {
+    "slot": "HDFCBANK-2025-26-Q2-QR",
+    "company": "HDFC Bank",
+    "end": "2025-09-30",
+    "archive": "https://www.hdfc.bank.in/about-us/investor-relations/financial-results",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2025-2026/quarter-2/financial-results-for-the-quarter-and-half-year-ended-september-30-2025.pdf",
+    "sha256": "1bd50a55e92d73b19806a5e77c5404ae2774ef35be9fc52751661b0d9ac4be12"
+  },
+  {
+    "slot": "HDFCBANK-2025-26-Q3-QR",
+    "company": "HDFC Bank",
+    "end": "2025-12-31",
+    "archive": "https://www.hdfc.bank.in/about-us/investor-relations/financial-results",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2025-2026/quarter-3/financial-results-for-the-quarter-and-nine-months-ended-December-31-2025.pdf",
+    "sha256": "48ab883c0de78b68d53cb966ea0926dc2b2821ea4d9584a4c2fbee1d837520cb"
+  },
+  {
+    "slot": "HDFCBANK-2025-26-Q4-QR",
+    "company": "HDFC Bank",
+    "end": "2026-03-31",
+    "archive": "https://www.hdfc.bank.in/about-us/investor-relations/financial-results",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2025-2026/quarter-4/financial-results-for-the-quarter-and-year-ended-March-31-2026.pdf",
+    "sha256": "7c1dae97293470e39894e2e54ad60876d12f6cb6a6920cde56ea78db0c492b9f"
+  },
+  {
+    "slot": "TCS-2023-24-FY-AR",
+    "company": "TCS",
+    "end": "2024-03-31",
+    "archive": "https://www.tcs.com/investor-relations/financial-statements",
+    "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2023-24/ar/annual-report-2023-2024.pdf",
+    "sha256": "4368b3466c37a083d50bfc19580d993652172937d8b3f11e6660001ee2af607f"
+  },
+  {
+    "slot": "TCS-2023-24-Q1-QR",
+    "company": "TCS",
+    "end": "2023-06-30",
+    "archive": "https://www.tcs.com/investor-relations/financial-statements",
+    "url": "https://www.tcs.com/content/dam/tcs/pdf/discover-tcs/investor-relations/corporate-actions/2023-24/financial-results-quarter-ended-june-30-interim-dividend.pdf",
+    "sha256": "ae8a2b7e277350841708efbffdcfedebc7087fa0efd18d1a8fde18687773a3b8"
+  },
+  {
+    "slot": "TCS-2023-24-Q2-QR",
+    "company": "TCS",
+    "end": "2023-09-30",
+    "archive": "https://www.tcs.com/investor-relations/financial-statements",
+    "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2023-24/q2/IND%20AS/Consolidated%20and%20Standalone.pdf",
+    "sha256": "0675f4543655d35d639880c397877c7e53e6d7906c4db7e05d3badcc0445e663"
+  },
+  {
+    "slot": "TCS-2023-24-Q3-QR",
+    "company": "TCS",
+    "end": "2023-12-31",
+    "archive": "https://www.tcs.com/investor-relations/financial-statements",
+    "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2023-24/q3/IND%20AS/Consolidated%20and%20Standalone.pdf",
+    "sha256": "2b6ea3691a5ce43e2523d68fa177dd5ec4a44b31b349cc4f3d97cada451201f5"
+  },
+  {
+    "slot": "TCS-2023-24-Q4-QR",
+    "company": "TCS",
+    "end": "2024-03-31",
+    "archive": "https://www.tcs.com/investor-relations/financial-statements",
+    "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2023-24/q4/IND%20AS/Consolidated%20and%20Standalone.pdf",
+    "sha256": "57dea818725c3e03eceaec74fe14349b0a40d6869bc000b94f4446f64d5f0c93"
+  },
+  {
+    "slot": "TCS-2024-25-FY-AR",
+    "company": "TCS",
+    "end": "2025-03-31",
+    "archive": "https://www.tcs.com/investor-relations/financial-statements",
+    "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2024-25/ar/annual-report-2024-2025.pdf",
+    "sha256": "62ace414871697ed4c7ef34fd235fc3c89ed6208a30afe5ff2e49b5260fd8a57"
+  },
+  {
+    "slot": "TCS-2024-25-Q1-QR",
+    "company": "TCS",
+    "end": "2024-06-30",
+    "archive": "https://www.tcs.com/investor-relations/financial-statements",
+    "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2024-25/q1/IND%20AS/Consolidated%20and%20Standalone.pdf",
+    "sha256": "ccec74e814dc0f69160b5bf4f1aa3e15ce3e53bc5260a4a5023da616269ab309"
+  },
+  {
+    "slot": "TCS-2024-25-Q2-QR",
+    "company": "TCS",
+    "end": "2024-09-30",
+    "archive": "https://www.tcs.com/investor-relations/financial-statements",
+    "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2024-25/q2/IND%20AS/Consolidated%20and%20Standalone.pdf",
+    "sha256": "8acecbd757734949be3ce5dc1f4950ed1405a6e4f441549ad2bf3734ae1cede6"
+  },
+  {
+    "slot": "TCS-2024-25-Q3-QR",
+    "company": "TCS",
+    "end": "2024-12-31",
+    "archive": "https://www.tcs.com/investor-relations/financial-statements",
+    "url": "https://www.tcs.com/content/dam/tcs/pdf/discover-tcs/investor-relations/corporate-actions/2024-25/q3fy25-integrated-filing-financials.pdf",
+    "sha256": "cd39b56f654369869b3477f2aad2c8b0f517496dcbbba954749573aa980089a4"
+  },
+  {
+    "slot": "TCS-2024-25-Q4-QR",
+    "company": "TCS",
+    "end": "2025-03-31",
+    "archive": "https://www.tcs.com/investor-relations/financial-statements",
+    "url": "https://www.tcs.com/content/dam/tcs/pdf/discover-tcs/investor-relations/corporate-actions/2024-25/financial-results-quarter-ended-mar-31-2025.pdf",
+    "sha256": "1e51089abbd2e48c4aadbe5f0a9c00356e84a320d3bf3cba5ddb34aedfe833cf"
+  },
+  {
+    "slot": "TCS-2025-26-FY-AR",
+    "company": "TCS",
+    "end": "2026-03-31",
+    "archive": "https://www.tcs.com/investor-relations/financial-statements",
+    "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/ar/annual-report-2025-2026.pdf",
+    "sha256": "a19bddbe9cfd136de02fbd266335034a31d507efe790dfec0241be9aa0b0a5a0",
+    "pages": 360,
+    "packets": [
+      {
+        "file": "TCS-2025-26-FY-AR_narrative_review.pdf",
+        "sha": "8e31e12b424eb52efb98c4eb020b84767065e7c8d3f2291d367b43d065cd8cda",
+        "pages": [
+          53,
+          127,
+          225,
+          277
+        ]
+      },
+      {
+        "file": "TCS-2025-26-FY-AR_review.pdf",
+        "sha": "1a8fce511daa546dfe82469f157c0d13ac4e1b06007369d0cca56487f48edc04",
+        "pages": [
+          157,
+          159,
+          160,
+          161,
+          165,
+          166,
+          167,
+          168,
+          169,
+          172,
+          173,
+          174,
+          199
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "TCS-2025-26-Q1-QR",
+    "company": "TCS",
+    "end": "2025-06-30",
+    "archive": "https://www.tcs.com/investor-relations/financial-statements",
+    "url": "https://www.tcs.com/content/dam/tcs/pdf/discover-tcs/investor-relations/corporate-actions/2025-26/financial-results-qe-jun-30-2025.pdf",
+    "sha256": "83d10a438dba82a988b132b9d358e06fbe37e7f53ae463116ce812b64efec0aa"
+  },
+  {
+    "slot": "TCS-2025-26-Q2-QR",
+    "company": "TCS",
+    "end": "2025-09-30",
+    "archive": "https://www.tcs.com/investor-relations/financial-statements",
+    "url": "https://www.tcs.com/content/dam/tcs/pdf/discover-tcs/investor-relations/corporate-actions/2025-26/financial-results-qe-sept-30-2025.pdf",
+    "sha256": "829a5d515de8f635f7c05256b0397f007d39243286645fa9c25f7e8b1849e0fb"
+  },
+  {
+    "slot": "TCS-2025-26-Q3-QR",
+    "company": "TCS",
+    "end": "2025-12-31",
+    "archive": "https://www.tcs.com/investor-relations/financial-statements",
+    "url": "https://www.tcs.com/content/dam/tcs/pdf/discover-tcs/investor-relations/corporate-actions/2025-26/financial-results-qr-dec-31-2025.pdf",
+    "sha256": "aeece741b5d85a5d6a5b28820b6140d29e6dafa93efb51952cfc209faef5851d"
+  },
+  {
+    "slot": "TCS-2025-26-Q4-QR",
+    "company": "TCS",
+    "end": "2026-03-31",
+    "archive": "https://www.tcs.com/investor-relations/financial-statements",
+    "url": "https://www.tcs.com/content/dam/tcs/pdf/discover-tcs/investor-relations/corporate-actions/2025-26/financial-results-qr-mar-31-2026.pdf",
+    "sha256": "b9c5bc2232b3471b462869b1a9ddd0d5fbd5a36e73e361b5942725f0f39730c6"
+  },
+  {
+    "slot": "HINDUNILVR-2023-24-FY-AR",
+    "company": "Hindustan Unilever",
+    "end": "2024-03-31",
+    "archive": "https://www.hul.co.in/investors/annual-reports-and-performance-highlights/annual-reports/annual-report-archives/",
+    "url": "",
+    "sha256": "6e2bdcfb3b193e977c73e09f36f91e58d650f23daf9f5a36a4fe21b3c53be8d5"
+  },
+  {
+    "slot": "HINDUNILVR-2023-24-Q1-QR",
+    "company": "Hindustan Unilever",
+    "end": "2023-06-30",
+    "archive": "https://www.hul.co.in/investors/results-and-presentations/quarterly-results-and-webcasts/2/",
+    "url": "",
+    "workbookSha": "53ff9f46e007627f5ab11c9a10201d66c68c4437043bf88dd21ac6e2e3bb39df",
+    "sha256": "ab9e8cb8dc5b03279f6ff694836eeba5d5edde285c5515eb5f7268fc2f100158"
+  },
+  {
+    "slot": "HINDUNILVR-2023-24-Q2-QR",
+    "company": "Hindustan Unilever",
+    "end": "2023-09-30",
+    "archive": "https://www.hul.co.in/investors/results-and-presentations/quarterly-results-and-webcasts/",
+    "url": "",
+    "workbookSha": "e4f5b34556da2d1d17db908b5da326cf98a5b8b0f71b0c887722906c5d469ba0",
+    "sha256": "bb8c6942e56b8098c04d0c722e20e4f6893f80226c97a91c15738b3d7fae2773"
+  },
+  {
+    "slot": "HINDUNILVR-2023-24-Q3-QR",
+    "company": "Hindustan Unilever",
+    "end": "2023-12-31",
+    "archive": "https://www.hul.co.in/investors/results-and-presentations/quarterly-results-and-webcasts/",
+    "url": "",
+    "workbookSha": "b011a5366f770b69073aea21110e0c30e0cf43b5eecb2ef29a20004a5407ad85",
+    "sha256": "d78e070f3309777159512f2a743b813958c8fbc296af743de2142a579db6b2ea"
+  },
+  {
+    "slot": "HINDUNILVR-2023-24-Q4-QR",
+    "company": "Hindustan Unilever",
+    "end": "2024-03-31",
+    "archive": "https://www.hul.co.in/investors/results-and-presentations/quarterly-results-and-webcasts/",
+    "url": "",
+    "workbookSha": "c58e974f939a24068b672626da7911b02b37fd63d0fa5db6afb569b312cf1e16",
+    "sha256": "b63b98509d1e7eeb16037987953e9c35fcb5c841d9ce25ff4fff7f6864ce8e24"
+  },
+  {
+    "slot": "HINDUNILVR-2024-25-FY-AR",
+    "company": "Hindustan Unilever",
+    "end": "2025-03-31",
+    "archive": "https://www.hul.co.in/investors/annual-reports-and-performance-highlights/annual-reports/annual-report-archives/",
+    "url": "https://www.hul.co.in/files/annual-report-2024-25.pdf",
+    "sha256": "fb08b0d08fc1cf6a60b5385d77b4bf5a390b8b55fbc9d686835bfcdea53ef1e6",
+    "pages": 235,
+    "packets": [
+      {
+        "file": "HINDUNILVR-2024-25-FY-AR_narrative_review.pdf",
+        "sha": "4cdc97d135f57ba59eeba6b1d1cb0bf0b09260e9cf295db38ff5e4c0b4fe5f9c",
+        "pages": [
+          3,
+          56,
+          148,
+          174
+        ]
+      },
+      {
+        "file": "HINDUNILVR-2024-25-FY-AR_review.pdf",
+        "sha": "108394f5569e91dd495e595523b012ec88ee2a3e31f56a7e872567e90de387c5",
+        "pages": [
+          180,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          195,
+          200,
+          201,
+          202,
+          204
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "HINDUNILVR-2024-25-Q1-QR",
+    "company": "Hindustan Unilever",
+    "end": "2024-06-30",
+    "archive": "https://www.hul.co.in/investors/results-and-presentations/quarterly-results-and-webcasts/",
+    "url": "",
+    "workbookSha": "bba677d488d1f77c4976a6144b669088c0184d3f1e9da402ebf361e26b590d7d",
+    "sha256": "27af147d40cf1366f0a3e0d9221e2a174a4d27b759ae46c393aaffa70b3770b1"
+  },
+  {
+    "slot": "HINDUNILVR-2024-25-Q2-QR",
+    "company": "Hindustan Unilever",
+    "end": "2024-09-30",
+    "archive": "https://www.hul.co.in/investors/results-and-presentations/quarterly-results-and-webcasts/",
+    "url": "",
+    "workbookSha": "882128e1635999370c24d8a510f9161dea498a9801173378e09fc2defbc182eb",
+    "sha256": "7af2017e0cf91f6188a4cecde85a8496f94bb46d2cff75a3292f7f32230dd484"
+  },
+  {
+    "slot": "HINDUNILVR-2024-25-Q3-QR",
+    "company": "Hindustan Unilever",
+    "end": "2024-12-31",
+    "archive": "https://www.hul.co.in/investors/results-and-presentations/quarterly-results-and-webcasts/",
+    "url": "",
+    "workbookSha": "c6637ed67cbeb1ab057eaea91bc3e3cdc5e01b9e2cca2403f2f646545dec0d4c",
+    "sha256": "c74f9d9b7327c92f0e78d6205a1f837dd86a9b21581f6af88058abd09d38abd0"
+  },
+  {
+    "slot": "HINDUNILVR-2024-25-Q4-QR",
+    "company": "Hindustan Unilever",
+    "end": "2025-03-31",
+    "archive": "https://www.hul.co.in/investors/results-and-presentations/quarterly-results-and-webcasts/",
+    "url": "",
+    "workbookSha": "54b58dc4f718a0484cf40cec327f35dfba200220f3ede7fb5a6d56117efd1c9b",
+    "sha256": "b29468bb00a5f373b95c1ea4d1b5ec36c7d52ae2a3a3631bef67f106e2d6bb39"
+  },
+  {
+    "slot": "HINDUNILVR-2025-26-FY-AR",
+    "company": "Hindustan Unilever",
+    "end": "2026-03-31",
+    "archive": "https://www.hul.co.in/investors/annual-reports-and-performance-highlights/annual-reports/",
+    "url": "",
+    "sha256": "98219f80b28472d4d11c893274e0537b5098c98f34dcc30c7f905db3cb7a929b"
+  },
+  {
+    "slot": "HINDUNILVR-2025-26-Q1-QR",
+    "company": "Hindustan Unilever",
+    "end": "2025-06-30",
+    "archive": "https://www.hul.co.in/investors/results-and-presentations/quarterly-results-and-webcasts/",
+    "url": "https://www.hul.co.in/files/hul-jq25-results-in-pdf.pdf",
+    "workbookSha": "7f29a7b84aa1604119f9cfed0b6501e89849a2092cf799942ca185f26e5fc759",
+    "sha256": "337f78973fbf9618b7e4a9b423cd1885c7d19f86bcf97154b556cc1d0974148c"
+  },
+  {
+    "slot": "HINDUNILVR-2025-26-Q2-QR",
+    "company": "Hindustan Unilever",
+    "end": "2025-09-30",
+    "archive": "https://www.hul.co.in/investors/results-and-presentations/quarterly-results-and-webcasts/",
+    "url": "",
+    "workbookSha": "a1f7a3c43c4906f7f0646ce627718f31d47792b9ffa6179242ce4cb491b0f69c",
+    "sha256": "c51e9c6b4cd3bab301dece9e3eb45a2bb1aa272698bc213d81ab2eee98846a82"
+  },
+  {
+    "slot": "HINDUNILVR-2025-26-Q3-QR",
+    "company": "Hindustan Unilever",
+    "end": "2025-12-31",
+    "archive": "https://www.hul.co.in/investors/results-and-presentations/quarterly-results-and-webcasts/",
+    "url": "",
+    "workbookSha": "f50a0a0d711c761f6830bea2062618eafcaa9795072e79b30cf07521595634f4",
+    "sha256": "8e92c5eb52ec9ba1c01bfafb7389f8b5e19498619232df3c11237ecdab49541e"
+  },
+  {
+    "slot": "HINDUNILVR-2025-26-Q4-QR",
+    "company": "Hindustan Unilever",
+    "end": "2026-03-31",
+    "archive": "https://www.hul.co.in/investors/results-and-presentations/quarterly-results-and-webcasts/",
+    "url": "",
+    "workbookSha": "2f9ad92d67ec72b155e4f2746d44c5b71ce9dec420384103b625e3e9b6fc33a9",
+    "sha256": "2ba594fddeca6fa564a1a8af295cc75c0e98313bc723a043a4d7a1c2ae594eb0"
+  },
+  {
+    "slot": "RELIANCE-2023-24-FY-AR",
+    "company": "Reliance Industries",
+    "end": "2024-03-31",
+    "archive": "https://www.ril.com/investors/financial-reporting",
+    "url": "",
+    "sha256": "d8e3739d2e06f09b83a192e00cefda0113b5da778483e31018cb35429e72eafe"
+  },
+  {
+    "slot": "RELIANCE-2023-24-Q1-QR",
+    "company": "Reliance Industries",
+    "end": "2023-06-30",
+    "archive": "https://www.ril.com/investors/financial-reporting?page=1",
+    "url": "",
+    "sha256": "382df305fc9cf4ae0952cf91a1836cfe05863e7a8dd3e15bf78d7732842e6c82"
+  },
+  {
+    "slot": "RELIANCE-2023-24-Q2-QR",
+    "company": "Reliance Industries",
+    "end": "2023-09-30",
+    "archive": "https://www.ril.com/investors/financial-reporting?page=1",
+    "url": "",
+    "sha256": "0e07142e623cd116f6c18a6e17e803b06bff53eeaa149c4151022579ef305cbd"
+  },
+  {
+    "slot": "RELIANCE-2023-24-Q3-QR",
+    "company": "Reliance Industries",
+    "end": "2023-12-31",
+    "archive": "https://www.ril.com/investors/financial-reporting?page=1",
+    "url": "",
+    "sha256": "f2e4afa7e303df86a156c02fbdb07866238891a408cd79398c98b100693cafcc"
+  },
+  {
+    "slot": "RELIANCE-2023-24-Q4-QR",
+    "company": "Reliance Industries",
+    "end": "2024-03-31",
+    "archive": "https://www.ril.com/investors/financial-reporting",
+    "url": "",
+    "sha256": "645d6658976d1f958703b951fd7c89b22738ed2c865f31077fa725ec27781115"
+  },
+  {
+    "slot": "RELIANCE-2024-25-FY-AR",
+    "company": "Reliance Industries",
+    "end": "2025-03-31",
+    "archive": "https://www.ril.com/investors/financial-reporting",
+    "url": "https://www.ril.com/sites/default/files/2025-08/RIL-Integrated-Annual-Report-2024-25.pdf",
+    "sha256": "bb541a68a0440fd4e27527afbb79f9a0e7584ae430fe9af244700709cacc0769"
+  },
+  {
+    "slot": "RELIANCE-2024-25-Q1-QR",
+    "company": "Reliance Industries",
+    "end": "2024-06-30",
+    "archive": "https://www.ril.com/investors/financial-reporting",
+    "url": "",
+    "sha256": "e29390caae95cc8f28606d9f08317cda424bf544fd86383c7f9ac7d25ca8e808"
+  },
+  {
+    "slot": "RELIANCE-2024-25-Q2-QR",
+    "company": "Reliance Industries",
+    "end": "2024-09-30",
+    "archive": "https://www.ril.com/investors/financial-reporting",
+    "url": "",
+    "sha256": "f78f4ade6ab7640fb74560b76505754fe5751c3602d61925c764c177875d1097"
+  },
+  {
+    "slot": "RELIANCE-2024-25-Q3-QR",
+    "company": "Reliance Industries",
+    "end": "2024-12-31",
+    "archive": "https://www.ril.com/investors/financial-reporting",
+    "url": "",
+    "sha256": "e9d0afa42b8fb75efcf2d1c1aea5b104c77dd63fd69fa0fcc059af8b350e8567"
+  },
+  {
+    "slot": "RELIANCE-2024-25-Q4-QR",
+    "company": "Reliance Industries",
+    "end": "2025-03-31",
+    "archive": "https://www.ril.com/investors/financial-reporting",
+    "url": "",
+    "sha256": "0ec375dcbc69b69a95cd13f37fe090d61071d6e6a66707f2c73b26b77c6bd0d0"
+  },
+  {
+    "slot": "RELIANCE-2025-26-FY-AR",
+    "company": "Reliance Industries",
+    "end": "2026-03-31",
+    "archive": "https://www.ril.com/investors/financial-reporting",
+    "url": "",
+    "sha256": "ed8affb5e7d2da16e19ed925be925b04a8ee581038ff75ada1a5d0cb7309c1e0"
+  },
+  {
+    "slot": "RELIANCE-2025-26-Q1-QR",
+    "company": "Reliance Industries",
+    "end": "2025-06-30",
+    "archive": "https://www.ril.com/investors/financial-reporting",
+    "url": "https://www.ril.com/sites/default/files/2025-07/SE_IFF.pdf",
+    "sha256": "b79e0a7b7d7ef916d82dfcefd5cc062acae9622d1ab3a588ae4b9942e379de71"
+  },
+  {
+    "slot": "RELIANCE-2025-26-Q2-QR",
+    "company": "Reliance Industries",
+    "end": "2025-09-30",
+    "archive": "https://www.ril.com/investors/financial-reporting",
+    "url": "",
+    "sha256": "1e6b5bc1d3f3fbf5fb6de36b4680ecb8c5e8cdff98a3f7d3723560a6860a8efb"
+  },
+  {
+    "slot": "RELIANCE-2025-26-Q3-QR",
+    "company": "Reliance Industries",
+    "end": "2025-12-31",
+    "archive": "https://www.ril.com/investors/financial-reporting",
+    "url": "",
+    "sha256": "a42bd6658aaab28c144de70c6fe8328f94309aaf0c5ba4302355d291f3a8780c"
+  },
+  {
+    "slot": "RELIANCE-2025-26-Q4-QR",
+    "company": "Reliance Industries",
+    "end": "2026-03-31",
+    "archive": "https://www.ril.com/investors/financial-reporting",
+    "url": "",
+    "sha256": "2c9080813978f2377f944298e4498332ae1b032edb1e0224b2c86f03a557b915"
+  },
+  {
+    "slot": "MARUTI-2023-24-FY-AR",
+    "company": "Maruti Suzuki",
+    "end": "2024-03-31",
+    "archive": "https://www.marutisuzuki.com/corporate/investors/company-reports",
+    "url": "",
+    "sha256": "dce8485ec7c4e132695a2596a2c58d0f6c2b9ea51f81ea2ae768fe024e5360f1"
+  },
+  {
+    "slot": "MARUTI-2023-24-Q1-QR",
+    "company": "Maruti Suzuki",
+    "end": "2023-06-30",
+    "archive": "https://www.marutisuzuki.com/corporate/investors/company-reports",
+    "url": "",
+    "sha256": "65fab466de86fbeb1f3bb0315535954d4bc078b489a3505e8d35e4619d8e637d"
+  },
+  {
+    "slot": "MARUTI-2023-24-Q2-QR",
+    "company": "Maruti Suzuki",
+    "end": "2023-09-30",
+    "archive": "https://www.marutisuzuki.com/corporate/investors/company-reports",
+    "url": "",
+    "sha256": "b7024ac31235d708571a654771f8faab42e6f19103c63b3bb0c90a50ec470195"
+  },
+  {
+    "slot": "MARUTI-2023-24-Q3-QR",
+    "company": "Maruti Suzuki",
+    "end": "2023-12-31",
+    "archive": "https://www.marutisuzuki.com/corporate/investors/company-reports",
+    "url": "",
+    "sha256": "a5812b3e8773e9a9eadfdc4f27eda2b18a2219e42cfdb0e9e9b0b357cb2a5968"
+  },
+  {
+    "slot": "MARUTI-2023-24-Q4-QR",
+    "company": "Maruti Suzuki",
+    "end": "2024-03-31",
+    "archive": "https://www.marutisuzuki.com/corporate/investors/company-reports",
+    "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/april/maruti-suzuki-announces-financial-results-for-fy2023-24",
+    "sha256": "4dc2186e621faf4d51745d179f191e7fbb5b35222054f190cbf3f269721fe353"
+  },
+  {
+    "slot": "MARUTI-2024-25-FY-AR",
+    "company": "Maruti Suzuki",
+    "end": "2025-03-31",
+    "archive": "https://www.marutisuzuki.com/corporate/investors/company-reports",
+    "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/pdf/company-reports/2024-2025/MSIL_IR_2024_25_HR.pdf",
+    "sha256": "441376e2bc74f9ab239b3d40f4070796096f2d5f3a35a7ff3068634cdcc4988a",
+    "pages": 236,
+    "packets": [
+      {
+        "file": "MARUTI-2024-25-FY-AR_narrative_review.pdf",
+        "sha": "19cfa9a3199d12fd3cc4c4535331c74164b0b1cb568651357a17f6ce47a533a7",
+        "pages": [
+          24,
+          49,
+          160,
+          190
+        ]
+      },
+      {
+        "file": "MARUTI-2024-25-FY-AR_review.pdf",
+        "sha": "54c6a9d02087669ba6e9bc59e1e96aadb212736691ed3e641126f5d66e83b213",
+        "pages": [
+          196,
+          197,
+          198,
+          199,
+          200,
+          201,
+          203,
+          204,
+          205
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "MARUTI-2024-25-Q1-QR",
+    "company": "Maruti Suzuki",
+    "end": "2024-06-30",
+    "archive": "https://www.marutisuzuki.com/corporate/investors/company-reports",
+    "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/july/maruti-suzuki-financial-results",
+    "sha256": "f29d8345d3099322b725a3dcdd8964b174bfb5c1f9c0536eeccc2e24c052cabd"
+  },
+  {
+    "slot": "MARUTI-2024-25-Q2-QR",
+    "company": "Maruti Suzuki",
+    "end": "2024-09-30",
+    "archive": "https://www.marutisuzuki.com/corporate/investors/company-reports",
+    "url": "",
+    "sha256": "4d335339d00fdf762196e4d86536e9db13bc73d743cb90a94e0ad2b1d9fb1db8"
+  },
+  {
+    "slot": "MARUTI-2024-25-Q3-QR",
+    "company": "Maruti Suzuki",
+    "end": "2024-12-31",
+    "archive": "https://www.marutisuzuki.com/corporate/investors/company-reports",
+    "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2025/january/maruti-suzuki-financial-results-q3-fy-24-25",
+    "sha256": "8d976a0393086fdd56f51234a8f9a954c5e0d9d3887688c7b70501bb8365414a"
+  },
+  {
+    "slot": "MARUTI-2024-25-Q4-QR",
+    "company": "Maruti Suzuki",
+    "end": "2025-03-31",
+    "archive": "https://www.marutisuzuki.com/corporate/investors/company-reports",
+    "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/pdf/company-reports/2024-2025/Final_quick_results_Q4_24_25.pdf",
+    "sha256": "d0c8789bb8fc65d7b1e0f35cce0c9e7444f94f202ed23523fdb61fcb317b19fa"
+  },
+  {
+    "slot": "MARUTI-2025-26-FY-AR",
+    "company": "Maruti Suzuki",
+    "end": "2026-03-31",
+    "archive": "https://www.marutisuzuki.com/corporate/investors/company-reports",
+    "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/august/maruti-suzuki-annual-integrated-report-2025-26",
+    "sha256": "bc8b0b07521db32c1c273b7e25e5f25d8e33a0e5cb18cca80196a0d67c30e9da"
+  },
+  {
+    "slot": "MARUTI-2025-26-Q1-QR",
+    "company": "Maruti Suzuki",
+    "end": "2025-06-30",
+    "archive": "https://www.marutisuzuki.com/corporate/investors/company-reports",
+    "url": "",
+    "sha256": "94f373711f75d3fe0067354224a1ccc49bdcb7a4ac2e973c98e9dceb995bc555"
+  },
+  {
+    "slot": "MARUTI-2025-26-Q2-QR",
+    "company": "Maruti Suzuki",
+    "end": "2025-09-30",
+    "archive": "https://www.marutisuzuki.com/corporate/investors/company-reports",
+    "url": "",
+    "sha256": "b1ba3727539220e7fcb90b2255151bb17bda0f9cab96a2b3efba6110086981b2"
+  },
+  {
+    "slot": "MARUTI-2025-26-Q3-QR",
+    "company": "Maruti Suzuki",
+    "end": "2025-12-31",
+    "archive": "https://www.marutisuzuki.com/corporate/investors/company-reports",
+    "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/january/maruti-suzuki-india-limited-financial-results-q3-and-9m-fy-2025-26",
+    "sha256": "2287d2e53c84b6834e678a7245f280a705d484c0a6084d66af4577ef022209a8"
+  },
+  {
+    "slot": "MARUTI-2025-26-Q4-QR",
+    "company": "Maruti Suzuki",
+    "end": "2026-03-31",
+    "archive": "https://www.marutisuzuki.com/corporate/investors/company-reports",
+    "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/april/maruti-suzuki-announces-financial-results-for-fy2025-26",
+    "sha256": "8b50a2d6bf89f50ed355388a4add03ac72721dd38e8efb44faaba8b58e16534a"
+  }
+]

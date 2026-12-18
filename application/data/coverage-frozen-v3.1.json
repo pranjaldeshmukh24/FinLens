@@ -1,0 +1,975 @@
+{
+  "sha256": "a8cca35045411eeee2ed0e44f8a430cd16cbda1b749a9945d3e3e551213dbe2c",
+  "chunks": 25902,
+  "reports": [
+    {
+      "slot": "HDFCBANK-2023-24-FY-AR",
+      "mode": "complete",
+      "indexed": 584,
+      "pages": 585,
+      "ocr": [],
+      "blank": [
+        585
+      ],
+      "chunkCount": 2020,
+      "rejected": []
+    },
+    {
+      "slot": "HDFCBANK-2023-24-Q1-QR",
+      "mode": "complete",
+      "indexed": 13,
+      "pages": 13,
+      "ocr": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "blank": [],
+      "chunkCount": 51,
+      "rejected": []
+    },
+    {
+      "slot": "HDFCBANK-2023-24-Q2-QR",
+      "mode": "complete",
+      "indexed": 18,
+      "pages": 18,
+      "ocr": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "blank": [],
+      "chunkCount": 80,
+      "rejected": []
+    },
+    {
+      "slot": "HDFCBANK-2023-24-Q3-QR",
+      "mode": "complete",
+      "indexed": 15,
+      "pages": 15,
+      "ocr": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "blank": [],
+      "chunkCount": 71,
+      "rejected": []
+    },
+    {
+      "slot": "HDFCBANK-2023-24-Q4-QR",
+      "mode": "complete",
+      "indexed": 21,
+      "pages": 21,
+      "ocr": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "blank": [],
+      "chunkCount": 98,
+      "rejected": []
+    },
+    {
+      "slot": "HDFCBANK-2024-25-FY-AR",
+      "mode": "complete",
+      "indexed": 588,
+      "pages": 590,
+      "ocr": [],
+      "blank": [
+        1,
+        590
+      ],
+      "chunkCount": 2052,
+      "rejected": []
+    },
+    {
+      "slot": "HDFCBANK-2024-25-Q1-QR",
+      "mode": "complete",
+      "indexed": 14,
+      "pages": 14,
+      "ocr": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "blank": [],
+      "chunkCount": 61,
+      "rejected": []
+    },
+    {
+      "slot": "HDFCBANK-2024-25-Q2-QR",
+      "mode": "complete",
+      "indexed": 16,
+      "pages": 16,
+      "ocr": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "blank": [],
+      "chunkCount": 80,
+      "rejected": []
+    },
+    {
+      "slot": "HDFCBANK-2024-25-Q3-QR",
+      "mode": "complete",
+      "indexed": 16,
+      "pages": 16,
+      "ocr": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "blank": [],
+      "chunkCount": 71,
+      "rejected": []
+    },
+    {
+      "slot": "HDFCBANK-2024-25-Q4-QR",
+      "mode": "complete",
+      "indexed": 19,
+      "pages": 19,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 95,
+      "rejected": []
+    },
+    {
+      "slot": "HDFCBANK-2025-26-FY-AR",
+      "mode": "complete",
+      "indexed": 624,
+      "pages": 629,
+      "ocr": [],
+      "blank": [
+        625,
+        626,
+        627,
+        628,
+        629
+      ],
+      "chunkCount": 2235,
+      "rejected": []
+    },
+    {
+      "slot": "HDFCBANK-2025-26-Q1-QR",
+      "mode": "complete",
+      "indexed": 14,
+      "pages": 14,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 55,
+      "rejected": []
+    },
+    {
+      "slot": "HDFCBANK-2025-26-Q2-QR",
+      "mode": "complete",
+      "indexed": 17,
+      "pages": 17,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 65,
+      "rejected": []
+    },
+    {
+      "slot": "HDFCBANK-2025-26-Q3-QR",
+      "mode": "complete",
+      "indexed": 15,
+      "pages": 15,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 66,
+      "rejected": []
+    },
+    {
+      "slot": "HDFCBANK-2025-26-Q4-QR",
+      "mode": "complete",
+      "indexed": 23,
+      "pages": 23,
+      "ocr": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "blank": [],
+      "chunkCount": 98,
+      "rejected": []
+    },
+    {
+      "slot": "HINDUNILVR-2023-24-FY-AR",
+      "mode": "complete",
+      "indexed": 228,
+      "pages": 228,
+      "ocr": [
+        1
+      ],
+      "blank": [],
+      "chunkCount": 1545,
+      "rejected": []
+    },
+    {
+      "slot": "HINDUNILVR-2023-24-Q1-QR",
+      "mode": "complete",
+      "indexed": 11,
+      "pages": 11,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 34,
+      "rejected": []
+    },
+    {
+      "slot": "HINDUNILVR-2023-24-Q2-QR",
+      "mode": "complete",
+      "indexed": 16,
+      "pages": 16,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 47,
+      "rejected": []
+    },
+    {
+      "slot": "HINDUNILVR-2023-24-Q3-QR",
+      "mode": "complete",
+      "indexed": 12,
+      "pages": 12,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 33,
+      "rejected": []
+    },
+    {
+      "slot": "HINDUNILVR-2023-24-Q4-QR",
+      "mode": "complete",
+      "indexed": 25,
+      "pages": 25,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 82,
+      "rejected": []
+    },
+    {
+      "slot": "HINDUNILVR-2024-25-FY-AR",
+      "mode": "complete",
+      "indexed": 235,
+      "pages": 235,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 1598,
+      "rejected": []
+    },
+    {
+      "slot": "HINDUNILVR-2024-25-Q1-QR",
+      "mode": "complete",
+      "indexed": 12,
+      "pages": 12,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 38,
+      "rejected": []
+    },
+    {
+      "slot": "HINDUNILVR-2024-25-Q2-QR",
+      "mode": "complete",
+      "indexed": 17,
+      "pages": 17,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 52,
+      "rejected": []
+    },
+    {
+      "slot": "HINDUNILVR-2024-25-Q3-QR",
+      "mode": "complete",
+      "indexed": 12,
+      "pages": 12,
+      "ocr": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        12
+      ],
+      "blank": [],
+      "chunkCount": 43,
+      "rejected": []
+    },
+    {
+      "slot": "HINDUNILVR-2024-25-Q4-QR",
+      "mode": "complete",
+      "indexed": 20,
+      "pages": 20,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 74,
+      "rejected": []
+    },
+    {
+      "slot": "HINDUNILVR-2025-26-FY-AR",
+      "mode": "complete",
+      "indexed": 244,
+      "pages": 244,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 1580,
+      "rejected": []
+    },
+    {
+      "slot": "HINDUNILVR-2025-26-Q1-QR",
+      "mode": "complete",
+      "indexed": 12,
+      "pages": 12,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 39,
+      "rejected": []
+    },
+    {
+      "slot": "HINDUNILVR-2025-26-Q2-QR",
+      "mode": "complete",
+      "indexed": 17,
+      "pages": 17,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 51,
+      "rejected": []
+    },
+    {
+      "slot": "HINDUNILVR-2025-26-Q3-QR",
+      "mode": "complete",
+      "indexed": 14,
+      "pages": 14,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 54,
+      "rejected": []
+    },
+    {
+      "slot": "HINDUNILVR-2025-26-Q4-QR",
+      "mode": "complete",
+      "indexed": 47,
+      "pages": 47,
+      "ocr": [
+        21,
+        23,
+        34,
+        46
+      ],
+      "blank": [],
+      "chunkCount": 113,
+      "rejected": []
+    },
+    {
+      "slot": "MARUTI-2023-24-FY-AR",
+      "mode": "complete",
+      "indexed": 229,
+      "pages": 229,
+      "ocr": [
+        1,
+        229
+      ],
+      "blank": [],
+      "chunkCount": 1426,
+      "rejected": []
+    },
+    {
+      "slot": "MARUTI-2023-24-Q1-QR",
+      "mode": "complete",
+      "indexed": 4,
+      "pages": 4,
+      "ocr": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "blank": [],
+      "chunkCount": 13,
+      "rejected": []
+    },
+    {
+      "slot": "MARUTI-2023-24-Q2-QR",
+      "mode": "complete",
+      "indexed": 8,
+      "pages": 8,
+      "ocr": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "blank": [],
+      "chunkCount": 26,
+      "rejected": []
+    },
+    {
+      "slot": "MARUTI-2023-24-Q3-QR",
+      "mode": "complete",
+      "indexed": 4,
+      "pages": 4,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 16,
+      "rejected": []
+    },
+    {
+      "slot": "MARUTI-2023-24-Q4-QR",
+      "mode": "complete",
+      "indexed": 9,
+      "pages": 9,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 27,
+      "rejected": []
+    },
+    {
+      "slot": "MARUTI-2024-25-FY-AR",
+      "mode": "complete",
+      "indexed": 236,
+      "pages": 236,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 1399,
+      "rejected": []
+    },
+    {
+      "slot": "MARUTI-2024-25-Q1-QR",
+      "mode": "complete",
+      "indexed": 7,
+      "pages": 7,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 22,
+      "rejected": []
+    },
+    {
+      "slot": "MARUTI-2024-25-Q2-QR",
+      "mode": "complete",
+      "indexed": 11,
+      "pages": 11,
+      "ocr": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "blank": [],
+      "chunkCount": 41,
+      "rejected": []
+    },
+    {
+      "slot": "MARUTI-2024-25-Q3-QR",
+      "mode": "complete",
+      "indexed": 7,
+      "pages": 7,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 26,
+      "rejected": []
+    },
+    {
+      "slot": "MARUTI-2024-25-Q4-QR",
+      "mode": "complete",
+      "indexed": 18,
+      "pages": 18,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 66,
+      "rejected": []
+    },
+    {
+      "slot": "MARUTI-2025-26-FY-AR",
+      "mode": "complete",
+      "indexed": 257,
+      "pages": 257,
+      "ocr": [
+        257
+      ],
+      "blank": [],
+      "chunkCount": 1480,
+      "rejected": []
+    },
+    {
+      "slot": "MARUTI-2025-26-Q1-QR",
+      "mode": "complete",
+      "indexed": 4,
+      "pages": 4,
+      "ocr": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "blank": [],
+      "chunkCount": 17,
+      "rejected": []
+    },
+    {
+      "slot": "MARUTI-2025-26-Q2-QR",
+      "mode": "complete",
+      "indexed": 13,
+      "pages": 13,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 41,
+      "rejected": []
+    },
+    {
+      "slot": "MARUTI-2025-26-Q3-QR",
+      "mode": "complete",
+      "indexed": 9,
+      "pages": 9,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 32,
+      "rejected": []
+    },
+    {
+      "slot": "MARUTI-2025-26-Q4-QR",
+      "mode": "complete",
+      "indexed": 17,
+      "pages": 17,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 64,
+      "rejected": []
+    },
+    {
+      "slot": "RELIANCE-2023-24-FY-AR",
+      "mode": "complete",
+      "indexed": 159,
+      "pages": 159,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 1097,
+      "rejected": []
+    },
+    {
+      "slot": "RELIANCE-2023-24-Q1-QR",
+      "mode": "complete",
+      "indexed": 40,
+      "pages": 40,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 87,
+      "rejected": []
+    },
+    {
+      "slot": "RELIANCE-2023-24-Q2-QR",
+      "mode": "complete",
+      "indexed": 47,
+      "pages": 47,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 111,
+      "rejected": []
+    },
+    {
+      "slot": "RELIANCE-2023-24-Q3-QR",
+      "mode": "complete",
+      "indexed": 39,
+      "pages": 39,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 90,
+      "rejected": []
+    },
+    {
+      "slot": "RELIANCE-2023-24-Q4-QR",
+      "mode": "complete",
+      "indexed": 50,
+      "pages": 50,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 114,
+      "rejected": []
+    },
+    {
+      "slot": "RELIANCE-2024-25-FY-AR",
+      "mode": "complete",
+      "indexed": 146,
+      "pages": 146,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 1022,
+      "rejected": []
+    },
+    {
+      "slot": "RELIANCE-2024-25-Q1-QR",
+      "mode": "complete",
+      "indexed": 37,
+      "pages": 37,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 79,
+      "rejected": []
+    },
+    {
+      "slot": "RELIANCE-2024-25-Q2-QR",
+      "mode": "complete",
+      "indexed": 44,
+      "pages": 44,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 100,
+      "rejected": []
+    },
+    {
+      "slot": "RELIANCE-2024-25-Q3-QR",
+      "mode": "complete",
+      "indexed": 33,
+      "pages": 33,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 78,
+      "rejected": []
+    },
+    {
+      "slot": "RELIANCE-2024-25-Q4-QR",
+      "mode": "complete",
+      "indexed": 44,
+      "pages": 44,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 105,
+      "rejected": []
+    },
+    {
+      "slot": "RELIANCE-2025-26-FY-AR",
+      "mode": "complete",
+      "indexed": 147,
+      "pages": 147,
+      "ocr": [
+        1
+      ],
+      "blank": [],
+      "chunkCount": 1065,
+      "rejected": []
+    },
+    {
+      "slot": "RELIANCE-2025-26-Q1-QR",
+      "mode": "complete",
+      "indexed": 26,
+      "pages": 26,
+      "ocr": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "blank": [],
+      "chunkCount": 72,
+      "rejected": []
+    },
+    {
+      "slot": "RELIANCE-2025-26-Q2-QR",
+      "mode": "complete",
+      "indexed": 40,
+      "pages": 40,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 96,
+      "rejected": []
+    },
+    {
+      "slot": "RELIANCE-2025-26-Q3-QR",
+      "mode": "complete",
+      "indexed": 36,
+      "pages": 36,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 89,
+      "rejected": []
+    },
+    {
+      "slot": "RELIANCE-2025-26-Q4-QR",
+      "mode": "complete",
+      "indexed": 42,
+      "pages": 42,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 103,
+      "rejected": []
+    },
+    {
+      "slot": "TCS-2023-24-FY-AR",
+      "mode": "complete",
+      "indexed": 338,
+      "pages": 340,
+      "ocr": [],
+      "blank": [
+        337,
+        338
+      ],
+      "chunkCount": 1303,
+      "rejected": []
+    },
+    {
+      "slot": "TCS-2023-24-Q1-QR",
+      "mode": "complete",
+      "indexed": 5,
+      "pages": 5,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 14,
+      "rejected": []
+    },
+    {
+      "slot": "TCS-2023-24-Q2-QR",
+      "mode": "complete",
+      "indexed": 11,
+      "pages": 11,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 31,
+      "rejected": []
+    },
+    {
+      "slot": "TCS-2023-24-Q3-QR",
+      "mode": "complete",
+      "indexed": 5,
+      "pages": 5,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 18,
+      "rejected": []
+    },
+    {
+      "slot": "TCS-2023-24-Q4-QR",
+      "mode": "complete",
+      "indexed": 11,
+      "pages": 11,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 25,
+      "rejected": []
+    },
+    {
+      "slot": "TCS-2024-25-FY-AR",
+      "mode": "complete",
+      "indexed": 334,
+      "pages": 336,
+      "ocr": [
+        1
+      ],
+      "blank": [
+        333,
+        334
+      ],
+      "chunkCount": 1229,
+      "rejected": []
+    },
+    {
+      "slot": "TCS-2024-25-Q1-QR",
+      "mode": "complete",
+      "indexed": 5,
+      "pages": 5,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 17,
+      "rejected": []
+    },
+    {
+      "slot": "TCS-2024-25-Q2-QR",
+      "mode": "complete",
+      "indexed": 11,
+      "pages": 11,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 30,
+      "rejected": []
+    },
+    {
+      "slot": "TCS-2024-25-Q3-QR",
+      "mode": "complete",
+      "indexed": 15,
+      "pages": 15,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 44,
+      "rejected": []
+    },
+    {
+      "slot": "TCS-2024-25-Q4-QR",
+      "mode": "complete",
+      "indexed": 21,
+      "pages": 21,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 63,
+      "rejected": []
+    },
+    {
+      "slot": "TCS-2025-26-FY-AR",
+      "mode": "complete",
+      "indexed": 360,
+      "pages": 360,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 1294,
+      "rejected": []
+    },
+    {
+      "slot": "TCS-2025-26-Q1-QR",
+      "mode": "complete",
+      "indexed": 16,
+      "pages": 16,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 46,
+      "rejected": []
+    },
+    {
+      "slot": "TCS-2025-26-Q2-QR",
+      "mode": "complete",
+      "indexed": 22,
+      "pages": 22,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 59,
+      "rejected": []
+    },
+    {
+      "slot": "TCS-2025-26-Q3-QR",
+      "mode": "complete",
+      "indexed": 18,
+      "pages": 18,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 63,
+      "rejected": []
+    },
+    {
+      "slot": "TCS-2025-26-Q4-QR",
+      "mode": "complete",
+      "indexed": 25,
+      "pages": 25,
+      "ocr": [],
+      "blank": [],
+      "chunkCount": 81,
+      "rejected": []
+    }
+  ]
+}
