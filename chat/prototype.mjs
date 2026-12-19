@@ -36,8 +36,7 @@ function preview(v){
  const title=isReports?'Report library':'Evaluations'
  const description=isReports?'The report catalog, original filings and source details are available in the working FinLens chatbot.':'Benchmark results, evaluation metrics and experiments are available in the working FinLens chatbot.'
  return `<div class="page"><h1>${title}</h1><div class="list" style="margin-top:24px"><div class="empty">
- ${I[isReports?'Library':'ChartNoAxesCombined']}<h2>Design prototype only</h2><p class="lede" style="max-width:540px;margin:10px auto 24px">${description}</p>
- <a class="outline" href="./" style="text-decoration:none;display:inline-flex">Open working chatbot ${I.ExternalLink}</a>
+ ${I[isReports?'Library':'ChartNoAxesCombined']}<h2>Design prototype only</h2><p class="lede" style="max-width:540px;margin:10px auto 0">${description}</p>
  </div></div></div>`
 }
 function ask(q){if(q.trim())notify('Design prototype only. Open the working chatbot to receive answers.')}
