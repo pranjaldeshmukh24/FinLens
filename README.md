@@ -11,7 +11,7 @@ Built as a personal AI product management project. Research data covers HDFC Ban
 | Document | Link |
 | --- | --- |
 | Interactive Prototype | [Link](https://pranjaldeshmukh24.github.io/FinLens/prototype.html) |
-| Product Strategy | [Link](docs/01_Product/FinLens_Product_Strategy.pdf) |
+| Product Strategy | [Link](https://github.com/pranjaldeshmukh24/FinLens/blob/main/docs/01_Product/FinLens_Product_Strategy.pdf) |
 | Product Requirements Document | [Link](docs/01_Product/FinLens_PRD.pdf) |
 | Customer Discovery | [Link](docs/01_Product/FinLens_Customer_Discovery.pdf) |
 | Technical Inventory | [Link](docs/03_Data_and_Architecture/FinLens_Technical_Architecture.pdf) |
