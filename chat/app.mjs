@@ -69,7 +69,7 @@ const prompts=[
 ]
 function composer(){
  return `<form id="ask"><textarea rows="2" id="question" maxlength="2000" aria-label="Ask a question" placeholder="${conversation.length?'Ask a follow-up or start a new topic…':'Ask about a company, metric or disclosure…'}"></textarea>
- <div class="line"><button type="button" class="quiet" data-act="reports">${I.Library} ${ready?'75 filings · FY24–FY26':error?'Index unavailable':'Opening report index…'}</button>
+ <div class="line" style="justify-content:flex-end">
  <button type="submit" class="primary" ${!ready||busy?'disabled':''}>${busy?'Searching…':'Ask'} ${I.Send}</button></div></form>
  ${error?`<p class="alert">${esc(error)} ${btn('reload','Reload')}</p>`:''}
  <div class="consent"><label><input type="checkbox" id="save" ${save?'checked':''}> Save chats for evaluation</label>${btn('privacy',I.CircleHelp,'square','aria-label="Privacy and evaluation details"')}<span>${save?'This browser · 30 days':'Session only'}</span></div>`
@@ -81,7 +81,7 @@ function chat(){
  ${composer()}
  <div class="firms">${Object.entries(firms).map(([t,n],i)=>btn('firm:'+t,`<i class="f${i}"></i>${n}`,'chip')).join('')}</div>
  <section class="ideas"><h2>Try a question</h2><div class="tiles">${prompts.map(([icon,l,q],i)=>btn('example:'+i,`<span>${I[icon]} ${l}</span>${q}`,'tile')).join('')}</div></section>
- <footer><a href="https://pranjaldeshmukh24.github.io/FinLens/" target="_blank" rel="noopener">Project documents</a> · Research preview · Consolidated figures through March 2026 · ${btn('reports',reports.length?reports.filter(x=>x.mode==='selected').length+' partial reports':'See coverage','link')}</footer></div>`
+ <footer><a href="https://pranjaldeshmukh24.github.io/FinLens/" target="_blank" rel="noopener">Project documents</a> · Research preview · Consolidated figures through March 2026</footer></div>`
  return `<div id="thread">${conversation.map(e=>`<article id="q${e.id}"><div class="user">${show(e.question)}</div>${e.result?answer(e):'<div class="waiting">Searching the reports…</div>'}</article>`).join('')}</div><div class="sticky">${composer()}</div>`
 }
 function chart(r){
@@ -150,8 +150,8 @@ async function judge(e){
 function library(){
  let data=reports.filter(r=>(company==='all'||r.slot.startsWith(company+'-'))&&(fy==='all'||r.slot.split('-')[2]===fy))
  const n=reports.filter(r=>r.mode==='selected').length
- return `<div class="page"><div class="line"><h1>Report library</h1></div>
- <p class="lede">${reports.length-n} complete PDFs and ${n} selected-page reports · ${fmt(reports.reduce((s,r)=>s+r.indexed,0))} pages indexed in the research corpus</p>
+ return `<div class="page"><div class="line"><h1>Report Library</h1></div>
+ <p class="lede">${ready?`${reports.length-n} complete PDFs${n?' and '+n+' selected-page reports':''} · ${fmt(reports.reduce((s,r)=>s+r.indexed,0))} pages indexed in the research corpus`:'Opening report index…'}</p>
  <div class="notice">${I.Database}<div>${fmt(index.records||0)} consolidated figures are searchable here. The coverage counts describe the complete research corpus. Open an issuer link to read the original report. Full-text search is available in the private research application.</div></div>
  <form id="reports-search"><input id="findpassage" aria-label="Search within the selected reports" required minlength="2" maxlength="360" placeholder="Search figures by company, period or metric…" value="${esc(lastSearch)}"></form>
  <div class="filters">${btn('passages',I.Search+'Search figures','outline','form="reports-search"')}${sel('company',{all:'All companies',...firms},company)}${sel('fy',{all:'All periods',24:'FY24',25:'FY25',26:'FY26'},fy)}<span>${data.length} reports</span></div>
