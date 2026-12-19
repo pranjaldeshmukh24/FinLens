@@ -1,14 +1,12 @@
 # FinLens
-
 An evidence-backed financial research assistant and AI evaluation harness.
 
 Built as a personal AI product management project. Research data covers HDFC Bank, TCS, Reliance, Hindustan Unilever and Maruti Suzuki, FY24–FY26.
 
 **Chatbot Link** — https://pranjaldeshmukh24.github.io/FinLens/chat/
 
-**Interactive Prototype Link** — https://pranjaldeshmukh24.github.io/FinLens/prototype.html
 
-## Product Documents
+## Product Documents:
 
 | Document | Link |
 | --- | --- |
