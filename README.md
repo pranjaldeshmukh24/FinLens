@@ -1,4 +1,4 @@
-# FinLens - An evidence-backed financial research assistant and AI evaluation harness
+# FinLens
 An evidence-backed financial research assistant and AI evaluation harness.
 
 Built as a personal AI product management project. Research data covers HDFC Bank, TCS, Reliance, Hindustan Unilever and Maruti Suzuki, FY24–FY26.
